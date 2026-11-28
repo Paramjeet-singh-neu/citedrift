@@ -1,0 +1,684 @@
+{
+  "search_metadata": {
+    "id": "6b0b47617ec029af7bca11bf",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/f5sPAQnEmtYo_lAL6U_RUx82lzQHKR2BnRxaZl58O_8/6b0b47617ec029af7bca11bf.json",
+    "markdown_endpoint": "https://serpapi.com/searches/f5sPAQnEmtYo_lAL6U_RUx82lzQHKR2BnRxaZl58O_8/6b0b47617ec029af7bca11bf.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/f5sPAQnEmtYo_lAL6U_RUx82lzQHKR2BnRxaZl58O_8/6b0b47617ec029af7bca11bf.json_with_pixel_position",
+    "created_at": "2026-11-28 21:28:01 UTC",
+    "processed_at": "2026-11-28 21:28:01 UTC",
+    "google_url": "https://www.google.com/search?q=high+blood+pressure+treatment+options&oq=high+blood+pressure+treatment+options&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/f5sPAQnEmtYo_lAL6U_RUx82lzQHKR2BnRxaZl58O_8/6b0b47617ec029af7bca11bf.html",
+    "total_time_taken": 0.76
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "high blood pressure treatment options",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "high blood pressure treatment options",
+    "total_results": 94,
+    "time_taken_displayed": 0.21,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "How to reduce high blood pressure asap?",
+      "type": "ai_overview",
+      "page_token": "V7xYM3icHdBLjpswAABQdd17zHKCIaGdSFGlJHyG1iAbDNibkbEJBMynxBMIy56lqx6mB-hpWvUET3o_fqpr3_75cK-1Hm_7zWae5-dqGCpVPouh2_DboxcbwZUquGj39icbfLmIg_P-ejx9fz0igh2qpMq6z7rw1V2SXZ5YQcQAM5Apc-5CkyXQins1JWmAooxtmY8ANSXEDT6RtjXQKtYk0wZbj0pkdUwzZ_2WBTTzXJsaMkK92sZn5oSrSqEfNCUhC-7GS9jXX4t-vOK2zrERWiKvI-gttzKRZ9RpOwXjIkhlwUbmrFE5VS8x9o_3TFUrTuiMjO3CHT1Bv6Y0UXXppTvphlORBJZTS8bNENIEv5cO1PEJzNEZo_wBrkUfHjM8XBH55znEwr1rx034KNqXlIEwQGQEIQEYmbucP4ALPbmw-eki7gfr6f_n4e3S6f04DdUvMZVcl_KN69_tR4__BQiRiic",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=V7xYM3icHdBLjpswAABQdd17zHKCIaGdSFGlJHyG1iAbDNibkbEJBMynxBMIy56lqx6mB-hpWvUET3o_fqpr3_75cK-1Hm_7zWae5-dqGCpVPouh2_DboxcbwZUquGj39icbfLmIg_P-ejx9fz0igh2qpMq6z7rw1V2SXZ5YQcQAM5Apc-5CkyXQins1JWmAooxtmY8ANSXEDT6RtjXQKtYk0wZbj0pkdUwzZ_2WBTTzXJsaMkK92sZn5oSrSqEfNCUhC-7GS9jXX4t-vOK2zrERWiKvI-gttzKRZ9RpOwXjIkhlwUbmrFE5VS8x9o_3TFUrTuiMjO3CHT1Bv6Y0UXXppTvphlORBJZTS8bNENIEv5cO1PEJzNEZo_wBrkUfHjM8XBH55znEwr1rx034KNqXlIEwQGQEIQEYmbucP4ALPbmw-eki7gfr6f_n4e3S6f04DdUvMZVcl_KN69_tR4__BQiRiic",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IkhvdyB0byByZWR1Y2UgaGlnaCBibG9vZCBwcmVzc3VyZSBhc2FwPyIsImxrIjoiR2lab2IzY2dkRzhnY21Wa2RXTmxJR2hwWjJnZ1lteHZiMlFnY0hKbGMzTjFjbVVnWVhOaGNBIiwiYnMiOiJjNVdQdXdvQ01SQkZzVTFsbldydzNRbXJWaGJiMmx0b0c3UGpKcGdYbVN6NWZZT2lpSzZnelJTWGM3aHoyWjdOZHo1RDhoQ3g2U1NDMHEyQ2tfRy1nUkNScUlzSWdrU29xd1dmcVo5UWRtR3JneElKUkFtU1F0aEE5cEVTbkF0SzVjWS10YTdXdk1wX2EteklscmN5NmtJd2FORWxBaWtjS0RRQmpNOFlQNHFtZlB4S2wwVjlISk5zLTV4QjNpSzA2REJxQ1U1WXZEXzB0dDVpbzZWSTJqdXFxd2tmUFlUdjJIQndCUSIsImlkIjoiZmNfWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVlfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IkhvdyB0byByZWR1Y2UgaGlnaCBibG9vZCBwcmVzc3VyZSBhc2FwPyIsImxrIjoiR2lab2IzY2dkRzhnY21Wa2RXTmxJR2hwWjJnZ1lteHZiMlFnY0hKbGMzTjFjbVVnWVhOaGNBIiwiYnMiOiJjNVdQdXdvQ01SQkZzVTFsbldydzNRbXJWaGJiMmx0b0c3UGpKcGdYbVN6NWZZT2lpSzZnelJTWGM3aHoyWjdOZHo1RDhoQ3g2U1NDMHEyQ2tfRy1nUkNScUlzSWdrU29xd1dmcVo5UWRtR3JneElKUkFtU1F0aEE5cEVTbkF0SzVjWS10YTdXdk1wX2EteklscmN5NmtJd2FORWxBaWtjS0RRQmpNOFlQNHFtZlB4S2wwVjlISk5zLTV4QjNpSzA2REJxQ1U1WXZEXzB0dDVpbzZWSTJqdXFxd2tmUFlUdjJIQndCUSIsImlkIjoiZmNfWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVlfNSJ9"
+    },
+    {
+      "question": "What are the 5 worst foods for high blood pressure?",
+      "type": "ai_overview",
+      "page_token": "NFMQRXicHdBLjpswAABQdd17zHISQzttI0WVSAw0GpxgsA3ejGxDMGA-Ikz4LOcIPUNXPUwPMKcZqe8I7-2PKdv6_dNvPY79bbfZTNP0WHRdYfJH1TUbcVtatVHCGClUvXv69gR-XtUe3pVzGJQTEgxTk5mUzTio3K8UFHOe6AtP-Ioq5yJNaAdbDrKVksjXB7nCL5yFa2jTg_K0R_wMcM8dIjg-yxgLuuL5TIwvamRUc-pow33CxlIZPJOKAg4clJueMK-fMqbTgJwG5Gf0HNNZ-g4hja7lqraMfp9zv2dRotec8TWI-XMMlY3c1JIG27TWWta8iVi2REf6K6pci1izwPDHBTHE-JHYITnd1AJQsAUtrpxAQvdVNMUEdcaFhYI0xq85DMboAKbzEYfJAkrZIofhrgyJPgeQ2JEH7uRoEmwBLD1cSrsbeYt67BuRbOcFWagl4cNV3ff2w__r_cu1GXf90BV_1ZCLMc9exPiv_uyJD1UFlSE",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NFMQRXicHdBLjpswAABQdd17zHISQzttI0WVSAw0GpxgsA3ejGxDMGA-Ikz4LOcIPUNXPUwPMKcZqe8I7-2PKdv6_dNvPY79bbfZTNP0WHRdYfJH1TUbcVtatVHCGClUvXv69gR-XtUe3pVzGJQTEgxTk5mUzTio3K8UFHOe6AtP-Ioq5yJNaAdbDrKVksjXB7nCL5yFa2jTg_K0R_wMcM8dIjg-yxgLuuL5TIwvamRUc-pow33CxlIZPJOKAg4clJueMK-fMqbTgJwG5Gf0HNNZ-g4hja7lqraMfp9zv2dRotec8TWI-XMMlY3c1JIG27TWWta8iVi2REf6K6pci1izwPDHBTHE-JHYITnd1AJQsAUtrpxAQvdVNMUEdcaFhYI0xq85DMboAKbzEYfJAkrZIofhrgyJPgeQ2JEH7uRoEmwBLD1cSrsbeYt67BuRbOcFWagl4cNV3ff2w__r_cu1GXf90BV_1ZCLMc9exPiv_uyJD1UFlSE",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSA1IHdvcnN0IGZvb2RzIGZvciBoaWdoIGJsb29kIHByZXNzdXJlPyIsImxrIjoiYzVNeUtzOUlMRkZJTEVwVktNbElWVEJWS004dktpNVJTTXZQVHlrR2trVUtHWm5wR1FwSk9VQy1Ra0ZSYW5GeGFWRXFBQSIsImJzIjoiYzVXUHV3b0NNUkJGc1UxbG5XcnczUW1yVmhiYjJsdG9HN1BqSnBnWG1TejVmWU9paUs2Z3pSU1hjN2h6Mlo3TmR6NUQ4aEN4NlNTQzBxMkNrX0ctZ1JDUnFJc0lna1NvcXdXZnFaOVFkbUdyZ3hJSlJBbVNRdGhBOXBFU25BdEs1Y1ktdGE3V3ZNcF9hLXpJbHJjeTZrSXdhTkVsQWlrY0tEUUJqTThZUDRxbWZQeEtsMFY5SEpOcy01eEIzaUswNkRCcUNVNVl2RF8wdHQ1aW82VkkyanVxcXdrZlBZVHYySEJ3QlEiLCJpZCI6ImZjX1lrY0xhNG54Qy1ILXA4NFBfLWJuc0FZXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSA1IHdvcnN0IGZvb2RzIGZvciBoaWdoIGJsb29kIHByZXNzdXJlPyIsImxrIjoiYzVNeUtzOUlMRkZJTEVwVktNbElWVEJWS004dktpNVJTTXZQVHlrR2trVUtHWm5wR1FwSk9VQy1Ra0ZSYW5GeGFWRXFBQSIsImJzIjoiYzVXUHV3b0NNUkJGc1UxbG5XcnczUW1yVmhiYjJsdG9HN1BqSnBnWG1TejVmWU9paUs2Z3pSU1hjN2h6Mlo3TmR6NUQ4aEN4NlNTQzBxMkNrX0ctZ1JDUnFJc0lna1NvcXdXZnFaOVFkbUdyZ3hJSlJBbVNRdGhBOXBFU25BdEs1Y1ktdGE3V3ZNcF9hLXpJbHJjeTZrSXdhTkVsQWlrY0tEUUJqTThZUDRxbWZQeEtsMFY5SEpOcy01eEIzaUswNkRCcUNVNVl2RF8wdHQ1aW82VkkyanVxcXdrZlBZVHYySEJ3QlEiLCJpZCI6ImZjX1lrY0xhNG54Qy1ILXA4NFBfLWJuc0FZXzUifQ%3D%3D"
+    },
+    {
+      "question": "What supplements can help lower blood pressure?",
+      "type": "ai_overview",
+      "page_token": "iNML13icHdBLctowGADg6br3yDL4t0PaMMN04tgmeCIZC8kPbTKy5AcgbAMCxyx7lq5ymBygp0kmq2___f2nN-3u_49LY0x_mk0mwzDc1l1X6_JWdvuJOI2tnEihdSHkbnb_6x7-VHLun5fu02Hpxoz4uVY6Z_GYJo2I2-5KRwhfWOdQrarMDgO-gSWjarWGh6BM-TNq9VC0XybuIXp-BLV1DbLglAEJC-2GxMFVnim89mpHQmCQPV2JJByR9Yao1bRFqxCmtZGL6ZZ4qseZNrl-WBG_B2rFA9pPL1L3HFvSwqzxmR2eIhZgGYTH1OMUJR1gqB3hqZciw1u-gIhZpCH2bxOlQPM0cP1GcWFjlFNyLn1k1k8wRB6JsxE2RYvdlHSbmDUR8plD9gGl28RPd_yqWM9wyg8564ly5B0CwosFfPXcVPIyd26-P-ev1d7M-mNXv8tjKUypXoX52P1ciE-x9YgG",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=iNML13icHdBLctowGADg6br3yDL4t0PaMMN04tgmeCIZC8kPbTKy5AcgbAMCxyx7lq5ymBygp0kmq2___f2nN-3u_49LY0x_mk0mwzDc1l1X6_JWdvuJOI2tnEihdSHkbnb_6x7-VHLun5fu02Hpxoz4uVY6Z_GYJo2I2-5KRwhfWOdQrarMDgO-gSWjarWGh6BM-TNq9VC0XybuIXp-BLV1DbLglAEJC-2GxMFVnim89mpHQmCQPV2JJByR9Yao1bRFqxCmtZGL6ZZ4qseZNrl-WBG_B2rFA9pPL1L3HFvSwqzxmR2eIhZgGYTH1OMUJR1gqB3hqZciw1u-gIhZpCH2bxOlQPM0cP1GcWFjlFNyLn1k1k8wRB6JsxE2RYvdlHSbmDUR8plD9gGl28RPd_yqWM9wyg8564ly5B0CwosFfPXcVPIyd26-P-ev1d7M-mNXv8tjKUypXoX52P1ciE-x9YgG",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgc3VwcGxlbWVudHMgY2FuIGhlbHAgbG93ZXIgYmxvb2QgcHJlc3N1cmU/IiwibGsiOiJHaU56ZFhCd2JHVnRaVzUwY3lCMGJ5QnNiM2RsY2lCaWJHOXZaQ0J3Y21WemMzVnlaUSIsImJzIjoiYzVXUHV3b0NNUkJGc1UxbG5XcnczUW1yVmhiYjJsdG9HN1BqSnBnWG1TejVmWU9paUs2Z3pSU1hjN2h6Mlo3TmR6NUQ4aEN4NlNTQzBxMkNrX0ctZ1JDUnFJc0lna1NvcXdXZnFaOVFkbUdyZ3hJSlJBbVNRdGhBOXBFU25BdEs1Y1ktdGE3V3ZNcF9hLXpJbHJjeTZrSXdhTkVsQWlrY0tEUUJqTThZUDRxbWZQeEtsMFY5SEpOcy01eEIzaUswNkRCcUNVNVl2RF8wdHQ1aW82VkkyanVxcXdrZlBZVHYySEJ3QlEiLCJpZCI6ImZjX1lrY0xhNG54Qy1ILXA4NFBfLWJuc0FZXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgc3VwcGxlbWVudHMgY2FuIGhlbHAgbG93ZXIgYmxvb2QgcHJlc3N1cmU%2FIiwibGsiOiJHaU56ZFhCd2JHVnRaVzUwY3lCMGJ5QnNiM2RsY2lCaWJHOXZaQ0J3Y21WemMzVnlaUSIsImJzIjoiYzVXUHV3b0NNUkJGc1UxbG5XcnczUW1yVmhiYjJsdG9HN1BqSnBnWG1TejVmWU9paUs2Z3pSU1hjN2h6Mlo3TmR6NUQ4aEN4NlNTQzBxMkNrX0ctZ1JDUnFJc0lna1NvcXdXZnFaOVFkbUdyZ3hJSlJBbVNRdGhBOXBFU25BdEs1Y1ktdGE3V3ZNcF9hLXpJbHJjeTZrSXdhTkVsQWlrY0tEUUJqTThZUDRxbWZQeEtsMFY5SEpOcy01eEIzaUswNkRCcUNVNVl2RF8wdHQ1aW82VkkyanVxcXdrZlBZVHYySEJ3QlEiLCJpZCI6ImZjX1lrY0xhNG54Qy1ILXA4NFBfLWJuc0FZXzUifQ%3D%3D"
+    },
+    {
+      "question": "What are some generic names for blood pressure medications?",
+      "type": "ai_overview",
+      "page_token": "YBwyQXicHdBLjtowAABQdd17zHKIk4GqSKhSIM5H49CY-LsZOXYgjJ3PQCDAcs7SVQ_TA_Q0lfqO8D5_uWNn_365NuM4nJez2TRNz4e-P7j6WfftTJ3vnZ5p5VyltF0uvi3Aj71eRZc0XH-kYUFwJJxxzEqsGSjrd5ipZOCv3PiCNhIl5kX6NJGueeCSnkoOYdk6K1o033njxbzjhwKQ5y0kZYl_1jwTJcw87E-e3nl3QQ4PFLstJXOMKP1QRJ5fWf4io-83Zd2aMhcIbu-lD0PCXUrZrRDMbXiQZYyGCidQ8KB5kISM2A6E0HBD47Gp7HzAHfERgGllh0XFQ1m0tzgHBghiwqgxUvk5EiW-1BEad2swbTe44HdwrLo8ZLg_FqTZoogEuwjMmZOZZjIzdLiqGLbcxx3yi6kKhhRb7BXF015fV8HT_8_V274dl8OpP_zWp1qNtXlT4x_7NVb_AKOHiS0",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=YBwyQXicHdBLjtowAABQdd17zHKIk4GqSKhSIM5H49CY-LsZOXYgjJ3PQCDAcs7SVQ_TA_Q0lfqO8D5_uWNn_365NuM4nJez2TRNz4e-P7j6WfftTJ3vnZ5p5VyltF0uvi3Aj71eRZc0XH-kYUFwJJxxzEqsGSjrd5ipZOCv3PiCNhIl5kX6NJGueeCSnkoOYdk6K1o033njxbzjhwKQ5y0kZYl_1jwTJcw87E-e3nl3QQ4PFLstJXOMKP1QRJ5fWf4io-83Zd2aMhcIbu-lD0PCXUrZrRDMbXiQZYyGCidQ8KB5kISM2A6E0HBD47Gp7HzAHfERgGllh0XFQ1m0tzgHBghiwqgxUvk5EiW-1BEad2swbTe44HdwrLo8ZLg_FqTZoogEuwjMmZOZZjIzdLiqGLbcxx3yi6kKhhRb7BXF015fV8HT_8_V274dl8OpP_zWp1qNtXlT4x_7NVb_AKOHiS0",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHNvbWUgZ2VuZXJpYyBuYW1lcyBmb3IgYmxvb2QgcHJlc3N1cmUgbWVkaWNhdGlvbnM/IiwibGsiOiJHaUpuWlc1bGNtbGpJR0pzYjI5a0lIQnlaWE56ZFhKbElHMWxaR2xqWVhScGIyNXoiLCJicyI6ImM1V1B1d29DTVJCRnNVMWxuV3J3M1FtclZoYmIybHRvRzdQakpwZ1htU3o1ZllPaWlLNmd6UlNYYzdoejJaN05kejVEOGhDeDZTU0MwcTJDa19HLWdSQ1JxSXNJZ2tTb3F3V2ZxWjlRZG1Hcmd4SUpSQW1TUXRoQTlwRVNuQXRLNWNZLXRhN1d2TXBfYS16SWxyY3k2a0l3YU5FbEFpa2NLRFFCak04WVA0cW1mUHhLbDBWOUhKTnMtNXhCM2lLMDZEQnFDVTVZdkRfMHR0NWlvNlZJMmp1cXF3a2ZQWVR2MkhCd0JRIiwiaWQiOiJmY19Za2NMYTRueEMtSC1wODRQXy1ibnNBWV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGVrTnFVakEzZWtSb05ERldNM0IzUmpOZlIyWnNVamxPWmt0TlJtRjNSRVY0UkhvNFVYSTNiVjl5Y3psUVYzRXpaVjlYVWs1SGFEbFRXVmhoZERsYWVqVk5RbHBFVGxkQmRGcHJabGh5VDNsSWRtY3hTa3BvU1hCdVVSSVhXV3RqVEdFMGJuaERMVWd0Y0RnMFVGOHRZbTV6UVZrYUlrRklUakJGTjBobVZFcGZkV2wzT1RONmNUYzNPSEJSU0VKaVpYbFRUbkZvV0ZFIiwiZmN2IjoiMyIsImVpIjoiWWtjTGE0bnhDLUgtcDg0UF8tYm5zQVkiLCJxYyI6IkNpVm9hV2RvSUdKc2IyOWtJSEJ5WlhOemRYSmxJSFJ5WldGMGJXVnVkQ0J2Y0hScGIyNXpFQUFZQVgwWHhDNF8iLCJxdWVzdGlvbiI6IldoYXQgYXJlIHNvbWUgZ2VuZXJpYyBuYW1lcyBmb3IgYmxvb2QgcHJlc3N1cmUgbWVkaWNhdGlvbnM%2FIiwibGsiOiJHaUpuWlc1bGNtbGpJR0pzYjI5a0lIQnlaWE56ZFhKbElHMWxaR2xqWVhScGIyNXoiLCJicyI6ImM1V1B1d29DTVJCRnNVMWxuV3J3M1FtclZoYmIybHRvRzdQakpwZ1htU3o1ZllPaWlLNmd6UlNYYzdoejJaN05kejVEOGhDeDZTU0MwcTJDa19HLWdSQ1JxSXNJZ2tTb3F3V2ZxWjlRZG1Hcmd4SUpSQW1TUXRoQTlwRVNuQXRLNWNZLXRhN1d2TXBfYS16SWxyY3k2a0l3YU5FbEFpa2NLRFFCak04WVA0cW1mUHhLbDBWOUhKTnMtNXhCM2lLMDZEQnFDVTVZdkRfMHR0NWlvNlZJMmp1cXF3a2ZQWVR2MkhCd0JRIiwiaWQiOiJmY19Za2NMYTRueEMtSC1wODRQXy1ibnNBWV81In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Hypertension treatment combines [Highlight start] lifestyle changes, prescription medications, and\u2014for select uncontrolled cases\u2014procedural options to lower blood pressure and protect heart, brain, and kidney health [Highlight end] . For most adults, a common treatment goal is under 130/80 mm Hg, tailored to age and other health conditions.",
+        "snippet_highlighted_words": [
+          "[Highlight start] lifestyle changes, prescription medications, and\u2014for select uncontrolled cases\u2014procedural options to lower blood pressure and protect heart, brain, and kidney health [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Lifestyle Changes"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Healthy habits form the foundation of hypertension care and are recommended for everyone with high blood pressure:",
+        "reference_indexes": [
+          1,
+          3,
+          8
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Heart-healthy eating: Follow the DASH diet (rich in fruits, vegetables, whole grains, and low-fat dairy) and cut back on sodium."
+          },
+          {
+            "snippet": "Physical activity: Get regular aerobic and resistance exercise."
+          },
+          {
+            "snippet": "Weight management: Lose excess weight if overweight or obese."
+          },
+          {
+            "snippet": "Tobacco and alcohol: Quit smoking and limit or avoid alcohol.",
+            "reference_indexes": [
+              2,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Medications"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "When lifestyle changes alone are not enough\u2014or right away for higher readings or conditions like diabetes, heart disease, or chronic kidney disease\u2014doctors prescribe antihypertensive drugs. Many people need two or more medications (sometimes in a single combination pill).",
+        "reference_indexes": [
+          0,
+          1,
+          3,
+          6,
+          8
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "First-line classes: Thiazide diuretics (remove excess sodium and water), calcium channel blockers (relax blood vessels), ACE inhibitors (relax blood vessels), and angiotensin II receptor blockers, or ARBs (relax blood vessels).",
+            "reference_indexes": [
+              1,
+              4,
+              12
+            ]
+          },
+          {
+            "snippet": "Additional and specialty options: Beta-blockers, aldosterone receptor blockers (such as spironolactone for resistant hypertension), central-acting agents, vasodilators, and newer options like dual endothelin receptor antagonists.",
+            "reference_indexes": [
+              0,
+              3,
+              5,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Never stop or change blood pressure medication without talking to a healthcare provider, as sudden changes can cause dangerous spikes or side effects.",
+        "reference_indexes": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Procedures for Uncontrolled Hypertension"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For people whose blood pressure stays high despite lifestyle changes and multiple medications, doctors may evaluate for renal denervation, a minimally invasive procedure that targets overactive nerves near the kidneys to help lower blood pressure alongside ongoing care.",
+        "reference_indexes": [
+          5,
+          7
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "You can explore treatment plans, animations, and risk tools through the NHLBI High Blood Pressure Treatment guide, review medication safety and home monitoring on the CDC Managing High Blood Pressure page, or read more on goals and resistant hypertension at Mayo Clinic High Blood Pressure.",
+        "snippet_links": [
+          {
+            "text": "NHLBI High Blood Pressure Treatment",
+            "link": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment"
+          },
+          {
+            "text": "CDC Managing High Blood Pressure",
+            "link": "https://www.cdc.gov/high-blood-pressure/living-with/index.html"
+          },
+          {
+            "text": "Mayo Clinic High Blood Pressure",
+            "link": "https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/diagnosis-treatment/drc-20373417"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "High blood pressure (hypertension) - Diagnosis and treatment - Mayo Clinic",
+        "link": "https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/diagnosis-treatment/drc-20373417",
+        "snippet": "# Medications The type of medicine used to treat hypertension depends on your overall health and how high your blood pressure is. Two or more blood pressure drugs ...",
+        "source": "Mayo Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mayoclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNEKf6Mq02XCX5ezFeNMojyPvGI08cBV0cDfATmyoWq1oB3r2wDr4qhcF-Sx1kJQhNPi-UXbLnE_9l8o0cm8heXh_AgdvmSYSTgDgFYuPp57zPMBovYCqYxVyMO-HXiVIHYOspH25_GpmPa_vYAgvmyVo"
+      },
+      {
+        "index": 1,
+        "title": "High Blood Pressure - Treatment | NHLBI, NIH",
+        "link": "https://www.nhlbi.nih.gov/health/high-blood-pressure/treatment",
+        "snippet": "# Language switcher Watch this video to learn more about treatments for high blood pressure and how they work. Medical Animation Copyright \u00a9 Nucleus Medical Media",
+        "source": "nhlbi, nih (.gov)",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.nhlbi.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp9XSHi5f_6lDU_robK6q8sUCySoM-7APINSpq6yNhQDnCPY1n3v9Pyzo6-K8qIghBsK03hT4vnDq3a9JsjlwtYf-57A2egBa8t9YWE7-ET5OgMlNcZFDiwz9HPeGKWJAnEFGB2HtiHV12249kkHaZITI"
+      },
+      {
+        "index": 2,
+        "title": "Managing High Blood Pressure | High Blood Pressure | CDC",
+        "link": "https://www.cdc.gov/high-blood-pressure/living-with/index.html",
+        "snippet": "Managing your lifestyle and other health conditions can also help support your heart health. * Healthy lifestyle habits Healthy lifestyle habits can help manage hi...",
+        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.cdc.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkD3tUfyVRSeu8Fa4Noe-3GMQyMC0hRoepp7Fr-KKjQWSp6T8fANnl2mbITKcq0Gs1EfIlNDGMBRbaau22bSxECRoGjrpz-RYw7CmRHYbNzpz3aCKjDuUdM5ExadQCiZ1uiqqTbhneaCbXxj2mbVdijeM"
+      },
+      {
+        "index": 3,
+        "title": "Hypertension Treatment & Management: Approach Considerations, Nonpharmacologic Therapy, Pharmacologic Therapy",
+        "link": "https://emedicine.medscape.com/article/241381-treatment",
+        "snippet": "# Hypertension Treatment & Management Approach Considerations Effective management of hypertension requires clinicians and patients to work together to balance pha...",
+        "source": "Medscape",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://emedicine.medscape.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Care and Treatment Options for | American Geriatrics Society | HealthInAging.org",
+        "link": "https://www.healthinaging.org/a-z-topic/high-blood-pressure-hypertension/care-treatment",
+        "snippet": "# Care & Treatment The goal of treatment is to lower blood pressure enough to reduce the risk of heart disease, stroke, memory problems, and other health issues. I...",
+        "source": "HealthInAging.org",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.healthinaging.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 5,
+        "title": "High Blood Pressure Treatment | Mount Sinai - New York",
+        "link": "https://www.mountsinai.org/care/heart/services/hypertension/treatment",
+        "snippet": "# High Blood Pressure Treatment | Mount Sinai * Heart - Cardiology & Cardiovascular Surgery * Our Services * High Blood Pressure (Hypertension) # High Blood Pressu...",
+        "source": "Mount Sinai",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mountsinai.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSA8Mm8v5rWhr_lQaOrhlIt5ZAPOOm_CTyo507NX628e98_5DS-d0Uq1E7APUM_W1Oj6k8-YqtL7sxK-7iGwoom_9rbCxHVA5ZYvFSpWQDHDxfBqm6wZVeh64dzY21mI8HkAWOO4wHx3sClX6vxmrUCYqM"
+      },
+      {
+        "index": 6,
+        "title": "Types of Blood Pressure Medications | American Heart Association",
+        "link": "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/types-of-blood-pressure-medications",
+        "snippet": "# Types of Blood Pressure Medications | American Heart Association * Healthy Living Healthy Living Food Systems Forum Nutrition Security * Health Topics Health Top...",
+        "source": "www.heart.org",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.heart.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2Ich7aPr6ojU_DUdM5ewj16JY9jsR7q_yD4oh5o1yp74stcDES6RAszKLtx4H5-VMpBB7JtEwN20p0NPAkNRgFqVqMj_oU68373-r1OpsQvOcZUedmIztHCbokxBQHyAwh6-RfBoaWjjLq7fqHEFQhgs"
+      },
+      {
+        "index": 7,
+        "title": "High blood pressure treatment options",
+        "link": "https://www.medtronic.com/au-en/patients/conditions-and-treatments/heart-and-vascular/high-blood-pressure/high-blood-pressure-treatment-options.html",
+        "snippet": "# Patients & Caregivers This information is designed to provide you with helpful educational information but is for information purposes only, is not medical advic...",
+        "source": "Medtronic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.medtronic.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 8,
+        "title": "Hypertension in adults: Initial management - UpToDate",
+        "link": "https://www.uptodate.com/contents/hypertension-in-adults-initial-management",
+        "snippet": "Adult hypertension initial management: Lifestyle modifications (DASH diet, sodium reduction, potassium increase, exercise, weight loss, smoking cessation, limited/",
+        "source": "UpToDate",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.uptodate.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 9,
+        "title": "Best Ways to Treat High Blood Pressure",
+        "link": "https://www.youtube.com/watch?t=714&v=n2OArU9k-AU",
+        "snippet": "Several lifestyle changes can significantly lower blood pressure, with more pronounced effects in individuals with hypertension. The DASH (Dietary Approaches to St",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0yAx7eobbjQjKE6fcG9wnpe2c-vI2ywVXblE47t_a3JSxnbejM80Sr7WlSG8kGSMw4Hh8O0QbQJqjXYPMDYSDp-S3bsc0tgKRsWs3FB_tCboOz6P5Ra73m93iT-mUnAIp8e2GSGdgT3VQgzb7s8LMjtsc"
+      },
+      {
+        "index": 10,
+        "title": "A Focus Series on Hypertension: Treatment Algorithm",
+        "link": "https://www.youtube.com/watch?t=14&v=8_Y_fBtHbi0",
+        "snippet": "Lifestyle interventions are the first step in the hypertension treatment algorithm and include smoking cessation, controlling blood glucose and lipids, and moderat",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHYzK9gWOAilZa9Nt6iL7Sd6PqOip3YjVLHaqFWUfEHDjnR7PrE_38ZAji2r0cSbounhbUquc7FKyRjv8EdUNP5hykUZcQTPXnjvGqoq_9iYac9ULCqsMO1SBrsgpZ52Vc8RsYEy-3ar3qnarRQ4BIr_I4"
+      },
+      {
+        "index": 11,
+        "title": "How To Lower Blood Pressure | University of Utah Health",
+        "link": "https://healthcare.utah.edu/cardiovascular/conditions/hypertension/how-to-lower-high-blood-pressure",
+        "snippet": "# How to Reduce Blood Pressure Most doctors will recommend lifestyle changes and natural ways to lower blood pressure for patients with elevated blood pressure, or...",
+        "source": "University of Utah Health",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://healthcare.utah.edu&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdeNo0NmT41ftI2L3s_JMuQjyTIcyDzbGJACF8IK5PePR8BkRlCqmwzd1fKO5q1ineL-uQYjlH18Q1KY0R1dQUq_bUAnZ12v3l8JkfsAGcjht6wftSpGNBF8lPLu-vJFEYUTqMN8c77kB8HHtXrq7kK1g"
+      },
+      {
+        "index": 12,
+        "title": "Initial Treatment of Hypertension",
+        "link": "https://www.youtube.com/watch?t=304&v=23NSzQLa5Ug",
+        "snippet": "The 2017 ACC/AHA guidelines endorse four categories of medications as first-line approaches for managing blood pressure: thiazide diuretics, angiotensin-converting",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBlitlh4woFTtGM6p2eZ0eixz9ZRaKHgWn0kQngamBYyr1B01X6tBPEcv9RmdIIMEgfL1LFg4FXOTcKbHv8F6s3AQO2q8XVVwc4zyCzcS1H_ilqNIDIfT8kV8cODnvV_FCI7lk1aUkS2G1iEjtZVocWCgB"
+      },
+      {
+        "index": 13,
+        "title": "Treatment of hypertension (video)",
+        "link": "https://www.khanacademy.org/science/health-and-medicine/circulatory-system-diseases/hypertension/v/treatment-of-hypertension",
+        "snippet": "The ETH Joint National Committee (JNC8) has proposed guidelines for when to treat patients with high blood pressure and the target blood pressure levels. For indiv",
+        "source": "Khan Academy",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAUVBMVEX___-06NoZw5zU8upFyqgAu44Uv5bs-vZ21rwAvZL8__6h4tHE7eI4xqL3_fxi0bSd381Uza2Y3Mfl-PMvw5yE2sO9697L7-W_6t7Y8eqO3Mduy6cmAAAA4ElEQVR4AayRhw7CMAxE0-G0173X_38o9RAYBJq4I3aedNKdw38qSdPkB8pyipHy7AsqSkK8C1QWH6iqoyDBsa48a1qS67v4pLZ5oq43xb5petPuO4MDqdzIw6jyNBicoDAROzZMLwieB5GR9g2OLYB2DmGWZvRwCV1WAsu6LkCZdWHxkI1tamVj2x7Gmc8dMWLnbvay0LxroNYNwMNc02hb9Z57aDbCugaz46ElcBz833wIA8l0K57nrT3Bx9f1Qpdrz7L9WoT1nVsZGHNJ41b2GIHIxkwmhBMYZtKkCgAA274NQTWW3M8AAAAASUVORK5CYII.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT_sBlzXxowH73mbDZjAMUBUIMTFj8Sak5O4ulP4kwIzst-q2VpgBJbHLRv-CTCm2k2tqmwtPf3zUDZcBNE9pziI5gFGueyKR8Xohh4c5xFHq_ULqAuJno6grEhBtHhJEfl0Sr9zrqHVr9UCzZVL1yURVz"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "TREATMENT OPTIONS FOR HIGH BLOOD PRESSURE A ...",
+      "link": "https://www.facebook.com/swiftmedsug/photos/treatment-options-for-high-blood-pressure-a-number-of-factors-help-your-doctor-d/168838865554233/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.facebook.com/swiftmedsug/photos/treatment-options-for-high-blood-pressure-a-number-of-factors-help-your-doctor-d/168838865554233/&usg=AOvVaw0rd8UyGh_I1z7-zYq3pZ62",
+      "displayed_link": "https://www.facebook.com \u203a swiftmedsug \u203a photos \u203a tr...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+      "date": "Jun 11, 2022",
+      "snippet": "Some of the medications used to treat hypertension include: \u2713Beta-blockers: \u2713ACE inhibitors: Angiotensin \u2026 \u2713Angiotensin II receptor blockers ( ...",
+      "snippet_highlighted_words": [
+        "medications",
+        "hypertension"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Some of the medications used to treat hypertension include: \u2713Beta-blockers: \u2713ACE inhibitors: Angiotensin \u2026",
+          "source_info_link": "https://www.facebook.com/swiftmedsug/photos/treatment-options-for-high-blood-pressure-a-number-of-factors-help-your-doctor-d/168838865554233/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Co0BaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3N3aWZ0bWVkc3VnL3Bob3Rvcy90cmVhdG1lbnQtb3B0aW9ucy1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hLW51bWJlci1vZi1mYWN0b3JzLWhlbHAteW91ci1kb2N0b3ItZC8xNjg4Mzg4NjU1NTQyMzMvEgQaAggAGpQHEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA7gYIABAAGAAgACpvCgRoaWdoFVFKfkAaCGVsZXZhdGVkGgVoaWdocxoMaHlwZXJ0ZW5zaW9uGglpbmNyZWFzZWQaCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50KmMKBWJsb29kFWLVoEAaDGh5cGVydGVuc2lvbhoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqXwoIcHJlc3N1cmUVS1KZQBoCYnAaDGh5cGVydGVuc2lvbhoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKm0KCXRyZWF0bWVudBV7n0FAGgptZWRpY2F0aW9uGgttZWRpY2F0aW9ucxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKj8KB29wdGlvbnMVOhfVPxoMYWx0ZXJuYXRpdmVzGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyjQFodHRwczovL3d3dy5mYWNlYm9vay5jb20vc3dpZnRtZWRzdWcvcGhvdG9zL3RyZWF0bWVudC1vcHRpb25zLWZvci1oaWdoLWJsb29kLXByZXNzdXJlLWEtbnVtYmVyLW9mLWZhY3RvcnMtaGVscC15b3VyLWRvY3Rvci1kLzE2ODgzODg2NTU1NDIzMy86PTxiPlRSRUFUTUVOVCBPUFRJT05TPC9iPiBGT1IgPGI-SElHSCBCTE9PRCBQUkVTU1VSRTwvYj4gQSAuLi5CrQFTb21lIG9mIHRoZSA8Yj5tZWRpY2F0aW9uczwvYj4gdXNlZCB0byB0cmVhdCA8Yj5oeXBlcnRlbnNpb248L2I-IGluY2x1ZGU6IOKck0JldGEtYmxvY2tlcnM6IOKck0FDRSBpbmhpYml0b3JzOiBBbmdpb3RlbnNpbiDigKYg4pyTQW5naW90ZW5zaW4gSUkgcmVjZXB0b3IgYmxvY2tlcnMgKCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Co0BaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3N3aWZ0bWVkc3VnL3Bob3Rvcy90cmVhdG1lbnQtb3B0aW9ucy1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hLW51bWJlci1vZi1mYWN0b3JzLWhlbHAteW91ci1kb2N0b3ItZC8xNjg4Mzg4NjU1NTQyMzMvEgQaAggAGpQHEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA7gYIABAAGAAgACpvCgRoaWdoFVFKfkAaCGVsZXZhdGVkGgVoaWdocxoMaHlwZXJ0ZW5zaW9uGglpbmNyZWFzZWQaCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50KmMKBWJsb29kFWLVoEAaDGh5cGVydGVuc2lvbhoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqXwoIcHJlc3N1cmUVS1KZQBoCYnAaDGh5cGVydGVuc2lvbhoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKm0KCXRyZWF0bWVudBV7n0FAGgptZWRpY2F0aW9uGgttZWRpY2F0aW9ucxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKj8KB29wdGlvbnMVOhfVPxoMYWx0ZXJuYXRpdmVzGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyjQFodHRwczovL3d3dy5mYWNlYm9vay5jb20vc3dpZnRtZWRzdWcvcGhvdG9zL3RyZWF0bWVudC1vcHRpb25zLWZvci1oaWdoLWJsb29kLXByZXNzdXJlLWEtbnVtYmVyLW9mLWZhY3RvcnMtaGVscC15b3VyLWRvY3Rvci1kLzE2ODgzODg2NTU1NDIzMy86PTxiPlRSRUFUTUVOVCBPUFRJT05TPC9iPiBGT1IgPGI-SElHSCBCTE9PRCBQUkVTU1VSRTwvYj4gQSAuLi5CrQFTb21lIG9mIHRoZSA8Yj5tZWRpY2F0aW9uczwvYj4gdXNlZCB0byB0cmVhdCA8Yj5oeXBlcnRlbnNpb248L2I-IGluY2x1ZGU6IOKck0JldGEtYmxvY2tlcnM6IOKck0FDRSBpbmhpYml0b3JzOiBBbmdpb3RlbnNpbiDigKYg4pyTQW5naW90ZW5zaW4gSUkgcmVjZXB0b3IgYmxvY2tlcnMgKCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Facebook"
+    },
+    {
+      "position": 2,
+      "title": "What are the latest methods available to treat high blood ...",
+      "link": "https://www.quora.com/What-are-the-latest-methods-available-to-treat-high-blood-pressure-and-heart-problems",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.quora.com/What-are-the-latest-methods-available-to-treat-high-blood-pressure-and-heart-problems&usg=AOvVaw0dNmLmcexVJq6xWS6uOsiH",
+      "displayed_link": "https://www.quora.com \u203a What-are-the-latest-methods-a...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+      "date": "Jul 30, 2020",
+      "snippet": "At various levels of high blood pressure \u2014different methods are used. Life style modifications. Moderate exercise. To normalise Body weight.",
+      "snippet_highlighted_words": [
+        "Life style modifications"
+      ],
+      "sitelinks": {
+        "list": [
+          {
+            "title": "What types of medications might a doctor prescribe for ...",
+            "link": "https://www.quora.com/What-types-of-medications-might-a-doctor-prescribe-for-blood-pressure-readings-like-mine-and-how-do-they-work",
+            "answer_count": 32,
+            "date": "Sep 12, 2025"
+          },
+          {
+            "title": "What medications are used to treat high blood pressure?",
+            "link": "https://www.quora.com/What-medications-are-used-to-treat-high-blood-pressure",
+            "answer_count": 49,
+            "date": "Jan 23, 2023"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "At various levels of high blood pressure \u2014different methods are used. Life style modifications. Moderate exercise. To normalise Body weight.",
+          "source_info_link": "https://www.quora.com/What-are-the-latest-methods-available-to-treat-high-blood-pressure-and-heart-problems",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmtodHRwczovL3d3dy5xdW9yYS5jb20vV2hhdC1hcmUtdGhlLWxhdGVzdC1tZXRob2RzLWF2YWlsYWJsZS10by10cmVhdC1oaWdoLWJsb29kLXByZXNzdXJlLWFuZC1oZWFydC1wcm9ibGVtcxIEGgIIABrlBhIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkDBBggAEAAYACAAKm8KBGhpZ2gV3mq6QBoIZWxldmF0ZWQaBWhpZ2hzGgxoeXBlcnRlbnNpb24aCWluY3JlYXNlZBoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQqYwoFYmxvb2QV2ubqQBoMaHlwZXJ0ZW5zaW9uGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSpfCghwcmVzc3VyZRV9ruNAGgJicBoMaHlwZXJ0ZW5zaW9uGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqbQoJdHJlYXRtZW50Fa6Ry0AaCm1lZGljYXRpb24aC21lZGljYXRpb25zGgt0aGVyYXBldXRpYxoHdGhlcmFweRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqPwoHb3B0aW9ucxWimbhAGgxhbHRlcm5hdGl2ZXMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJraHR0cHM6Ly93d3cucXVvcmEuY29tL1doYXQtYXJlLXRoZS1sYXRlc3QtbWV0aG9kcy1hdmFpbGFibGUtdG8tdHJlYXQtaGlnaC1ibG9vZC1wcmVzc3VyZS1hbmQtaGVhcnQtcHJvYmxlbXM6S1doYXQgYXJlIHRoZSBsYXRlc3QgPGI-bWV0aG9kczwvYj4gYXZhaWxhYmxlIHRvIHRyZWF0IDxiPmhpZ2ggYmxvb2Q8L2I-IC4uLkKVAUF0IHZhcmlvdXMgbGV2ZWxzIG9mIGhpZ2ggYmxvb2QgcHJlc3N1cmUg4oCUZGlmZmVyZW50IG1ldGhvZHMgYXJlIHVzZWQuIDxiPkxpZmUgc3R5bGUgbW9kaWZpY2F0aW9uczwvYj4uIE1vZGVyYXRlIGV4ZXJjaXNlLiBUbyBub3JtYWxpc2UgQm9keSB3ZWlnaHQuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmtodHRwczovL3d3dy5xdW9yYS5jb20vV2hhdC1hcmUtdGhlLWxhdGVzdC1tZXRob2RzLWF2YWlsYWJsZS10by10cmVhdC1oaWdoLWJsb29kLXByZXNzdXJlLWFuZC1oZWFydC1wcm9ibGVtcxIEGgIIABrlBhIAGgAiACoAMgYIAhICdXM6AEIECAEQAEoAWgByAHoAgkDBBggAEAAYACAAKm8KBGhpZ2gV3mq6QBoIZWxldmF0ZWQaBWhpZ2hzGgxoeXBlcnRlbnNpb24aCWluY3JlYXNlZBoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQqYwoFYmxvb2QV2ubqQBoMaHlwZXJ0ZW5zaW9uGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSpfCghwcmVzc3VyZRV9ruNAGgJicBoMaHlwZXJ0ZW5zaW9uGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqbQoJdHJlYXRtZW50Fa6Ry0AaCm1lZGljYXRpb24aC21lZGljYXRpb25zGgt0aGVyYXBldXRpYxoHdGhlcmFweRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqPwoHb3B0aW9ucxWimbhAGgxhbHRlcm5hdGl2ZXMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJraHR0cHM6Ly93d3cucXVvcmEuY29tL1doYXQtYXJlLXRoZS1sYXRlc3QtbWV0aG9kcy1hdmFpbGFibGUtdG8tdHJlYXQtaGlnaC1ibG9vZC1wcmVzc3VyZS1hbmQtaGVhcnQtcHJvYmxlbXM6S1doYXQgYXJlIHRoZSBsYXRlc3QgPGI-bWV0aG9kczwvYj4gYXZhaWxhYmxlIHRvIHRyZWF0IDxiPmhpZ2ggYmxvb2Q8L2I-IC4uLkKVAUF0IHZhcmlvdXMgbGV2ZWxzIG9mIGhpZ2ggYmxvb2QgcHJlc3N1cmUg4oCUZGlmZmVyZW50IG1ldGhvZHMgYXJlIHVzZWQuIDxiPkxpZmUgc3R5bGUgbW9kaWZpY2F0aW9uczwvYj4uIE1vZGVyYXRlIGV4ZXJjaXNlLiBUbyBub3JtYWxpc2UgQm9keSB3ZWlnaHQuIgIQAUgAWABoAA",
+      "source": "Quora",
+      "read_more_link": "https://www.quora.com/What-are-the-latest-methods-available-to-treat-high-blood-pressure-and-heart-problems#:~:text=At%20various%20levels%20of%20high,To%20normalise%20Body%20weight"
+    },
+    {
+      "position": 3,
+      "title": "23 Effective Ways to Manage High Blood Pressure",
+      "link": "https://www.nanavatimaxhospital.org/blogs/effective-ways-to-manage-high-blood-pressure",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.nanavatimaxhospital.org/blogs/effective-ways-to-manage-high-blood-pressure&usg=AOvVaw2WzOl02WDbj8-0eBTOWMrH",
+      "displayed_link": "https://www.nanavatimaxhospital.org \u203a blogs \u203a effectiv...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAilBMVEUgO3AgN24jXYEgNW4jWH8trawlb4ofMmwsqKotr60vvbUla4gsqqowwrgvvLQkaIcgOW8fMWwkZYUfL2wvubMmd449wLhjysROxL0mdI520Mr___-25uMQt66S2dXE6ugroKUVT3l1prW2zdYgPXHN7uzp-PcgQnRtzccgRXUhS3gwxbopj5wohpfAvvMAAAABJklEQVR4AY2RBbKDQBBEcZkwm4W4ssT1_tf7Tabwbw9reNXUivUv7Hbs47hVcr1B0Q9CSWEQuT3pxjSChRtRMpA-q9KGY0X9pnZ9IhqnYUYEqVstMPFJEWcZE5oTF8hQnKRkqmqmCfAz-1OcERMpMF8slgoQmEnVSlfi1Hqz2e7EzlJxsDMu7a6SxOKqiTPhn_vNJl8ulsQrTKplHYOasDVO5QSdFodKHotUd9zJ8OKcnzebS37es7m29-iaMMazu5UDwog4aSxcfyrJ3a5cJE4tzue9pMrqR_xk5o8nueP1GT90aYvMATG-szEM53t4zwoZqg1Cn-BcF5ai1Aa6vdnERmttGx5sNiQbC2PQluGhjM1JxqeN35f6JQ7p9NZWH10HpH_wBU3iGZ-a7ghUAAAAAElFTkSuQmCC.png",
+      "snippet": "Treatment for hypertension typically involves a combination of lifestyle modifications and targeted medications. What is a Healthy Blood Pressure Reading?",
+      "snippet_highlighted_words": [
+        "lifestyle modifications and targeted medications"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Treatment for hypertension typically involves a combination of lifestyle modifications and targeted medications. What is a Healthy Blood Pressure Reading?",
+          "source_info_link": "https://www.nanavatimaxhospital.org/blogs/effective-ways-to-manage-high-blood-pressure",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAilBMVEUgO3AgN24jXYEgNW4jWH8trawlb4ofMmwsqKotr60vvbUla4gsqqowwrgvvLQkaIcgOW8fMWwkZYUfL2wvubMmd449wLhjysROxL0mdI520Mr___-25uMQt66S2dXE6ugroKUVT3l1prW2zdYgPXHN7uzp-PcgQnRtzccgRXUhS3gwxbopj5wohpfAvvMAAAABJklEQVR4AY2RBbKDQBBEcZkwm4W4ssT1_tf7Tabwbw9reNXUivUv7Hbs47hVcr1B0Q9CSWEQuT3pxjSChRtRMpA-q9KGY0X9pnZ9IhqnYUYEqVstMPFJEWcZE5oTF8hQnKRkqmqmCfAz-1OcERMpMF8slgoQmEnVSlfi1Hqz2e7EzlJxsDMu7a6SxOKqiTPhn_vNJl8ulsQrTKplHYOasDVO5QSdFodKHotUd9zJ8OKcnzebS37es7m29-iaMMazu5UDwog4aSxcfyrJ3a5cJE4tzue9pMrqR_xk5o8nueP1GT90aYvMATG-szEM53t4zwoZqg1Cn-BcF5ai1Aa6vdnERmttGx5sNiQbC2PQluGhjM1JxqeN35f6JQ7p9NZWH10HpH_wBU3iGZ-a7ghUAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClZodHRwczovL3d3dy5uYW5hdmF0aW1heGhvc3BpdGFsLm9yZy9ibG9ncy9lZmZlY3RpdmUtd2F5cy10by1tYW5hZ2UtaGlnaC1ibG9vZC1wcmVzc3VyZRIEGgIIABrJBhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKMGCAAQABgAIAAqbwoEaGlnaBXeVYY_GghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBV-zMM_GgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFRBzwj8aAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVuy-HQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlZodHRwczovL3d3dy5uYW5hdmF0aW1heGhvc3BpdGFsLm9yZy9ibG9ncy9lZmZlY3RpdmUtd2F5cy10by1tYW5hZ2UtaGlnaC1ibG9vZC1wcmVzc3VyZTo2MjMgRWZmZWN0aXZlIFdheXMgdG8gTWFuYWdlIDxiPkhpZ2ggQmxvb2QgUHJlc3N1cmU8L2I-QqEBVHJlYXRtZW50IGZvciBoeXBlcnRlbnNpb24gdHlwaWNhbGx5IGludm9sdmVzIGEgY29tYmluYXRpb24gb2YgPGI-bGlmZXN0eWxlIG1vZGlmaWNhdGlvbnMgYW5kIHRhcmdldGVkIG1lZGljYXRpb25zPC9iPi4gV2hhdCBpcyBhIEhlYWx0aHkgQmxvb2QgUHJlc3N1cmUgUmVhZGluZz8iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClZodHRwczovL3d3dy5uYW5hdmF0aW1heGhvc3BpdGFsLm9yZy9ibG9ncy9lZmZlY3RpdmUtd2F5cy10by1tYW5hZ2UtaGlnaC1ibG9vZC1wcmVzc3VyZRIEGgIIABrJBhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKMGCAAQABgAIAAqbwoEaGlnaBXeVYY_GghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBV-zMM_GgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFRBzwj8aAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVuy-HQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlZodHRwczovL3d3dy5uYW5hdmF0aW1heGhvc3BpdGFsLm9yZy9ibG9ncy9lZmZlY3RpdmUtd2F5cy10by1tYW5hZ2UtaGlnaC1ibG9vZC1wcmVzc3VyZTo2MjMgRWZmZWN0aXZlIFdheXMgdG8gTWFuYWdlIDxiPkhpZ2ggQmxvb2QgUHJlc3N1cmU8L2I-QqEBVHJlYXRtZW50IGZvciBoeXBlcnRlbnNpb24gdHlwaWNhbGx5IGludm9sdmVzIGEgY29tYmluYXRpb24gb2YgPGI-bGlmZXN0eWxlIG1vZGlmaWNhdGlvbnMgYW5kIHRhcmdldGVkIG1lZGljYXRpb25zPC9iPi4gV2hhdCBpcyBhIEhlYWx0aHkgQmxvb2QgUHJlc3N1cmUgUmVhZGluZz8iAhABSABYAGgA",
+      "source": "Nanavati Max Super Speciality Hospital, Mumbai",
+      "read_more_link": "https://www.nanavatimaxhospital.org/blogs/effective-ways-to-manage-high-blood-pressure#:~:text=Treatment%20for%20hypertension%20typically%20involves,a%20Healthy%20Blood%20Pressure%20Reading%3F"
+    },
+    {
+      "position": 4,
+      "title": "Hypertension: What is the best treatment and when should ...",
+      "link": "https://www.mymedicplus.com/blog/hypertension-what-is-the-best-treatment-and-when-should-it-be-taken/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mymedicplus.com/blog/hypertension-what-is-the-best-treatment-and-when-should-it-be-taken/&usg=AOvVaw1r3LA7z0GZUCRNchb7cX1o",
+      "displayed_link": "https://www.mymedicplus.com \u203a blog \u203a hypertension-w...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEUChMcAf8UAesMAfcSGttzw9frq8fioyeWSvN____-30umOut610OgAeMPD2ezW5fKXv-Dj7fYm-kgYAAAAYklEQVR4Ac3QOxKAIAxFUQPyJ4L736ySN2OVQTs5XbgVb_uIjLBq252_uaBViknktSOBKYiVCfC_KMqB2AruPqpxSccj-h-im0QbsqgNb2fFjTEs8DOChel8a8euRyAWaO8uX6kMpQ4BrswAAAAASUVORK5CYII.png",
+      "date": "Nov 25, 2019",
+      "snippet": "the most commonly prescribed first line treatment were Angiotensin converting enzyme (ACE) inhibitors which includes drugs such as Coversyl and ...",
+      "snippet_highlighted_words": [
+        "Angiotensin converting enzyme (ACE) inhibitors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "the most commonly prescribed first line treatment were Angiotensin converting enzyme (ACE) inhibitors which includes drugs such as Coversyl and ...",
+          "source_info_link": "https://www.mymedicplus.com/blog/hypertension-what-is-the-best-treatment-and-when-should-it-be-taken/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEUChMcAf8UAesMAfcSGttzw9frq8fioyeWSvN____-30umOut610OgAeMPD2ezW5fKXv-Dj7fYm-kgYAAAAYklEQVR4Ac3QOxKAIAxFUQPyJ4L736ySN2OVQTs5XbgVb_uIjLBq252_uaBViknktSOBKYiVCfC_KMqB2AruPqpxSccj-h-im0QbsqgNb2fFjTEs8DOChel8a8euRyAWaO8uX6kMpQ4BrswAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmVodHRwczovL3d3dy5teW1lZGljcGx1cy5jb20vYmxvZy9oeXBlcnRlbnNpb24td2hhdC1pcy10aGUtYmVzdC10cmVhdG1lbnQtYW5kLXdoZW4tc2hvdWxkLWl0LWJlLXRha2VuLxIEGgIIABrtBhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMcGCAAQABgAIAAqbwoEaGlnaBXEJmFAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXRAW9AGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFTCIX0AaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVPHbSPxoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFSygoT8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMmVodHRwczovL3d3dy5teW1lZGljcGx1cy5jb20vYmxvZy9oeXBlcnRlbnNpb24td2hhdC1pcy10aGUtYmVzdC10cmVhdG1lbnQtYW5kLXdoZW4tc2hvdWxkLWl0LWJlLXRha2VuLzpNPGI-SHlwZXJ0ZW5zaW9uPC9iPjogV2hhdCBpcyB0aGUgYmVzdCA8Yj50cmVhdG1lbnQ8L2I-IGFuZCB3aGVuIHNob3VsZCBpdCAuLi5CnwF0aGUgbW9zdCBjb21tb25seSBwcmVzY3JpYmVkIGZpcnN0IGxpbmUgdHJlYXRtZW50IHdlcmUgPGI-QW5naW90ZW5zaW4gY29udmVydGluZyBlbnp5bWUgKEFDRSkgaW5oaWJpdG9yczwvYj4gd2hpY2ggaW5jbHVkZXMgZHJ1Z3Mgc3VjaCBhcyBDb3ZlcnN5bCBhbmQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmVodHRwczovL3d3dy5teW1lZGljcGx1cy5jb20vYmxvZy9oeXBlcnRlbnNpb24td2hhdC1pcy10aGUtYmVzdC10cmVhdG1lbnQtYW5kLXdoZW4tc2hvdWxkLWl0LWJlLXRha2VuLxIEGgIIABrtBhICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMcGCAAQABgAIAAqbwoEaGlnaBXEJmFAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXRAW9AGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFTCIX0AaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVPHbSPxoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFSygoT8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMmVodHRwczovL3d3dy5teW1lZGljcGx1cy5jb20vYmxvZy9oeXBlcnRlbnNpb24td2hhdC1pcy10aGUtYmVzdC10cmVhdG1lbnQtYW5kLXdoZW4tc2hvdWxkLWl0LWJlLXRha2VuLzpNPGI-SHlwZXJ0ZW5zaW9uPC9iPjogV2hhdCBpcyB0aGUgYmVzdCA8Yj50cmVhdG1lbnQ8L2I-IGFuZCB3aGVuIHNob3VsZCBpdCAuLi5CnwF0aGUgbW9zdCBjb21tb25seSBwcmVzY3JpYmVkIGZpcnN0IGxpbmUgdHJlYXRtZW50IHdlcmUgPGI-QW5naW90ZW5zaW4gY29udmVydGluZyBlbnp5bWUgKEFDRSkgaW5oaWJpdG9yczwvYj4gd2hpY2ggaW5jbHVkZXMgZHJ1Z3Mgc3VjaCBhcyBDb3ZlcnN5bCBhbmQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "MyMedicPlus"
+    },
+    {
+      "position": 5,
+      "title": "https://blackfriarsmedicalpractice.nhs.uk/Library/...",
+      "link": "https://blackfriarsmedicalpractice.nhs.uk/Library/Conditions/Articles/high-blood-pressure-hypertension/treatment",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://blackfriarsmedicalpractice.nhs.uk/Library/Conditions/Articles/high-blood-pressure-hypertension/treatment&usg=AOvVaw1Ha48NVmRDYWCewjSm1gT5",
+      "displayed_link": "https://blackfriarsmedicalpractice.nhs.uk \u203a treatment",
+      "favicon": "https://serpapi.com/searches/6b0b47617ec029af7bca11bf/images/gWZtwIW3xTBm7G3GflaIqIdLbZG2ns_uWst0FqJUqRU.png",
+      "snippet": "No information is available for this page.",
+      "about_this_result": {
+        "source": {
+          "source_info_link": "https://blackfriarsmedicalpractice.nhs.uk/Library/Conditions/Articles/high-blood-pressure-hypertension/treatment",
+          "icon": "https://serpapi.com/searches/6b0b47617ec029af7bca11bf/images/gWZtwIW3xTBm7G3GflaIqFYUGygz2tS679erra_DWHzAMXO-MMsXtFc8_O6H4_Cw.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnBodHRwczovL2JsYWNrZnJpYXJzbWVkaWNhbHByYWN0aWNlLm5ocy51ay9MaWJyYXJ5L0NvbmRpdGlvbnMvQXJ0aWNsZXMvaGlnaC1ibG9vZC1wcmVzc3VyZS1oeXBlcnRlbnNpb24vdHJlYXRtZW50EgQaAggAGokFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wQIABAAGAAgACpvCgRoaWdoFYOSjj8aCGVsZXZhdGVkGgVoaWdocxoMaHlwZXJ0ZW5zaW9uGglpbmNyZWFzZWQaCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50KmMKBWJsb29kFeU-6z8aDGh5cGVydGVuc2lvbhoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqXwoIcHJlc3N1cmUVn7TiPxoCYnAaDGh5cGVydGVuc2lvbhoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKm0KCXRyZWF0bWVudBXN5as_GgptZWRpY2F0aW9uGgttZWRpY2F0aW9ucxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKj8KB29wdGlvbnMVAAAAABoMYWx0ZXJuYXRpdmVzGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMycGh0dHBzOi8vYmxhY2tmcmlhcnNtZWRpY2FscHJhY3RpY2UubmhzLnVrL0xpYnJhcnkvQ29uZGl0aW9ucy9BcnRpY2xlcy9oaWdoLWJsb29kLXByZXNzdXJlLWh5cGVydGVuc2lvbi90cmVhdG1lbnQ6ACICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnBodHRwczovL2JsYWNrZnJpYXJzbWVkaWNhbHByYWN0aWNlLm5ocy51ay9MaWJyYXJ5L0NvbmRpdGlvbnMvQXJ0aWNsZXMvaGlnaC1ibG9vZC1wcmVzc3VyZS1oeXBlcnRlbnNpb24vdHJlYXRtZW50EgQaAggAGokFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4wQIABAAGAAgACpvCgRoaWdoFYOSjj8aCGVsZXZhdGVkGgVoaWdocxoMaHlwZXJ0ZW5zaW9uGglpbmNyZWFzZWQaCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50KmMKBWJsb29kFeU-6z8aDGh5cGVydGVuc2lvbhoJaGlnaGJsb29kGhFoaWdoYmxvb2RwcmVzc3VyZRoaaGlnaGJsb29kcHJlc3N1cmV0cmVhdG1lbnQaDWJsb29kcHJlc3N1cmUqXwoIcHJlc3N1cmUVn7TiPxoCYnAaDGh5cGVydGVuc2lvbhoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKm0KCXRyZWF0bWVudBXN5as_GgptZWRpY2F0aW9uGgttZWRpY2F0aW9ucxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKj8KB29wdGlvbnMVAAAAABoMYWx0ZXJuYXRpdmVzGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMycGh0dHBzOi8vYmxhY2tmcmlhcnNtZWRpY2FscHJhY3RpY2UubmhzLnVrL0xpYnJhcnkvQ29uZGl0aW9ucy9BcnRpY2xlcy9oaWdoLWJsb29kLXByZXNzdXJlLWh5cGVydGVuc2lvbi90cmVhdG1lbnQ6ACICEAFIAFgAaAA",
+      "source": "blackfriarsmedicalpractice.nhs.uk"
+    },
+    {
+      "position": 6,
+      "title": "High Blood Pressure at Home: Emergency Treatments",
+      "link": "https://californiamobility.com/emergency-treatment-for-high-blood-pressure-at-home/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://californiamobility.com/emergency-treatment-for-high-blood-pressure-at-home/&usg=AOvVaw0OmKQoxZib6Yz7KFECf0oZ",
+      "displayed_link": "https://californiamobility.com \u203a emergency-treatment-for...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAgVBMVEVHcEwAuPEAt_AAt_AAt_AAt_AAt_AAt_AAt_A5utMAuPEAt_AAt_AAt_AAt_AAt_AAt_AAt_AAt_EAt_AAt_AAt_DitDvjtDvjtTzhtT0At_DitDvitDvitDvjtTvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDuF2mzKAAAAK3RSTlMACzqFrMzCeC8DE-v_3W30-lUhSZhdOR0JFLaP__Yor-OghOntbtlXzUe7Z6SGuwAAAZpJREFUeAFiQABA21SBwCAMA4e7OxTm-v8H7toDppml4STtUk03TMuybNNxvc1v-EYQrhHF2tdjzUn4KE1nSPahktuqaBR5nrtZGclV-SbiyopdgEOalqmCv_KxTOIPSc2QCG1eQD_QN5_hVWhmLgKcMP1EhBY9cvRfsVY3y-O27jaax2oZhj3TQYzTDNiKXbe0k4QpDZpRiD2LtRDiMAMydEuBA6pjQwGkx5YAOMQq6U4CMch0GmV6JsAKQ1f1cgYfb2m9V-mFEkGYqN20O3AusGYzV-hdFSANA03-QmDXXqW1bObmya_2DeCBfKZMp8gdZO5vFuCeOqVzOdB-EOLhvZq8cePtUXAD3Eq9bvO-HAHospkN97JdD-qxHCKsKcDjnDCLOGp3Yi5jYDMywBr4Z5ndkQK0RpUSo9LKMRlZc5e2RCyp5031MjCB-zswWbqOnPUPkSXryHFoq8-hdWBsaYuaGvteXyFeAdFlJKmBAiqOnvt-XhiRXJn-5z3g1UsT_obBuyVFyvfL63zQGZ5WlH0URVZv6G_sJ9wvJ8pHpIpDAAAAAElFTkSuQmCC.png",
+      "date": "Sep 8, 2025",
+      "snippet": "Walking, jogging, biking, or strength training for just 30 minutes a day, three to four times a week can help lower your blood pressure. Reduce ...",
+      "snippet_highlighted_words": [
+        "blood pressure"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Walking, jogging, biking, or strength training for just 30 minutes a day, three to four times a week can help lower your blood pressure. Reduce ...",
+          "source_info_link": "https://californiamobility.com/emergency-treatment-for-high-blood-pressure-at-home/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAgVBMVEVHcEwAuPEAt_AAt_AAt_AAt_AAt_AAt_AAt_A5utMAuPEAt_AAt_AAt_AAt_AAt_AAt_AAt_AAt_EAt_AAt_AAt_DitDvjtDvjtTzhtT0At_DitDvitDvitDvjtTvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDvitDuF2mzKAAAAK3RSTlMACzqFrMzCeC8DE-v_3W30-lUhSZhdOR0JFLaP__Yor-OghOntbtlXzUe7Z6SGuwAAAZpJREFUeAFiQABA21SBwCAMA4e7OxTm-v8H7toDppml4STtUk03TMuybNNxvc1v-EYQrhHF2tdjzUn4KE1nSPahktuqaBR5nrtZGclV-SbiyopdgEOalqmCv_KxTOIPSc2QCG1eQD_QN5_hVWhmLgKcMP1EhBY9cvRfsVY3y-O27jaax2oZhj3TQYzTDNiKXbe0k4QpDZpRiD2LtRDiMAMydEuBA6pjQwGkx5YAOMQq6U4CMch0GmV6JsAKQ1f1cgYfb2m9V-mFEkGYqN20O3AusGYzV-hdFSANA03-QmDXXqW1bObmya_2DeCBfKZMp8gdZO5vFuCeOqVzOdB-EOLhvZq8cePtUXAD3Eq9bvO-HAHospkN97JdD-qxHCKsKcDjnDCLOGp3Yi5jYDMywBr4Z5ndkQK0RpUSo9LKMRlZc5e2RCyp5031MjCB-zswWbqOnPUPkSXryHFoq8-hdWBsaYuaGvteXyFeAdFlJKmBAiqOnvt-XhiRXJn-5z3g1UsT_obBuyVFyvfL63zQGZ5WlH0URVZv6G_sJ9wvJ8pHpIpDAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClNodHRwczovL2NhbGlmb3JuaWFtb2JpbGl0eS5jb20vZW1lcmdlbmN5LXRyZWF0bWVudC1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hdC1ob21lLxIEGgIIABrGBhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKAGCAAQABgAIAAqbwoEaGlnaBVWK6NAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBVV-d9AGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFSKs1kAaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVJt4bPxoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlNodHRwczovL2NhbGlmb3JuaWFtb2JpbGl0eS5jb20vZW1lcmdlbmN5LXRyZWF0bWVudC1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hdC1ob21lLzo4PGI-SGlnaCBCbG9vZCBQcmVzc3VyZTwvYj4gYXQgSG9tZTogRW1lcmdlbmN5IFRyZWF0bWVudHNCnwFXYWxraW5nLCBqb2dnaW5nLCBiaWtpbmcsIG9yIHN0cmVuZ3RoIHRyYWluaW5nIGZvciBqdXN0IDMwIG1pbnV0ZXMgYSBkYXksIHRocmVlIHRvIGZvdXIgdGltZXMgYSB3ZWVrIGNhbiBoZWxwIGxvd2VyIHlvdXIgPGI-Ymxvb2QgcHJlc3N1cmU8L2I-LiBSZWR1Y2UmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClNodHRwczovL2NhbGlmb3JuaWFtb2JpbGl0eS5jb20vZW1lcmdlbmN5LXRyZWF0bWVudC1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hdC1ob21lLxIEGgIIABrGBhICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKAGCAAQABgAIAAqbwoEaGlnaBVWK6NAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBVV-d9AGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFSKs1kAaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVJt4bPxoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlNodHRwczovL2NhbGlmb3JuaWFtb2JpbGl0eS5jb20vZW1lcmdlbmN5LXRyZWF0bWVudC1mb3ItaGlnaC1ibG9vZC1wcmVzc3VyZS1hdC1ob21lLzo4PGI-SGlnaCBCbG9vZCBQcmVzc3VyZTwvYj4gYXQgSG9tZTogRW1lcmdlbmN5IFRyZWF0bWVudHNCnwFXYWxraW5nLCBqb2dnaW5nLCBiaWtpbmcsIG9yIHN0cmVuZ3RoIHRyYWluaW5nIGZvciBqdXN0IDMwIG1pbnV0ZXMgYSBkYXksIHRocmVlIHRvIGZvdXIgdGltZXMgYSB3ZWVrIGNhbiBoZWxwIGxvd2VyIHlvdXIgPGI-Ymxvb2QgcHJlc3N1cmU8L2I-LiBSZWR1Y2UmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "California Mobility",
+      "read_more_link": "https://californiamobility.com/emergency-treatment-for-high-blood-pressure-at-home/#:~:text=Walking%2C%20jogging%2C%20biking%2C%20or%20strength,Reduce%20sodium%20in%20your%20diet."
+    },
+    {
+      "position": 7,
+      "title": "Top 8 High Blood Pressure Medications - Heart Health",
+      "link": "https://www.fitterfly.com/blog/top-high-blood-pressure-medications/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.fitterfly.com/blog/top-high-blood-pressure-medications/&usg=AOvVaw3gT0jYZo2bRd4qyyKsRwB_",
+      "displayed_link": "https://www.fitterfly.com \u203a blog \u203a top-high-blood-pressu...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABZklEQVR4Aa3SM5hdURRA4dt_UTuviW3bZhPbNqvYtm2rCce2bdv2rNH1GH-_16GgB0wCbgDhKNyBF0AnoS5AB3GwITeADrUNu9N47ppIY1bOKiglNqdYsxNpuBMN8EnMYegTHwa_C2GddQrZxWWIJgni5VCaUYDbog886HeHU4s_kFgxVMk6JI1elx3ofse9KjD-dyL_EosQ3RSks2e99cDc6BL3-95m97gnrNr0g_c2kbTd9wej0zZVgUFiwDalGFG4gCjjniMWBiVw44YdlebedxYDHlU7OOeRgZocKM3Ix27kQznw_q0nlbZ_9KkIWNP9rgfHbBPQE9QfJjc6g9czXrJ7_BOmLXjLyIN_5SMc-R9JLdwF4CYqmbFZHF_ykakVAcPab7Tb_5c9PwOpwwvx62olx2ezfPNPDOu-sfWdF3UTv7Z-F5KM3CLqcbN1vrIucpOG3RSHayd-7Ze6HYWLg5MEnXIfeBeDG89noAAAAABJRU5ErkJggg.png",
+      "date": "Sep 10, 2024",
+      "snippet": "Top 8 High Blood Pressure Medications \u00b7 1. Diuretics \u00b7 2. Beta-Blockers \u00b7 3. ACE Inhibitors \u00b7 4. Angiotensin II Receptor Blockers (ARBs) \u00b7 5. Calcium ...",
+      "snippet_highlighted_words": [
+        "1. Diuretics"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Top 8 High Blood Pressure Medications \u00b7 1. Diuretics \u00b7 2. Beta-Blockers \u00b7 3. ACE Inhibitors \u00b7 4. Angiotensin II Receptor Blockers (ARBs) \u00b7 5. Calcium ...",
+          "source_info_link": "https://www.fitterfly.com/blog/top-high-blood-pressure-medications/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABZklEQVR4Aa3SM5hdURRA4dt_UTuviW3bZhPbNqvYtm2rCce2bdv2rNH1GH-_16GgB0wCbgDhKNyBF0AnoS5AB3GwITeADrUNu9N47ppIY1bOKiglNqdYsxNpuBMN8EnMYegTHwa_C2GddQrZxWWIJgni5VCaUYDbog886HeHU4s_kFgxVMk6JI1elx3ofse9KjD-dyL_EosQ3RSks2e99cDc6BL3-95m97gnrNr0g_c2kbTd9wej0zZVgUFiwDalGFG4gCjjniMWBiVw44YdlebedxYDHlU7OOeRgZocKM3Ix27kQznw_q0nlbZ_9KkIWNP9rgfHbBPQE9QfJjc6g9czXrJ7_BOmLXjLyIN_5SMc-R9JLdwF4CYqmbFZHF_ykakVAcPab7Tb_5c9PwOpwwvx62olx2ezfPNPDOu-sfWdF3UTv7Z-F5KM3CLqcbN1vrIucpOG3RSHayd-7Ze6HYWLg5MEnXIfeBeDG89noAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL3d3dy5maXR0ZXJmbHkuY29tL2Jsb2cvdG9wLWhpZ2gtYmxvb2QtcHJlc3N1cmUtbWVkaWNhdGlvbnMvEgQaAggAGucGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMMGCAAQABgAIAAqbwoEaGlnaBV9_XlAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXuzAFBGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFXQC_0AaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVYwMFQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFc2Ggz8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMkNodHRwczovL3d3dy5maXR0ZXJmbHkuY29tL2Jsb2cvdG9wLWhpZ2gtYmxvb2QtcHJlc3N1cmUtbWVkaWNhdGlvbnMvOkJUb3AgOCA8Yj5IaWdoIEJsb29kIFByZXNzdXJlIE1lZGljYXRpb25zPC9iPiAtIEEgUEIgSGVhbHRoIENvbXBhbnlCyAFUb3AgOCBIaWdoIEJsb29kIFByZXNzdXJlIE1lZGljYXRpb25zICZtaWRkb3Q7IDxiPjEuIERpdXJldGljczwvYj4gJm1pZGRvdDsgMi4gQmV0YS1CbG9ja2VycyAmbWlkZG90OyAzLiBBQ0UgSW5oaWJpdG9ycyAmbWlkZG90OyA0LiBBbmdpb3RlbnNpbiBJSSBSZWNlcHRvciBCbG9ja2VycyAoQVJCcykgJm1pZGRvdDsgNS4gQ2FsY2l1bSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkNodHRwczovL3d3dy5maXR0ZXJmbHkuY29tL2Jsb2cvdG9wLWhpZ2gtYmxvb2QtcHJlc3N1cmUtbWVkaWNhdGlvbnMvEgQaAggAGucGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMMGCAAQABgAIAAqbwoEaGlnaBV9_XlAGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXuzAFBGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFXQC_0AaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQVYwMFQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFc2Ggz8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMkNodHRwczovL3d3dy5maXR0ZXJmbHkuY29tL2Jsb2cvdG9wLWhpZ2gtYmxvb2QtcHJlc3N1cmUtbWVkaWNhdGlvbnMvOkJUb3AgOCA8Yj5IaWdoIEJsb29kIFByZXNzdXJlIE1lZGljYXRpb25zPC9iPiAtIEEgUEIgSGVhbHRoIENvbXBhbnlCyAFUb3AgOCBIaWdoIEJsb29kIFByZXNzdXJlIE1lZGljYXRpb25zICZtaWRkb3Q7IDxiPjEuIERpdXJldGljczwvYj4gJm1pZGRvdDsgMi4gQmV0YS1CbG9ja2VycyAmbWlkZG90OyAzLiBBQ0UgSW5oaWJpdG9ycyAmbWlkZG90OyA0LiBBbmdpb3RlbnNpbiBJSSBSZWNlcHRvciBCbG9ja2VycyAoQVJCcykgJm1pZGRvdDsgNS4gQ2FsY2l1bSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Fitterfly",
+      "read_more_link": "https://www.fitterfly.com/blog/top-high-blood-pressure-medications/#:~:text=Top%208%20High%20Blood%20Pressure,Medications&text=1.%20Diuretics&text=2.%20Beta%2DBlockers&text=3.%20ACE%20Inhibitors&text=4.%20Angiotensin%20II%20Receptor%20Blockers,(ARBs)&text=5.%20Calcium%20Channel%20Blockers"
+    },
+    {
+      "position": 8,
+      "title": "Steps You Can Take to Reduce The Symptoms of High ...",
+      "link": "https://www.intercoastalmedical.com/2022/01/07/steps-you-can-take-to-reduce-the-symptoms-of-high-blood-pressure/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.intercoastalmedical.com/2022/01/07/steps-you-can-take-to-reduce-the-symptoms-of-high-blood-pressure/&usg=AOvVaw2dQToTcWSYjD0Zsm5QS1zP",
+      "displayed_link": "https://www.intercoastalmedical.com \u203a 2022/01/07 \u203a ste...",
+      "favicon": "https://serpapi.com/searches/6b0b47617ec029af7bca11bf/images/gWZtwIW3xTBm7G3GflaIqKgPCLKaE_81fuoVC2tsT8E.png",
+      "date": "Jan 7, 2022",
+      "snippet": "Limit your alcohol and caffeine intake Reduce your stress and anxiety levels Increase your intake of plant-based foods and avoid high-sugar, ...",
+      "snippet_highlighted_words": [
+        "Limit your alcohol and caffeine intake"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Limit your alcohol and caffeine intake Reduce your stress and anxiety levels Increase your intake of plant-based foods and avoid high-sugar,  ...",
+          "source_info_link": "https://www.intercoastalmedical.com/2022/01/07/steps-you-can-take-to-reduce-the-symptoms-of-high-blood-pressure/",
+          "icon": "https://serpapi.com/searches/6b0b47617ec029af7bca11bf/images/gWZtwIW3xTBm7G3GflaIqD1V88G2YDyMwlJAwvdMC5mAUHXOUfWudxS2mwRfYfus.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnBodHRwczovL3d3dy5pbnRlcmNvYXN0YWxtZWRpY2FsLmNvbS8yMDIyLzAxLzA3L3N0ZXBzLXlvdS1jYW4tdGFrZS10by1yZWR1Y2UtdGhlLXN5bXB0b21zLW9mLWhpZ2gtYmxvb2QtcHJlc3N1cmUvEgQaAggAGukGEgAaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQMUGCAAQABgAIAAqbwoEaGlnaBW0E81AGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXFtfJAGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFY3j-UAaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQV0oTPQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFdqUQz8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMnBodHRwczovL3d3dy5pbnRlcmNvYXN0YWxtZWRpY2FsLmNvbS8yMDIyLzAxLzA3L3N0ZXBzLXlvdS1jYW4tdGFrZS10by1yZWR1Y2UtdGhlLXN5bXB0b21zLW9mLWhpZ2gtYmxvb2QtcHJlc3N1cmUvOkJTdGVwcyBZb3UgQ2FuIFRha2UgdG8gUmVkdWNlIFRoZSBTeW1wdG9tcyBvZiA8Yj5IaWdoIEJsb29kPC9iPiAuLi5CnQE8Yj5MaW1pdCB5b3VyIGFsY29ob2wgYW5kIGNhZmZlaW5lIGludGFrZTwvYj4gUmVkdWNlIHlvdXIgc3RyZXNzIGFuZCBhbnhpZXR5IGxldmVscyBJbmNyZWFzZSB5b3VyIGludGFrZSBvZiBwbGFudC1iYXNlZCBmb29kcyBhbmQgYXZvaWQgaGlnaC1zdWdhciwgJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnBodHRwczovL3d3dy5pbnRlcmNvYXN0YWxtZWRpY2FsLmNvbS8yMDIyLzAxLzA3L3N0ZXBzLXlvdS1jYW4tdGFrZS10by1yZWR1Y2UtdGhlLXN5bXB0b21zLW9mLWhpZ2gtYmxvb2QtcHJlc3N1cmUvEgQaAggAGukGEgAaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQMUGCAAQABgAIAAqbwoEaGlnaBW0E81AGghlbGV2YXRlZBoFaGlnaHMaDGh5cGVydGVuc2lvbhoJaW5jcmVhc2VkGgloaWdoYmxvb2QaEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudCpjCgVibG9vZBXFtfJAGgxoeXBlcnRlbnNpb24aCWhpZ2hibG9vZBoRaGlnaGJsb29kcHJlc3N1cmUaGmhpZ2hibG9vZHByZXNzdXJldHJlYXRtZW50Gg1ibG9vZHByZXNzdXJlKl8KCHByZXNzdXJlFY3j-UAaAmJwGgxoeXBlcnRlbnNpb24aEWhpZ2hibG9vZHByZXNzdXJlGhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoNYmxvb2RwcmVzc3VyZSptCgl0cmVhdG1lbnQV0oTPQBoKbWVkaWNhdGlvbhoLbWVkaWNhdGlvbnMaC3RoZXJhcGV1dGljGgd0aGVyYXB5GhpoaWdoYmxvb2RwcmVzc3VyZXRyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucyo_CgdvcHRpb25zFdqUQz8aDGFsdGVybmF0aXZlcxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMnBodHRwczovL3d3dy5pbnRlcmNvYXN0YWxtZWRpY2FsLmNvbS8yMDIyLzAxLzA3L3N0ZXBzLXlvdS1jYW4tdGFrZS10by1yZWR1Y2UtdGhlLXN5bXB0b21zLW9mLWhpZ2gtYmxvb2QtcHJlc3N1cmUvOkJTdGVwcyBZb3UgQ2FuIFRha2UgdG8gUmVkdWNlIFRoZSBTeW1wdG9tcyBvZiA8Yj5IaWdoIEJsb29kPC9iPiAuLi5CnQE8Yj5MaW1pdCB5b3VyIGFsY29ob2wgYW5kIGNhZmZlaW5lIGludGFrZTwvYj4gUmVkdWNlIHlvdXIgc3RyZXNzIGFuZCBhbnhpZXR5IGxldmVscyBJbmNyZWFzZSB5b3VyIGludGFrZSBvZiBwbGFudC1iYXNlZCBmb29kcyBhbmQgYXZvaWQgaGlnaC1zdWdhciwgJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Intercoastal Medical Group"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Immediate treatment for high blood pressure at home",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=Immediate+treatment+for+high+blood+pressure+at+home&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Immediate+treatment+for+high+blood+pressure+at+home"
+    },
+    {
+      "block_position": 1,
+      "query": "Home remedy for high blood pressure",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=Home+remedy+for+high+blood+pressure&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Home+remedy+for+high+blood+pressure"
+    },
+    {
+      "block_position": 1,
+      "query": "Best medicine for high blood pressure",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=Best+medicine+for+high+blood+pressure&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Best+medicine+for+high+blood+pressure"
+    },
+    {
+      "block_position": 1,
+      "query": "High Blood medicine name",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=High+Blood+medicine+name&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=High+Blood+medicine+name"
+    },
+    {
+      "block_position": 1,
+      "query": "Vitamins to avoid with high blood pressure",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=Vitamins+to+avoid+with+high+blood+pressure&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Vitamins+to+avoid+with+high+blood+pressure"
+    },
+    {
+      "block_position": 1,
+      "query": "What to eat when BP is high",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=What+to+eat+when+BP+is+high&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=What+to+eat+when+BP+is+high"
+    },
+    {
+      "block_position": 1,
+      "query": "Natural remedies for high blood pressure",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=Natural+remedies+for+high+blood+pressure&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Natural+remedies+for+high+blood+pressure"
+    },
+    {
+      "block_position": 1,
+      "query": "High BP range",
+      "link": "https://www.google.com/search?sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&q=High+BP+range&sa=X&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ1QJ6BAhNEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=High+BP+range"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "How to manage essential hypertension for a long time",
+      "link": "https://connect.mayoclinic.org/discussion/how-to-manage-essential-hypertension-for-a-long-time/",
+      "date": "3 years ago",
+      "source": "Mayo Clinic Connect",
+      "answers": [
+        {
+          "link": "https://connect.mayoclinic.org/discussion/how-to-manage-essential-hypertension-for-a-long-time/"
+        }
+      ]
+    },
+    {
+      "title": "What types of medications might a doctor prescribe for blood pressure ...",
+      "link": "https://www.quora.com/What-types-of-medications-might-a-doctor-prescribe-for-blood-pressure-readings-like-mine-and-how-do-they-work",
+      "date": "1 year ago",
+      "extensions": [
+        "30+ answers"
+      ],
+      "source": "Quora",
+      "answers": [
+        {
+          "link": "https://www.quora.com/What-types-of-medications-might-a-doctor-prescribe-for-blood-pressure-readings-like-mine-and-how-do-they-work?top_ans=1477743884653776",
+          "extensions": [
+            "Top answer",
+            "a year ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=10&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8NMDegQISRAU",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=10&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAE",
+      "3": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=20&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAG",
+      "4": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=30&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAI",
+      "5": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=40&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAK",
+      "6": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=50&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAM",
+      "7": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=60&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAO",
+      "8": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=70&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAQ",
+      "9": "https://www.google.com/search?q=high+blood+pressure+treatment+options&sca_esv=77692d23b0ac7bc4&hl=en&gl=us&sxsrf=AKL5yDhfnJ9_qV368h_5PZecC20N60MIJg:1795901282202&ei=YkcLa4nxC-H-p84P_-bnsAY&start=80&sa=N&sstk=AYl2yk829dk5g7AfxMs5_o3D3r2OtbKEplJRz6PpTLszdmFM_1u1_pMvd-rU-_c-0UjVdfFcR7BwO-P7FI_9DSU9o7KlwCVqr4pDIg&ved=2ahUKEwiJqujPzauYAxVh_8kDHX_zGWYQ8tMDegQISRAS"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=high+blood+pressure+treatment+options&start=80"
+    }
+  }
+}
