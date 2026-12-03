@@ -1,0 +1,653 @@
+{
+  "search_metadata": {
+    "id": "6b11948a311b65f0d457ec26",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/tfx6AFoi7spZ78PTpiBynBhjBt7q60VO2uzBTW36KAU/6b11948a311b65f0d457ec26.json",
+    "markdown_endpoint": "https://serpapi.com/searches/tfx6AFoi7spZ78PTpiBynBhjBt7q60VO2uzBTW36KAU/6b11948a311b65f0d457ec26.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/tfx6AFoi7spZ78PTpiBynBhjBt7q60VO2uzBTW36KAU/6b11948a311b65f0d457ec26.json_with_pixel_position",
+    "created_at": "2026-12-03 16:10:50 UTC",
+    "processed_at": "2026-12-03 16:10:50 UTC",
+    "google_url": "https://www.google.com/search?q=type+2+diabetes+treatment+options&oq=type+2+diabetes+treatment+options&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/tfx6AFoi7spZ78PTpiBynBhjBt7q60VO2uzBTW36KAU/6b11948a311b65f0d457ec26.html",
+    "total_time_taken": 0.6
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "type 2 diabetes treatment options",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "type 2 diabetes treatment options",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What's better for a type 2 diabetic?",
+      "type": "ai_overview",
+      "page_token": "h_-niXicHdDBToMwAIDh-Ai-hEfXwqZxyWJkK0wyOgelZVwWaNmAFqhS3eTo0bOP4MmH8QF8Go2n__gl_9unqlr5c2ZKY3Q_HY2Ox-PloesOqrjkXTPK-teWj3imVJ5xOb26voK3ez5Dz8iZP947mzhEWyUUaw5jTGiFUWlwQh9yTwWkOZlw4egVUyfu3QTrRERFc7MmdajYMmRBLbYpwDYBbpBTtS9U6EX1ncXkKYmIgwtPvETWSYvB79duBzcWmDCJ_WBwKWPC5oMEqc3HeevD1E5lkeiaQE0iQBPhUYtaYYTjCeAL1axY6WM0abCtCXFLSCo4z60xyIALN63uixi6CVAZjmmP5cRBZaoxdaMtSfu0TleBVIN4hTQfSsNiv_Uq34nQ-BgScU-W_kLUOP7zq7-6xHZQ1gpMag4oonMMdXix5y8z--L_5my3b8xUP3WHL_5UZKYQu8x8y_OP9187h4iU",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=h_-niXicHdDBToMwAIDh-Ai-hEfXwqZxyWJkK0wyOgelZVwWaNmAFqhS3eTo0bOP4MmH8QF8Go2n__gl_9unqlr5c2ZKY3Q_HY2Ox-PloesOqrjkXTPK-teWj3imVJ5xOb26voK3ez5Dz8iZP947mzhEWyUUaw5jTGiFUWlwQh9yTwWkOZlw4egVUyfu3QTrRERFc7MmdajYMmRBLbYpwDYBbpBTtS9U6EX1ncXkKYmIgwtPvETWSYvB79duBzcWmDCJ_WBwKWPC5oMEqc3HeevD1E5lkeiaQE0iQBPhUYtaYYTjCeAL1axY6WM0abCtCXFLSCo4z60xyIALN63uixi6CVAZjmmP5cRBZaoxdaMtSfu0TleBVIN4hTQfSsNiv_Uq34nQ-BgScU-W_kLUOP7zq7-6xHZQ1gpMag4oonMMdXix5y8z--L_5my3b8xUP3WHL_5UZKYQu8x8y_OP9187h4iU",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCdzIGJldHRlciBmb3IgYSB0eXBlIDIgZGlhYmV0aWM/IiwibGsiOiJHaU4zYUdGMEozTWdZbVYwZEdWeUlHWnZjaUJoSUhSNWNHVWdNaUJrYVdGaVpYUnBZdyIsImJzIjoiYzRYUFB3dkNNQkFGY0Z4dmNqVkZlT0NmNHVLUUw5QkJjQk1IQi1kcnZMWkJiU1NKaU5fZUtGS3BJSzd2Zmp6ZTBZYW0tNFpqSGxCS2pPSlJPUTlHdkY4RUdnZkxLYmFtMERNMXVmMTN0S2I4V1FmMmd0Z0lERi1EQkxpcUx5VVVPbE9qbjFmYTBYekY3WGVNMnFGa2MwUjBhSjBfODZuUUM1V2JKUG1fcFMwdGUtTVNyVnNYMG00WWI5TlRsbDl2ZlRhT1ZkYjF2YlVOSFI0T0hnIiwiaWQiOiJmY19pNVFSYTZsZjZLMklzdy1VbzhtWUJnXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCdzIGJldHRlciBmb3IgYSB0eXBlIDIgZGlhYmV0aWM%2FIiwibGsiOiJHaU4zYUdGMEozTWdZbVYwZEdWeUlHWnZjaUJoSUhSNWNHVWdNaUJrYVdGaVpYUnBZdyIsImJzIjoiYzRYUFB3dkNNQkFGY0Z4dmNqVkZlT0NmNHVLUUw5QkJjQk1IQi1kcnZMWkJiU1NKaU5fZUtGS3BJSzd2Zmp6ZTBZYW0tNFpqSGxCS2pPSlJPUTlHdkY4RUdnZkxLYmFtMERNMXVmMTN0S2I4V1FmMmd0Z0lERi1EQkxpcUx5VVVPbE9qbjFmYTBYekY3WGVNMnFGa2MwUjBhSjBfODZuUUM1V2JKUG1fcFMwdGUtTVNyVnNYMG00WWI5TlRsbDl2ZlRhT1ZkYjF2YlVOSFI0T0hnIiwiaWQiOiJmY19pNVFSYTZsZjZLMklzdy1VbzhtWUJnXzUifQ%3D%3D"
+    },
+    {
+      "question": "What are the causes of type 2 diabetes?",
+      "type": "ai_overview",
+      "page_token": "sRE-UnicHdBRToMwGADgeAQv4aNbYWpcspigLW7RLjD4C30xpWVD2wKOKoNHH332CD55GA_gaTSe4Eu-t0_zWOufI1Y513bzyaTv-9Nd0-xMeSobOxHdUMuJFMYUQur5-cU5utrKBe664LrpgyiNcW6UYampNsg0kaaDQhwKG_UlU8siiesy4abw-ZkI4ZbW3GdpNVCyeoHb3MuzaGTAn8XUxcK2HXgOQcp9wK0nPdSLGx5SXXUqAR2lZ4EiMd5MY8Tw4eUuJUhBRYtrNBYZsZxFTpl4DeGfgitPJArz0DVx2I0Mz1AOl22iUZ-NgSuI3hCrUQqritqDpbobNhn17wBe1yHikZViqckyeQoIncJepfFwr2F2PwYZeGSmdBWu8aVXTOlNzla2rOXJVr4u_JP_sMXD1rp5u292X3JfCleqB-G-9fHH-y_wc4Cs",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=sRE-UnicHdBRToMwGADgeAQv4aNbYWpcspigLW7RLjD4C30xpWVD2wKOKoNHH332CD55GA_gaTSe4Eu-t0_zWOufI1Y513bzyaTv-9Nd0-xMeSobOxHdUMuJFMYUQur5-cU5utrKBe664LrpgyiNcW6UYampNsg0kaaDQhwKG_UlU8siiesy4abw-ZkI4ZbW3GdpNVCyeoHb3MuzaGTAn8XUxcK2HXgOQcp9wK0nPdSLGx5SXXUqAR2lZ4EiMd5MY8Tw4eUuJUhBRYtrNBYZsZxFTpl4DeGfgitPJArz0DVx2I0Mz1AOl22iUZ-NgSuI3hCrUQqritqDpbobNhn17wBe1yHikZViqckyeQoIncJepfFwr2F2PwYZeGSmdBWu8aVXTOlNzla2rOXJVr4u_JP_sMXD1rp5u292X3JfCleqB-G-9fHH-y_wc4Cs",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGNhdXNlcyBvZiB0eXBlIDIgZGlhYmV0ZXM/IiwibGsiOiJHaGxqWVhWelpYTWdiMllnZEhsd1pTQXlJR1JwWVdKbGRHVnoiLCJicyI6ImM0WFBQd3ZDTUJBRmNGeHZjalZGZU9DZjR1S1FMOUJCY0JNSEItZHJ2TFpCYlNTSmlOX2VLRktwSUs3dmZqemUwWWFtLTRaakhsQktqT0pST1E5R3ZGOEVHZ2ZMS2JhbTBETTF1ZjEzdEtiOFdRZjJndGdJREYtREJMaXFMeVVVT2xPam4xZmEwWHpGN1hlTTJxRmtjMFIwYUowXzg2blFDNVdiSlBtX3BTMHRlLU1TclZzWDBtNFliOU5UbGw5dmZUYU9WZGIxdmJVTkhSNE9IZyIsImlkIjoiZmNfaTVRUmE2bGY2SzJJc3ctVW84bVlCZ181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGNhdXNlcyBvZiB0eXBlIDIgZGlhYmV0ZXM%2FIiwibGsiOiJHaGxqWVhWelpYTWdiMllnZEhsd1pTQXlJR1JwWVdKbGRHVnoiLCJicyI6ImM0WFBQd3ZDTUJBRmNGeHZjalZGZU9DZjR1S1FMOUJCY0JNSEItZHJ2TFpCYlNTSmlOX2VLRktwSUs3dmZqemUwWWFtLTRaakhsQktqT0pST1E5R3ZGOEVHZ2ZMS2JhbTBETTF1ZjEzdEtiOFdRZjJndGdJREYtREJMaXFMeVVVT2xPam4xZmEwWHpGN1hlTTJxRmtjMFIwYUowXzg2blFDNVdiSlBtX3BTMHRlLU1TclZzWDBtNFliOU5UbGw5dmZUYU9WZGIxdmJVTkhSNE9IZyIsImlkIjoiZmNfaTVRUmE2bGY2SzJJc3ctVW84bVlCZ181In0%3D"
+    },
+    {
+      "question": "Can type 2 diabetes go back to normal?",
+      "type": "ai_overview",
+      "page_token": "TURlynicHdBNctowGIDh6RFyiSyDJROSMsNkxkEkuFgZbP0gbTKyPsBEwnZBCcbLLrvOEbLqYXqAnKaZnuCd5_314Xe1-_wWqhDa43gwOJ1OV9um2fr1lW32A3M813ZgjfelsW48uhmhu42dkFeS3P-cJ0ueE-XByxfY5QIw9PS8wreY4_aNO9LrVTtXTp3NAxx1nQwtTmcZR0UpU2PjfCT2ED0RvbSIRwp3XDnwbEqJZEDLuH1a1iReMDgY1wVAdGimnlh-i02sY96Lgkaw0F9t7tBQyiBZ1ClwwmePswWL0JzjvFc8CIvSkRCJo76SxVRfF4ya4lH34FCmeRpRkt6XWF1niFbC05hUuqViViimj_pFLzLnezgjUfZVkDytH3ZpUpDhKWcwkwRYyZIvc5cWzrtl1Gm-8j-kFLWNQpPvv9eXG_s2iS__35w8b_Zh3B6a7R97WJuwhmcT_rqL99__AOTAiL8",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=TURlynicHdBNctowGIDh6RFyiSyDJROSMsNkxkEkuFgZbP0gbTKyPsBEwnZBCcbLLrvOEbLqYXqAnKaZnuCd5_314Xe1-_wWqhDa43gwOJ1OV9um2fr1lW32A3M813ZgjfelsW48uhmhu42dkFeS3P-cJ0ueE-XByxfY5QIw9PS8wreY4_aNO9LrVTtXTp3NAxx1nQwtTmcZR0UpU2PjfCT2ED0RvbSIRwp3XDnwbEqJZEDLuH1a1iReMDgY1wVAdGimnlh-i02sY96Lgkaw0F9t7tBQyiBZ1ClwwmePswWL0JzjvFc8CIvSkRCJo76SxVRfF4ya4lH34FCmeRpRkt6XWF1niFbC05hUuqViViimj_pFLzLnezgjUfZVkDytH3ZpUpDhKWcwkwRYyZIvc5cWzrtl1Gm-8j-kFLWNQpPvv9eXG_s2iS__35w8b_Zh3B6a7R97WJuwhmcT_rqL99__AOTAiL8",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiQ2FuIHR5cGUgMiBkaWFiZXRlcyBnbyBiYWNrIHRvIG5vcm1hbD8iLCJsayI6IkdpZGpZVzRnWVNCMGVYQmxJRElnWkdsaFltVjBaWE1nWjI4Z1ltRmpheUIwYnlCdWIzSnRZV3ciLCJicyI6ImM0WFBQd3ZDTUJBRmNGeHZjalZGZU9DZjR1S1FMOUJCY0JNSEItZHJ2TFpCYlNTSmlOX2VLRktwSUs3dmZqemUwWWFtLTRaakhsQktqT0pST1E5R3ZGOEVHZ2ZMS2JhbTBETTF1ZjEzdEtiOFdRZjJndGdJREYtREJMaXFMeVVVT2xPam4xZmEwWHpGN1hlTTJxRmtjMFIwYUowXzg2blFDNVdiSlBtX3BTMHRlLU1TclZzWDBtNFliOU5UbGw5dmZUYU9WZGIxdmJVTkhSNE9IZyIsImlkIjoiZmNfaTVRUmE2bGY2SzJJc3ctVW84bVlCZ181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiQ2FuIHR5cGUgMiBkaWFiZXRlcyBnbyBiYWNrIHRvIG5vcm1hbD8iLCJsayI6IkdpZGpZVzRnWVNCMGVYQmxJRElnWkdsaFltVjBaWE1nWjI4Z1ltRmpheUIwYnlCdWIzSnRZV3ciLCJicyI6ImM0WFBQd3ZDTUJBRmNGeHZjalZGZU9DZjR1S1FMOUJCY0JNSEItZHJ2TFpCYlNTSmlOX2VLRktwSUs3dmZqemUwWWFtLTRaakhsQktqT0pST1E5R3ZGOEVHZ2ZMS2JhbTBETTF1ZjEzdEtiOFdRZjJndGdJREYtREJMaXFMeVVVT2xPam4xZmEwWHpGN1hlTTJxRmtjMFIwYUowXzg2blFDNVdiSlBtX3BTMHRlLU1TclZzWDBtNFliOU5UbGw5dmZUYU9WZGIxdmJVTkhSNE9IZyIsImlkIjoiZmNfaTVRUmE2bGY2SzJJc3ctVW84bVlCZ181In0%3D"
+    },
+    {
+      "question": "What are the diagnostic criteria for diabetes?",
+      "type": "ai_overview",
+      "page_token": "LQXXkXicHdBfToMwHMDxeAQv4eM2hlO3ZDFh0iluJS3w6-DFQOlWoYVmNPvDo48-ewSfPIwH8DQaL_DNJ9-3T_Xa1D8XTFprutlweDweB7u23Skx4K0e5t254UOeK1XkvJ7d3N4491s-97vOW7RHjyTUT1WpWIKAVHTMq-AEY4hDNA0LTW2qiUNiyNa9AvEoe7IJpGCnRYjkQ84sRI0HxXL6wLXpSy1dUaFD0RgS94mD3aCJG1hRNtnzDcIlMzZxjMU9nSRAXFiM-mSEgdWY_DUo9afPmVu2KeBwXSVnUsEkBXMtFo7MfPknUVKAqgqXjyN2FyFdOwkEEuuTxnV3jjbYXQEcwqWTEc3zpxo9xZWH8AgmUVyycGlXYkkz2nvdmt1dU21S7poANyhf1_7Vlh_m7tX_sPnLVtuZ2be7L74XuRXlS26_68uP91_T0ICX",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=LQXXkXicHdBfToMwHMDxeAQv4eM2hlO3ZDFh0iluJS3w6-DFQOlWoYVmNPvDo48-ewSfPIwH8DQaL_DNJ9-3T_Xa1D8XTFprutlweDweB7u23Skx4K0e5t254UOeK1XkvJ7d3N4491s-97vOW7RHjyTUT1WpWIKAVHTMq-AEY4hDNA0LTW2qiUNiyNa9AvEoe7IJpGCnRYjkQ84sRI0HxXL6wLXpSy1dUaFD0RgS94mD3aCJG1hRNtnzDcIlMzZxjMU9nSRAXFiM-mSEgdWY_DUo9afPmVu2KeBwXSVnUsEkBXMtFo7MfPknUVKAqgqXjyN2FyFdOwkEEuuTxnV3jjbYXQEcwqWTEc3zpxo9xZWH8AgmUVyycGlXYkkz2nvdmt1dU21S7poANyhf1_7Vlh_m7tX_sPnLVtuZ2be7L74XuRXlS26_68uP91_T0ICX",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGRpYWdub3N0aWMgY3JpdGVyaWEgZm9yIGRpYWJldGVzPyIsImxrIjoiR2h0a2FXRmlaWFJsY3lCa2FXRm5ibTl6YVhNZ1kzSnBkR1Z5YVdFIiwiYnMiOiJjNFhQUHd2Q01CQUZjRnh2Y2pWRmVPQ2Y0dUtRTDlCQmNCTUhCLWRydkxaQmJTU0ppTl9lS0ZLcElLN3ZmanplMFlhbS00WmpIbEJLak9KUk9ROUd2RjhFR2dmTEtiYW0wRE0xdWYxM3RLYjhXUWYyZ3RnSURGLURCTGlxTHlVVU9sT2puMWZhMFh6RjdYZU0ycUZrYzBSMGFKMF84Nm5RQzVXYkpQbV9wUzB0ZS1NU3JWc1gwbTRZYjlOVGxsOXZmVGFPVmRiMXZiVU5IUjRPSGciLCJpZCI6ImZjX2k1UVJhNmxmNksySXN3LVVvOG1ZQmdfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaFFuWlpWbmR6YjNock1WWnJVV1JUWDFsYVNFSkxRVUZMU0ZobmRYWnpTbkpZWlhKRlEyVndNMlkxZDNOaWRtZHRVVFZqTFZwU1NIRlZkMDVLZFd0dFlrVk9kMGh3VkVGaGJscE5URnBQWjA5eVlreHpUMDh0TFVwTVVSSVdhVFZSVW1FMmJHWTJTekpKYzNjdFZXODRiVmxDWnhvaVFVaE9NRVUzUldGTGVHTjJXWGgzVjNkcmVXMVRXbGRZVFdad1VXdGFTR3czUVEiLCJmY3YiOiIzIiwiZWkiOiJpNVFSYTZsZjZLMklzdy1VbzhtWUJnIiwicWMiOiJDaUYwZVhCbElESWdaR2xoWW1WMFpYTWdkSEpsWVhSdFpXNTBJRzl3ZEdsdmJuTVFBQmdCZlE0UFJqOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGRpYWdub3N0aWMgY3JpdGVyaWEgZm9yIGRpYWJldGVzPyIsImxrIjoiR2h0a2FXRmlaWFJsY3lCa2FXRm5ibTl6YVhNZ1kzSnBkR1Z5YVdFIiwiYnMiOiJjNFhQUHd2Q01CQUZjRnh2Y2pWRmVPQ2Y0dUtRTDlCQmNCTUhCLWRydkxaQmJTU0ppTl9lS0ZLcElLN3ZmanplMFlhbS00WmpIbEJLak9KUk9ROUd2RjhFR2dmTEtiYW0wRE0xdWYxM3RLYjhXUWYyZ3RnSURGLURCTGlxTHlVVU9sT2puMWZhMFh6RjdYZU0ycUZrYzBSMGFKMF84Nm5RQzVXYkpQbV9wUzB0ZS1NU3JWc1gwbTRZYjlOVGxsOXZmVGFPVmRiMXZiVU5IUjRPSGciLCJpZCI6ImZjX2k1UVJhNmxmNksySXN3LVVvOG1ZQmdfNSJ9"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Managing type 2 diabetes usually starts with [Highlight start] lifestyle changes and metformin, then expands to other medications, insulin, or surgery [Highlight end] depending on how your blood sugar responds. Because everyone's body and health history are different, doctors tailor treatment to your blood sugar goals, weight, and heart or kidney health.",
+        "snippet_highlighted_words": [
+          "[Highlight start] lifestyle changes and metformin, then expands to other medications, insulin, or surgery [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Lifestyle Changes"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Daily habits form the foundation of care and can dramatically lower blood sugar.",
+        "reference_indexes": [
+          1,
+          8
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Nutrition: Focus on non-starchy vegetables, lean proteins, complex carbs, and healthy fats (like olive oil, nuts, and avocados). Working with a registered dietitian can help build a realistic meal plan.",
+            "reference_indexes": [
+              2,
+              4,
+              8
+            ]
+          },
+          {
+            "snippet": "Physical activity: Regular movement helps muscles use glucose for energy and improves insulin sensitivity.",
+            "reference_indexes": [
+              1,
+              3,
+              5
+            ]
+          },
+          {
+            "snippet": "Weight management: Reaching and maintaining a lower body weight can meaningfully improve blood sugar and reduce complications.",
+            "reference_indexes": [
+              1,
+              4
+            ]
+          },
+          {
+            "snippet": "Sleep, stress, and blood sugar tracking: Getting enough sleep, managing stress, and checking blood sugar (via fingersticks or a continuous glucose monitor) help you see how daily life affects your levels.",
+            "reference_indexes": [
+              4,
+              5,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Medications"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "When diet and exercise aren't enough on their own, doctors often prescribe medications\u2014sometimes combining more than one. You can review the full breakdown of oral and injectable diabetes medications from the American Diabetes Association to see how different classes work.",
+        "snippet_links": [
+          {
+            "text": "oral and injectable diabetes medications from the American Diabetes Association",
+            "link": "https://diabetes.org/health-wellness/medication/oral-other-injectable-diabetes-medications"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Metformin: Usually the first-line pill; it lowers sugar made by the liver and helps your body use insulin better. Stomach upset can happen early on, especially if not taken with food."
+          },
+          {
+            "snippet": "GLP-1 and dual GLP-1/GIP agonists: Often injectable medications that boost insulin release after meals, slow digestion, support weight loss, and protect heart or kidney health in many patients."
+          },
+          {
+            "snippet": "SGLT2 inhibitors: Pills that help your kidneys flush extra glucose out through urine, often offering heart and kidney benefits along with weight management support."
+          },
+          {
+            "snippet": "DPP-4 inhibitors: Pills that help raise insulin when blood sugar rises after meals and tend to be weight-neutral."
+          },
+          {
+            "snippet": "Sulfonylureas and meglitinides: Medications that prompt the pancreas to release more insulin. They lower blood sugar effectively but carry a higher risk of low blood sugar (hypoglycemia) and potential weight gain."
+          },
+          {
+            "snippet": "Thiazolidinediones (TZDs): Oral drugs that improve insulin sensitivity in muscle, fat, and liver cells, though they can cause fluid retention or weight gain.",
+            "reference_indexes": [
+              0,
+              2,
+              3,
+              5,
+              6,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Insulin Therapy"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Some people start insulin early, while others add it later as type 2 diabetes progresses or during illness or surgery. Long-acting insulin keeps baseline levels steady, while mealtime insulin covers spikes after eating, delivered via pens, syringes, or an insulin pump. Low blood sugar is the main side effect to watch for.",
+        "reference_indexes": [
+          0,
+          2,
+          3,
+          11
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Weight-Loss (Bariatric) Surgery"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For adults with type 2 diabetes and obesity\u2014typically when blood sugar or related conditions are hard to control\u2014bariatric surgery can lead to significant weight loss and sometimes remission. It requires lifelong nutrition, movement, and follow-up care.",
+        "reference_indexes": [
+          0,
+          4,
+          7
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Type 2 diabetes - Diagnosis and treatment - Mayo Clinic",
+        "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199",
+        "snippet": "# Tracking your blood sugar Diabetes medicines If you can't stay at your target blood sugar level with diet and exercise, your healthcare team may prescribe diabet...",
+        "source": "Mayo Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mayoclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFj_5_0dkAWoXVkAYNXDFQLHQVjczkQrJNjtVaB3sFi-pIbKdrWIooqSd8DHflVR5WuSpNHFmu11_EBYW5Vrk2aC-mABtm_v2pfuXdo42nsqWo50yb2i8FITI1G3zq5Sai7q_DND6ODW7xFw5LdcHnTvg"
+      },
+      {
+        "index": 1,
+        "title": "Type 2 diabetes: Which medication is best for me? - Harvard Health",
+        "link": "https://www.harvardhealth.org/blog/type-2-diabetes-which-medication-is-best-for-me-2020110521256",
+        "snippet": "# What is type 2 diabetes? Type 2 diabetes is a chronic disease where the body's ability to use glucose or sugar as fuel is impaired. Our bodies produce a hormone ...",
+        "source": "Harvard Health",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.harvardhealth.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIFxlNGuHCT2-uyn_SNVsouIjeC9jMeHCu-Is6InsW7MfM0oD4F84VnY585Vv-I-x4kodi7ZVejLECSwejBrs6M3S-0ZRCzuLqlWBrZ4DAgJOpS8pk_eYVMEnVtoJag9rZ6-eStRz_Ca2Sqq32-ONrLLM"
+      },
+      {
+        "index": 2,
+        "title": "Type 2 Diabetes: What It Is, Causes, Symptoms & Treatment",
+        "link": "https://my.clevelandclinic.org/health/diseases/21501-type-2-diabetes",
+        "snippet": "The following blood tests help your healthcare provider diagnose Type 2 diabetes: * Fasting plasma glucose test: You typically get this test in the morning after a...",
+        "source": "Cleveland Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://my.clevelandclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThgwJNTWQHf6VPlQLQGBr-Upxo52ovVZ2WK2ZEh1cQjPGokBHDCxMtCzjw5vs_MyOnCOv0LSjHzsg3oUdnNSu9FRszlakZOOd8Umqb_7kDVWNNe-j9NrIYVHWa8quwxNfAM_5l1W7Dksdy2kyhBUv10KI"
+      },
+      {
+        "index": 3,
+        "title": "What Are My Options for Type 2 Diabetes Medications? | ADA",
+        "link": "https://diabetes.org/health-wellness/medication/oral-other-injectable-diabetes-medications",
+        "snippet": "# Oral & Injectable Medications for Type 2 Diabetes People with type 2 diabetes can use various medications other than insulin to help manage their diabetes effect...",
+        "source": "American Diabetes Association",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://diabetes.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 4,
+        "title": "Treatment and Management of Type 1 and Type 2 Diabetes Explained",
+        "link": "https://www.youtube.com/watch?t=6&v=4Zrvv9HboOY",
+        "snippet": "Meeting with a physician and a certified diabetes educator helps manage diabetes through lifestyle changes, medication, and blood sugar monitoring. Losing 5-7% of ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLd0tg3jCMxErIvQ7tchHkMLpIhPdxyps2lQjQPGYQknqTyPYVN4tak3joy8qN9vqO6MKL8pcXXP92N2bUjFZTfR4DUixhP3HOZpt__XHK-WDtR9rMWUz0726BUh6DEQqubDYeh9cVngQrobDN3e9xthY"
+      },
+      {
+        "index": 5,
+        "title": "Treatment Options for Type 2 Diabetes",
+        "link": "https://www.youtube.com/watch?t=5&v=MjHiAO0Hpi8",
+        "snippet": "Lifestyle adjustments, including a healthy diet, regular exercise, weight loss, and smoking cessation, are crucial initial steps for managing high blood glucose in...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVN5TXR6hJ-xf1HzcZzZDF_2hoW5sbvWboxov6qsEeFytK0jUQJYHGT6zUt_Ust3aYRhdGwxViSFKJ8GsnzKCok4HlishpmLJS7xt45hQhRBmuNTY3db_m5Qk0WC1PJmp-ZwDFdxtFchLMBDhpSF0oHa8"
+      },
+      {
+        "index": 6,
+        "title": "Diabetes Type 2 Treatment - DRIF",
+        "link": "https://diabetesresearch.org/diabetes-type-2-treatment/",
+        "snippet": "# Type 2 Diabetes Treatment * There are several tests your healthcare provider might use to diagnose type 2 diabetes. These include the A1C test (also called the g...",
+        "source": "diabetesresearch.org",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://diabetesresearch.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKZBg4oF-sjapjoigZN1Bw-UptcilZ0YewXuyG7ZlOw2rQ3rpCqtHMFQC6TVcvmmQTLIl4mCnv865QvwDqlx-HPruc8CzU1ccC8juYBZS7cRxgnSrn8pI8gLC5jNDzQPEz7jdI5eN-dmpPtlzu_cXd5e0"
+      },
+      {
+        "index": 7,
+        "title": "Insulin, Medicines, & Other Diabetes Treatments - NIDDK",
+        "link": "https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments",
+        "snippet": "# On this page: * Taking insulin or other diabetes medicines is often part of treating diabetes. In addition to making healthy food and beverage choices, getting p...",
+        "source": "National Institutes of Health (NIH) | (.gov)",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.niddk.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLNRUxsJqite6AVhqKMb-UQcuVwfIXyfcC_XWB_Fkoxq1ZQBX0I6vviklEberepu_vJ9pKox86ej5uwHBkLiZkZkG-Ri8vGx_a2GWr3vmk3xHbpuGMqAaB5vPv5xaDOKkddVJIqNw4H1eT8fOySiMZXgA"
+      },
+      {
+        "index": 8,
+        "title": "Treatments for Diabetes (Nonpharmacologic) - Endocrinology Advisor",
+        "link": "https://www.endocrinologyadvisor.com/ddi/treatments-for-diabetes-nonpharmacologic/",
+        "snippet": "# History and Epidemiology of Diabetes * The American Diabetes Association (ADA) criteria to diagnose diabetes, includes fasting plasma glucose level, 2-hour plasm...",
+        "source": "Endocrinology Advisor",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.endocrinologyadvisor.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGPwGpQcToO7RBPnW_qaF_jE5YQXVZTzX9QAaB69GP3AP9_5Qvw-8l5lSknuMKyytQVSDfJqL3CiC1aF8kR5SLMBuADCaHdjGaoZ163PLvrAThcuzPiCE0U1r2Q9d3tnE2eQ2mOULMnIiaJxOY74V26fY"
+      },
+      {
+        "index": 9,
+        "title": "Medication Options for Type 2 Diabetes | Ask the Experts | Sharecare",
+        "link": "https://www.youtube.com/watch?v=5BA-a7zzik4",
+        "snippet": "Six commonly prescribed classes of medications help lower blood glucose levels in people with type 2 diabetes. Metformin, a biguanide, is the most common first-lin...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zDhafk86oUpb4aNXhbN-BatBi7ZZCY5fRh7zmvRC896HznbWP-9xuVtZEt6wvi2c7FWjaq_XSei2hg5EvKC0Uq-XhJ5fMCSa-QPjEMRK8cCpGWAjysPtrDYC80DZ9vr4JTeiqE8r-mf5ocNrN7uMJrk"
+      },
+      {
+        "index": 10,
+        "title": "Medication for Type 2 Diabetes | NYU Langone Health",
+        "link": "https://nyulangone.org/conditions/type-2-diabetes/treatments/medication-for-type-2-diabetes",
+        "snippet": "# Medication for Type 2 Diabetes Oral Medications For people with mild to moderate type 2 diabetes, medications taken by mouth are effective in controlling blood s...",
+        "source": "NYU Langone Health",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://nyulangone.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 11,
+        "title": "Treatment Options for Type 2 Diabetes",
+        "link": "https://resources.healthgrades.com/video/diabetes-video-center/treatment-options-for-type-2-diabetes",
+        "snippet": "The initial treatment for type 2 diabetes involves exercise and diet to achieve and maintain a normal weight, which can alleviate symptoms and reduce future risks.",
+        "source": "Healthgrades Health Library",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEUAAAACAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAup8dkwAAAAAEXRSTlMAUJ-_jzDP_xBAgCDvYN-vcA83FIUAAAC2SURBVHgBvZBHEsMwDMRWle7S_1-bcFZKJa-GuwFeiJsIMaWUi6dLFZIXDNZt52RQf8ikjuIUufQZRTaA87Ogf0IviV8fxfCZ_ljR5LtYN33E4QuQxODDM_C9GXRgpd9XIP_5E0BRr1nGbvitlbAVYBNJev9iw1LHnnSHnfv4oKvXoFxygnwW5Cg6LQdmYXtpsAt67t0qLM_C9ywsbxTB87OIYXqvENez8D0L35NzepeeIv2NPABbGQ4oAvBLLgAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX3eyEt2eH4uloC1EaUXAcIIdnonmYNo-NDmh4zP1o0qihSrkgMS5poSfaT9AXxkeKYUKeY_LZRRrkrNB-MVwhpKjlLmDR1Gfu7Oi0MRP_WjZ4Qy6VmXziODEXEP9o0bL9N24yqvs4MZ6dT1DS21NaQC4"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Type 2 diabetes | Health Library",
+      "link": "https://www.mhsystem.org/health-library/con-20155616/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mhsystem.org/health-library/con-20155616/&usg=AOvVaw1nBo9X35reB9cUy6AgJcKJ",
+      "displayed_link": "https://www.mhsystem.org \u203a con-20155616",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEVHcEwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXzY7KiPAAAAEXRSTlMAQpjJ9P9QpGIwIhKAtYrp2og2_cEAAAF8SURBVHgBbZMBqishEARLtVVHjd7_tJ83wuYnpAAW2KIbYZo3hJiylFMs_CJKtXWz3mpWHXwxlToPtvTig507H9jOg4eh-qvSuICU5bjX9vkjSYPLXrLLXtBUgpNTxpkZgdkAUy1qXLLteAs6wiT1obbV1MlSI_fhJTHhAkFq0AnakfQnsOoNuMKQ-s2WXQETBHGFodbcyCvIjgvkwstTIKlRsvdPgvJwIVZSc2HoJMoJyjG-mFL37nLYAYhbjeQhlaAqgtYBupABQwLTwakqkNT9xxXUYh4qaQE0NfV6iswFrxCoHMrxgBdxZvM_XaT2LcQ_YXcXynmeqZJ-CLESBGgEBTFvRSXN3VCAXEAdmtRZWQYwdDamvcAExARdGrT3MyccFVgLPEK9aWqsdO_DNE8y2dB4H0xVeD9zaMPuOz4nhyeEK0zO0uSc_P_RGk35Cjknhvb7aBny8h66f1oDOLKP4djv4Ty8tD6nF_li1Ge80cf7g3Lnfz7m_w_xCw_jOSu_SgAAAABJRU5ErkJggg.png",
+      "date": "Oct 15, 2026",
+      "snippet": "There's no cure for type 2 diabetes. Losing weight, eating well and exercising can help manage the condition. diabetes medicines or insulin ...",
+      "snippet_highlighted_words": [
+        "Losing weight, eating well and exercising can help manage the condition"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "There's no cure for type 2 diabetes. Losing weight, eating well and exercising can help manage the condition. diabetes medicines or insulin  ...",
+          "source_info_link": "https://www.mhsystem.org/health-library/con-20155616/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEVHcEwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXwARXzY7KiPAAAAEXRSTlMAQpjJ9P9QpGIwIhKAtYrp2og2_cEAAAF8SURBVHgBbZMBqishEARLtVVHjd7_tJ83wuYnpAAW2KIbYZo3hJiylFMs_CJKtXWz3mpWHXwxlToPtvTig507H9jOg4eh-qvSuICU5bjX9vkjSYPLXrLLXtBUgpNTxpkZgdkAUy1qXLLteAs6wiT1obbV1MlSI_fhJTHhAkFq0AnakfQnsOoNuMKQ-s2WXQETBHGFodbcyCvIjgvkwstTIKlRsvdPgvJwIVZSc2HoJMoJyjG-mFL37nLYAYhbjeQhlaAqgtYBupABQwLTwakqkNT9xxXUYh4qaQE0NfV6iswFrxCoHMrxgBdxZvM_XaT2LcQ_YXcXynmeqZJ-CLESBGgEBTFvRSXN3VCAXEAdmtRZWQYwdDamvcAExARdGrT3MyccFVgLPEK9aWqsdO_DNE8y2dB4H0xVeD9zaMPuOz4nhyeEK0zO0uSc_P_RGk35Cjknhvb7aBny8h66f1oDOLKP4djv4Ty8tD6nF_li1Ge80cf7g3Lnfz7m_w_xCw_jOSu_SgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL3d3dy5taHN5c3RlbS5vcmcvaGVhbHRoLWxpYnJhcnkvY29uLTIwMTU1NjE2LxIEGgIIABqGBhIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkDiBQgAEAAYACAAKkAKBHR5cGUVHLGIQBoFdHlwZXMaBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50KkoKATIV2r-EQBoCaWkaA3R3bxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcypjCghkaWFiZXRlcxUXIIxAGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMaEWRpYWJldGVzdHJlYXRtZW50Gg1pdjtwO2RpYWJldGVzKosBCgl0cmVhdG1lbnQVHBS1PxoEY3VyZRoKbWF5b2NsaW5pYxoIcmVtZWRpZXMaC3RoZXJhcGV1dGljGgd0aGVyYXB5Ggp0cmVhdG1lbnRzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GhFkaWFiZXRlc3RyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucypUCgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHY2hvaWNlcxoKbWF5b2NsaW5pYxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMjVodHRwczovL3d3dy5taHN5c3RlbS5vcmcvaGVhbHRoLWxpYnJhcnkvY29uLTIwMTU1NjE2LzonPGI-VHlwZSAyIGRpYWJldGVzPC9iPiB8IEhlYWx0aCBMaWJyYXJ5QqABVGhlcmUmIzM5O3Mgbm8gY3VyZSBmb3IgdHlwZSAyIGRpYWJldGVzLiA8Yj5Mb3Npbmcgd2VpZ2h0LCBlYXRpbmcgd2VsbCBhbmQgZXhlcmNpc2luZyBjYW4gaGVscCBtYW5hZ2UgdGhlIGNvbmRpdGlvbjwvYj4uIGRpYWJldGVzIG1lZGljaW5lcyBvciBpbnN1bGluICZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjVodHRwczovL3d3dy5taHN5c3RlbS5vcmcvaGVhbHRoLWxpYnJhcnkvY29uLTIwMTU1NjE2LxIEGgIIABqGBhIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkDiBQgAEAAYACAAKkAKBHR5cGUVHLGIQBoFdHlwZXMaBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50KkoKATIV2r-EQBoCaWkaA3R3bxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcypjCghkaWFiZXRlcxUXIIxAGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMaEWRpYWJldGVzdHJlYXRtZW50Gg1pdjtwO2RpYWJldGVzKosBCgl0cmVhdG1lbnQVHBS1PxoEY3VyZRoKbWF5b2NsaW5pYxoIcmVtZWRpZXMaC3RoZXJhcGV1dGljGgd0aGVyYXB5Ggp0cmVhdG1lbnRzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GhFkaWFiZXRlc3RyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucypUCgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHY2hvaWNlcxoKbWF5b2NsaW5pYxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMjVodHRwczovL3d3dy5taHN5c3RlbS5vcmcvaGVhbHRoLWxpYnJhcnkvY29uLTIwMTU1NjE2LzonPGI-VHlwZSAyIGRpYWJldGVzPC9iPiB8IEhlYWx0aCBMaWJyYXJ5QqABVGhlcmUmIzM5O3Mgbm8gY3VyZSBmb3IgdHlwZSAyIGRpYWJldGVzLiA8Yj5Mb3Npbmcgd2VpZ2h0LCBlYXRpbmcgd2VsbCBhbmQgZXhlcmNpc2luZyBjYW4gaGVscCBtYW5hZ2UgdGhlIGNvbmRpdGlvbjwvYj4uIGRpYWJldGVzIG1lZGljaW5lcyBvciBpbnN1bGluICZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Memorial Health System"
+    },
+    {
+      "position": 2,
+      "title": "Managing and Controlling Type 2 Diabetes | WWMG Blog",
+      "link": "https://www.wwmedgroup.com/blog/managing-and-controlling-type-2-diabetes",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.wwmedgroup.com/blog/managing-and-controlling-type-2-diabetes&usg=AOvVaw229BEQ6TvdkbBSMWpubCsJ",
+      "displayed_link": "https://www.wwmedgroup.com \u203a Blog",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwGXHIAdYMAdYMAdoQAdYMAe4cAdYMNM1YAdYMAdYMAd4QAdoQAdYMAdYMOKlEOLFIOLFIOLFIOLVIOLVIOK1EOLVIOLVIOLVIOLVIOKU8OLVIOLFL6vrp9AAAAHXRSTlMADJZeLLMSeQX_4h1C9NA-E497nfBW46z_ziW8apXKQMgAAAEVSURBVHgBddAFAsMgEATAw4pD3P__zrKl3ubiGWwhFOOCUFJdCKU1Pcto62R5emU5NMQoniactUmS59Zazigka91DL8qWUj648oiaaXymADK5Ccmij9TRoo9UN2TZkGk7I2ofjFs0yGSjMF1fsB9G0hYq6gRJhqhpnGbgMj2VpZt6T3laKi5rpueIeGrK63LHolsd0UksWfltX1647I2sgaRwSbJ5ecelR6CqgbXLJy6tqZvAmemGbxwOErGgoAP2iVAdbQkI-0bE5RwB_yDiMoaA_xBxEfAH5zrYPtfpP3N2x_JWx_GJ9Db6TN_YPGfbtx-kxzqnTL9ojqnuhfmDVPe7begf0jZjQvqH0AkTnqAZD3rHK2ehLTJzHASrAAAAAElFTkSuQmCC.png",
+      "snippet": "Managing type 2 diabetes can be a lot of work, including changing your diet, taking up exercise, learning to inject insulin, taking daily medications, ...",
+      "snippet_highlighted_words": [
+        "changing your diet, taking up exercise, learning to inject insulin, taking daily medications"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Managing type 2 diabetes can be a lot of work, including changing your diet, taking up exercise, learning to inject insulin, taking daily medications, ...",
+          "source_info_link": "https://www.wwmedgroup.com/blog/managing-and-controlling-type-2-diabetes",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcEwGXHIAdYMAdYMAdoQAdYMAe4cAdYMNM1YAdYMAdYMAd4QAdoQAdYMAdYMOKlEOLFIOLFIOLFIOLVIOLVIOK1EOLVIOLVIOLVIOLVIOKU8OLVIOLFL6vrp9AAAAHXRSTlMADJZeLLMSeQX_4h1C9NA-E497nfBW46z_ziW8apXKQMgAAAEVSURBVHgBddAFAsMgEATAw4pD3P__zrKl3ubiGWwhFOOCUFJdCKU1Pcto62R5emU5NMQoniactUmS59Zazigka91DL8qWUj648oiaaXymADK5Ccmij9TRoo9UN2TZkGk7I2ofjFs0yGSjMF1fsB9G0hYq6gRJhqhpnGbgMj2VpZt6T3laKi5rpueIeGrK63LHolsd0UksWfltX1647I2sgaRwSbJ5ecelR6CqgbXLJy6tqZvAmemGbxwOErGgoAP2iVAdbQkI-0bE5RwB_yDiMoaA_xBxEfAH5zrYPtfpP3N2x_JWx_GJ9Db6TN_YPGfbtx-kxzqnTL9ojqnuhfmDVPe7begf0jZjQvqH0AkTnqAZD3rHK2ehLTJzHASrAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkhodHRwczovL3d3dy53d21lZGdyb3VwLmNvbS9ibG9nL21hbmFnaW5nLWFuZC1jb250cm9sbGluZy10eXBlLTItZGlhYmV0ZXMSBBoCCAAaswYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjwYIABAAGAAgACpACgR0eXBlFWIxskAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudCpKCgEyFbjKqkAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMqYwoIZGlhYmV0ZXMV4m7IQBoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzGhFkaWFiZXRlc3RyZWF0bWVudBoNaXY7cDtkaWFiZXRlcyqLAQoJdHJlYXRtZW50FXWeSD8aBGN1cmUaCm1heW9jbGluaWMaCHJlbWVkaWVzGgt0aGVyYXBldXRpYxoHdGhlcmFweRoKdHJlYXRtZW50cxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoRZGlhYmV0ZXN0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqVAoHb3B0aW9ucxVS-H4_GgxhbHRlcm5hdGl2ZXMaB2Nob2ljZXMaCm1heW9jbGluaWMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJIaHR0cHM6Ly93d3cud3dtZWRncm91cC5jb20vYmxvZy9tYW5hZ2luZy1hbmQtY29udHJvbGxpbmctdHlwZS0yLWRpYWJldGVzOjtNYW5hZ2luZyBhbmQgQ29udHJvbGxpbmcgPGI-VHlwZSAyIERpYWJldGVzPC9iPiB8IFdXTUcgQmxvZ0KmAU1hbmFnaW5nIHR5cGUgMiBkaWFiZXRlcyBjYW4gYmUgYSBsb3Qgb2Ygd29yaywgaW5jbHVkaW5nIDxiPmNoYW5naW5nIHlvdXIgZGlldCwgdGFraW5nIHVwIGV4ZXJjaXNlLCBsZWFybmluZyB0byBpbmplY3QgaW5zdWxpbiwgdGFraW5nIGRhaWx5IG1lZGljYXRpb25zPC9iPiwmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkhodHRwczovL3d3dy53d21lZGdyb3VwLmNvbS9ibG9nL21hbmFnaW5nLWFuZC1jb250cm9sbGluZy10eXBlLTItZGlhYmV0ZXMSBBoCCAAaswYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAjwYIABAAGAAgACpACgR0eXBlFWIxskAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudCpKCgEyFbjKqkAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMqYwoIZGlhYmV0ZXMV4m7IQBoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzGhFkaWFiZXRlc3RyZWF0bWVudBoNaXY7cDtkaWFiZXRlcyqLAQoJdHJlYXRtZW50FXWeSD8aBGN1cmUaCm1heW9jbGluaWMaCHJlbWVkaWVzGgt0aGVyYXBldXRpYxoHdGhlcmFweRoKdHJlYXRtZW50cxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoRZGlhYmV0ZXN0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqVAoHb3B0aW9ucxVS-H4_GgxhbHRlcm5hdGl2ZXMaB2Nob2ljZXMaCm1heW9jbGluaWMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJIaHR0cHM6Ly93d3cud3dtZWRncm91cC5jb20vYmxvZy9tYW5hZ2luZy1hbmQtY29udHJvbGxpbmctdHlwZS0yLWRpYWJldGVzOjtNYW5hZ2luZyBhbmQgQ29udHJvbGxpbmcgPGI-VHlwZSAyIERpYWJldGVzPC9iPiB8IFdXTUcgQmxvZ0KmAU1hbmFnaW5nIHR5cGUgMiBkaWFiZXRlcyBjYW4gYmUgYSBsb3Qgb2Ygd29yaywgaW5jbHVkaW5nIDxiPmNoYW5naW5nIHlvdXIgZGlldCwgdGFraW5nIHVwIGV4ZXJjaXNlLCBsZWFybmluZyB0byBpbmplY3QgaW5zdWxpbiwgdGFraW5nIGRhaWx5IG1lZGljYXRpb25zPC9iPiwmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Western Washington Medical Group",
+      "read_more_link": "https://www.wwmedgroup.com/blog/managing-and-controlling-type-2-diabetes#:~:text=Managing%20type%202%20diabetes%20can,and%20attending%20regular%20medical%20appointments."
+    },
+    {
+      "position": 3,
+      "title": "Type 2 Diabetes Medications: An Overview",
+      "link": "https://www.pulmonologyadvisor.com/features/type-2-diabetes-medications-list/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.pulmonologyadvisor.com/features/type-2-diabetes-medications-list/&usg=AOvVaw1wgCQgCaiBzKIIz-adz95G",
+      "displayed_link": "https://www.pulmonologyadvisor.com \u203a Features",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEVHcEz_cAX_cwX_awP_TgH_bgT_XAH_YgL_XwH_YQH_YQL_agT_WQH_UQD_RQD_XAH_UQD_XAH_XQH_XwH_RwD_UgD_VQD_WAH_WQH_UAD_VAD_UgD_WAD_TwD_SAD_SwD_RAD_RAD_OgD_PwD_PgD_OAD_PQD_OQD_OgD_OAD_NwD_OAD_NQD_MwD_LAD_MgD_MAD_KwDOxi0FAAAAMnRSTlMAVM2OD_9ps-n_XN1JMyKlBvP_yBt5ieL_2v66yf8M_sz_uVH_Yeyc_3f_p87__4jkRH9nPi0AAADvSURBVHgBfc8DEgMBEATAiXO2bev_n4uTY7q4tcbcbn_AluPpdNph4nz5k7wS31kkNR9LE8SVwR3L8VhgBJGQGMgEQWKFIoqiJBAXrFOFe57GBk3XdfFKYo1hajgLun5d6bZMkwdA3tM2P9_oODKezvfpLsZoz2G-gW2qGHE9T8EXZyoY8YMQX4zjjJdGQTCKPGfaGCejwDMwlo6SWRC4GEvyPDziqQgCBlNJmefZI53EcYQ5virLvDpGcVxghRyWd3mBdW7dlGXIYFXSNGHTNDWLpaJtC6C7pzMstG3yerRpeswNA17kvumwie1fdTfc_hUeWLhcpwAAAABJRU5ErkJggg.png",
+      "date": "Nov 8, 2024",
+      "snippet": "This article provides a list of 8 classes of non-insulin medications commonly used to treat type 2 diabetes.",
+      "snippet_highlighted_words": [
+        "non-insulin medications commonly used to treat type 2 diabetes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This article provides a list of 8 classes of non-insulin medications commonly used to treat type 2 diabetes.",
+          "source_info_link": "https://www.pulmonologyadvisor.com/features/type-2-diabetes-medications-list/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAllBMVEVHcEz_cAX_cwX_awP_TgH_bgT_XAH_YgL_XwH_YQH_YQL_agT_WQH_UQD_RQD_XAH_UQD_XAH_XQH_XwH_RwD_UgD_VQD_WAH_WQH_UAD_VAD_UgD_WAD_TwD_SAD_SwD_RAD_RAD_OgD_PwD_PgD_OAD_PQD_OQD_OgD_OAD_NwD_OAD_NQD_MwD_LAD_MgD_MAD_KwDOxi0FAAAAMnRSTlMAVM2OD_9ps-n_XN1JMyKlBvP_yBt5ieL_2v66yf8M_sz_uVH_Yeyc_3f_p87__4jkRH9nPi0AAADvSURBVHgBfc8DEgMBEATAiXO2bev_n4uTY7q4tcbcbn_AluPpdNph4nz5k7wS31kkNR9LE8SVwR3L8VhgBJGQGMgEQWKFIoqiJBAXrFOFe57GBk3XdfFKYo1hajgLun5d6bZMkwdA3tM2P9_oODKezvfpLsZoz2G-gW2qGHE9T8EXZyoY8YMQX4zjjJdGQTCKPGfaGCejwDMwlo6SWRC4GEvyPDziqQgCBlNJmefZI53EcYQ5virLvDpGcVxghRyWd3mBdW7dlGXIYFXSNGHTNDWLpaJtC6C7pzMstG3yerRpeswNA17kvumwie1fdTfc_hUeWLhcpwAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck1odHRwczovL3d3dy5wdWxtb25vbG9neWFkdmlzb3IuY29tL2ZlYXR1cmVzL3R5cGUtMi1kaWFiZXRlcy1tZWRpY2F0aW9ucy1saXN0LxIEGgIIABr6BRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQFCAAQABgAIAAqQAoEdHlwZRXEV6pAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhXQsrFAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFS8hrEAaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBWX4UE_GgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVAAAAABoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyTWh0dHBzOi8vd3d3LnB1bG1vbm9sb2d5YWR2aXNvci5jb20vZmVhdHVyZXMvdHlwZS0yLWRpYWJldGVzLW1lZGljYXRpb25zLWxpc3QvOi88Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-IE1lZGljYXRpb25zOiBBbiBPdmVydmlld0JzVGhpcyBhcnRpY2xlIHByb3ZpZGVzIGEgbGlzdCBvZiA4IGNsYXNzZXMgb2YgPGI-bm9uLWluc3VsaW4gbWVkaWNhdGlvbnMgY29tbW9ubHkgdXNlZCB0byB0cmVhdCB0eXBlIDIgZGlhYmV0ZXM8L2I-LiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck1odHRwczovL3d3dy5wdWxtb25vbG9neWFkdmlzb3IuY29tL2ZlYXR1cmVzL3R5cGUtMi1kaWFiZXRlcy1tZWRpY2F0aW9ucy1saXN0LxIEGgIIABr6BRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQFCAAQABgAIAAqQAoEdHlwZRXEV6pAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhXQsrFAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFS8hrEAaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBWX4UE_GgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVAAAAABoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyTWh0dHBzOi8vd3d3LnB1bG1vbm9sb2d5YWR2aXNvci5jb20vZmVhdHVyZXMvdHlwZS0yLWRpYWJldGVzLW1lZGljYXRpb25zLWxpc3QvOi88Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-IE1lZGljYXRpb25zOiBBbiBPdmVydmlld0JzVGhpcyBhcnRpY2xlIHByb3ZpZGVzIGEgbGlzdCBvZiA4IGNsYXNzZXMgb2YgPGI-bm9uLWluc3VsaW4gbWVkaWNhdGlvbnMgY29tbW9ubHkgdXNlZCB0byB0cmVhdCB0eXBlIDIgZGlhYmV0ZXM8L2I-LiICEAFIAFgAaAA",
+      "source": "Pulmonology Advisor"
+    },
+    {
+      "position": 4,
+      "title": "Latest Advances in Type 2 Diabetes Treatment",
+      "link": "https://www.diabetesincontrol.com/the-latest-advances-in-type-2-diabetes-treatment-2/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.diabetesincontrol.com/the-latest-advances-in-type-2-diabetes-treatment-2/&usg=AOvVaw3Y6S3xlQ0lDRtVqgKUQdld",
+      "displayed_link": "https://www.diabetesincontrol.com \u203a the-latest-advances...",
+      "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3NzU3NzUsNTc3Nzc3Nzc3NzctLTg1Nzc3Nzc3NzcyNTc3Ky8yKystLf_AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAFAAQBAwb_xAArEAACAQIEBAUFAQAAAAAAAAABAgMEEQAFEiETMUGBIlFhcZEGIzIzUhT_xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQD_xAAdEQACAQQDAAAAAAAAAAAAAAAAARECAxIhMUFh_9oADAMBAAIRAxEAPwDkqPJaqtp-LTGF24bS8EMeJoU2Jta3Pbne5GEF-jc2Ic3pwEYgnUzbAXuLKbggi1t_TFbLs0r6OmRIJ0hjRjoZmYG55jwnlv7YtLnmbRoqSTxKo8K8V2bUD0vc3HvtguSArGNmlPpeseJZY6mjdWZVuGkFieV7pt37XO2CKqmkpamWnlH3I2KtsRv3APyMMR5nXwpwz_miBYEK-rcjy3Nh8DBdZJLPVSS1H7Xa7Y0p8EqhLQjS0-XGhikmniFQzeNH1XA1hejDoS1vTFpKTKGUl3ghbawMpfe-48L9AOfI3HkcCYmLAdXPEOikyRlBWWFbkgq0jXUf1-Qv7Dc9tw50CzOqhAA1hobUOxub_OMYmMSq5PR__9k.jpg",
+      "date": "Apr 20, 2023",
+      "snippet": "Some of the newest medications include: SGLT2 inhibitors: GLP-1 receptor agonists: DPP-4 inhibitors: Artificial Pancreas Systems Artificial",
+      "snippet_highlighted_words": [
+        "SGLT2 inhibitors"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Some of the newest medications include: SGLT2 inhibitors: GLP-1 receptor agonists: DPP-4 inhibitors: Artificial Pancreas Systems Artificial",
+          "source_info_link": "https://www.diabetesincontrol.com/the-latest-advances-in-type-2-diabetes-treatment-2/",
+          "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3NzU3NzUsNTc3Nzc3Nzc3NzctLTg1Nzc3Nzc3NzcyNTc3Ky8yKystLf_AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAFAAQBAwb_xAArEAACAQIEBAUFAQAAAAAAAAABAgMEEQAFEiETMUGBIlFhcZEGIzIzUhT_xAAWAQEBAQAAAAAAAAAAAAAAAAAEAQD_xAAdEQACAQQDAAAAAAAAAAAAAAAAARECAxIhMUFh_9oADAMBAAIRAxEAPwDkqPJaqtp-LTGF24bS8EMeJoU2Jta3Pbne5GEF-jc2Ic3pwEYgnUzbAXuLKbggi1t_TFbLs0r6OmRIJ0hjRjoZmYG55jwnlv7YtLnmbRoqSTxKo8K8V2bUD0vc3HvtguSArGNmlPpeseJZY6mjdWZVuGkFieV7pt37XO2CKqmkpamWnlH3I2KtsRv3APyMMR5nXwpwz_miBYEK-rcjy3Nh8DBdZJLPVSS1H7Xa7Y0p8EqhLQjS0-XGhikmniFQzeNH1XA1hejDoS1vTFpKTKGUl3ghbawMpfe-48L9AOfI3HkcCYmLAdXPEOikyRlBWWFbkgq0jXUf1-Qv7Dc9tw50CzOqhAA1hobUOxub_OMYmMSq5PR__9k.jpg"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClVodHRwczovL3d3dy5kaWFiZXRlc2luY29udHJvbC5jb20vdGhlLWxhdGVzdC1hZHZhbmNlcy1pbi10eXBlLTItZGlhYmV0ZXMtdHJlYXRtZW50LTIvEgQaAggAGqQGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIAGCAAQABgAIAAqQAoEdHlwZRVfEfJAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhUxfOxAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFTwVA0EaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVsF81AGgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVC69WPxoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyVWh0dHBzOi8vd3d3LmRpYWJldGVzaW5jb250cm9sLmNvbS90aGUtbGF0ZXN0LWFkdmFuY2VzLWluLXR5cGUtMi1kaWFiZXRlcy10cmVhdG1lbnQtMi86M0xhdGVzdCBBZHZhbmNlcyBpbiA8Yj5UeXBlIDIgRGlhYmV0ZXMgVHJlYXRtZW50PC9iPkKSAVNvbWUgb2YgdGhlIG5ld2VzdCBtZWRpY2F0aW9ucyBpbmNsdWRlOiA8Yj5TR0xUMiBpbmhpYml0b3JzPC9iPjogR0xQLTEgcmVjZXB0b3IgYWdvbmlzdHM6IERQUC00IGluaGliaXRvcnM6IEFydGlmaWNpYWwgUGFuY3JlYXMgU3lzdGVtcyBBcnRpZmljaWFsIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClVodHRwczovL3d3dy5kaWFiZXRlc2luY29udHJvbC5jb20vdGhlLWxhdGVzdC1hZHZhbmNlcy1pbi10eXBlLTItZGlhYmV0ZXMtdHJlYXRtZW50LTIvEgQaAggAGqQGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIAGCAAQABgAIAAqQAoEdHlwZRVfEfJAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhUxfOxAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFTwVA0EaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVsF81AGgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVC69WPxoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyVWh0dHBzOi8vd3d3LmRpYWJldGVzaW5jb250cm9sLmNvbS90aGUtbGF0ZXN0LWFkdmFuY2VzLWluLXR5cGUtMi1kaWFiZXRlcy10cmVhdG1lbnQtMi86M0xhdGVzdCBBZHZhbmNlcyBpbiA8Yj5UeXBlIDIgRGlhYmV0ZXMgVHJlYXRtZW50PC9iPkKSAVNvbWUgb2YgdGhlIG5ld2VzdCBtZWRpY2F0aW9ucyBpbmNsdWRlOiA8Yj5TR0xUMiBpbmhpYml0b3JzPC9iPjogR0xQLTEgcmVjZXB0b3IgYWdvbmlzdHM6IERQUC00IGluaGliaXRvcnM6IEFydGlmaWNpYWwgUGFuY3JlYXMgU3lzdGVtcyBBcnRpZmljaWFsIgIQAUgAWABoAA",
+      "source": "Diabetes In Control"
+    },
+    {
+      "position": 5,
+      "title": "Approaches to Treatment of Type 2 Diabetes | Diabetes Care",
+      "link": "https://diabetesjournals.org/care/article/31/8/1697/28583/Approaches-to-Treatment-of-Type-2-Diabetes",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://diabetesjournals.org/care/article/31/8/1697/28583/Approaches-to-Treatment-of-Type-2-Diabetes&usg=AOvVaw2_EdiOu00m2Vmhy9BKeUy4",
+      "displayed_link": "https://diabetesjournals.org \u203a care \u203a article \u203a Approache...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEWmHS-lGSytPEWiAB3SoqLp0tGfAAuoKTL___-4XmKkDyegABLfvLzz5eW2WFvJi4yjBiKkFiTixMPZsbGgABSqMDmdAADSnZ_Zr7PXqq769PO8aGy9cnX16-vv3t3NlJWiAB-yTlK2Wl7lysnQmJrBdHk6LWo8AAAA0klEQVR4AayRBQ7EMAzAxsuYmen_X7wmYxSdBQOXrHL_guc-EN6tKMnKm-NVAE1_kYYJYL1M5W1gOO6j1DVAPP7RGj7KIHyUfATIQw4vimKcoLzn8EKaMXK0xTVHkWm_EhhVfDlpAYgb18Bo2pOMK2psdfue0za0nMGWpxzzkMN7sB6EVwHp9jOFASXEOsOgnFrZMwBxyhlASn3POFCRzZepeglH-jknEUka1dH5xpKjYo6bwJGIX25nCFGOyYHJxduR2JukcmiP0CF5F-F-owAAAO5YEFy0woIOAAAAAElFTkSuQmCC.png",
+      "date": "Aug 1, 2008",
+      "snippet": "Weight-neutral, or, better, weight loss\u2013inducing treatment approaches with lower risk of significant hypoglycemia are required to maximize ...",
+      "snippet_highlighted_words": [
+        "treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Weight-neutral, or, better, weight loss\u2013inducing treatment approaches with lower risk of significant hypoglycemia are required to maximize ...",
+          "source_info_link": "https://diabetesjournals.org/care/article/31/8/1697/28583/Approaches-to-Treatment-of-Type-2-Diabetes",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEWmHS-lGSytPEWiAB3SoqLp0tGfAAuoKTL___-4XmKkDyegABLfvLzz5eW2WFvJi4yjBiKkFiTixMPZsbGgABSqMDmdAADSnZ_Zr7PXqq769PO8aGy9cnX16-vv3t3NlJWiAB-yTlK2Wl7lysnQmJrBdHk6LWo8AAAA0klEQVR4AayRBQ7EMAzAxsuYmen_X7wmYxSdBQOXrHL_guc-EN6tKMnKm-NVAE1_kYYJYL1M5W1gOO6j1DVAPP7RGj7KIHyUfATIQw4vimKcoLzn8EKaMXK0xTVHkWm_EhhVfDlpAYgb18Bo2pOMK2psdfue0za0nMGWpxzzkMN7sB6EVwHp9jOFASXEOsOgnFrZMwBxyhlASn3POFCRzZepeglH-jknEUka1dH5xpKjYo6bwJGIX25nCFGOyYHJxduR2JukcmiP0CF5F-F-owAAAO5YEFy0woIOAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CmRodHRwczovL2RpYWJldGVzam91cm5hbHMub3JnL2NhcmUvYXJ0aWNsZS8zMS84LzE2OTcvMjg1ODMvQXBwcm9hY2hlcy10by1UcmVhdG1lbnQtb2YtVHlwZS0yLURpYWJldGVzEgQaAggAGtkGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLUGCAAQABgAIAAqQAoEdHlwZRV6aZFAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhWk-JFAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFTqaw0AaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVUHJpAGgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVcLRAORoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyZGh0dHBzOi8vZGlhYmV0ZXNqb3VybmFscy5vcmcvY2FyZS9hcnRpY2xlLzMxLzgvMTY5Ny8yODU4My9BcHByb2FjaGVzLXRvLVRyZWF0bWVudC1vZi1UeXBlLTItRGlhYmV0ZXM6T0FwcHJvYWNoZXMgdG8gPGI-VHJlYXRtZW50PC9iPiBvZiA8Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-IHwgPGI-RGlhYmV0ZXM8L2I-IENhcmVCnAFXZWlnaHQtbmV1dHJhbCwgb3IsIGJldHRlciwgd2VpZ2h0IGxvc3PigJNpbmR1Y2luZyA8Yj50cmVhdG1lbnQ8L2I-IGFwcHJvYWNoZXMgd2l0aCBsb3dlciByaXNrIG9mIHNpZ25pZmljYW50IGh5cG9nbHljZW1pYSBhcmUgcmVxdWlyZWQgdG8gbWF4aW1pemUmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CmRodHRwczovL2RpYWJldGVzam91cm5hbHMub3JnL2NhcmUvYXJ0aWNsZS8zMS84LzE2OTcvMjg1ODMvQXBwcm9hY2hlcy10by1UcmVhdG1lbnQtb2YtVHlwZS0yLURpYWJldGVzEgQaAggAGtkGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLUGCAAQABgAIAAqQAoEdHlwZRV6aZFAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhWk-JFAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFTqaw0AaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVUHJpAGgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMVcLRAORoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyZGh0dHBzOi8vZGlhYmV0ZXNqb3VybmFscy5vcmcvY2FyZS9hcnRpY2xlLzMxLzgvMTY5Ny8yODU4My9BcHByb2FjaGVzLXRvLVRyZWF0bWVudC1vZi1UeXBlLTItRGlhYmV0ZXM6T0FwcHJvYWNoZXMgdG8gPGI-VHJlYXRtZW50PC9iPiBvZiA8Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-IHwgPGI-RGlhYmV0ZXM8L2I-IENhcmVCnAFXZWlnaHQtbmV1dHJhbCwgb3IsIGJldHRlciwgd2VpZ2h0IGxvc3PigJNpbmR1Y2luZyA8Yj50cmVhdG1lbnQ8L2I-IGFwcHJvYWNoZXMgd2l0aCBsb3dlciByaXNrIG9mIHNpZ25pZmljYW50IGh5cG9nbHljZW1pYSBhcmUgcmVxdWlyZWQgdG8gbWF4aW1pemUmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "diabetesjournals.org",
+      "read_more_link": "https://diabetesjournals.org/care/article/31/8/1697/28583/Approaches-to-Treatment-of-Type-2-Diabetes#:~:text=Weight%2Dneutral%2C%20or%2C%20better%2C%20weight%20loss%E2%80%93inducing,risk%20and%20cardiovascular%20disease%20outcomes."
+    },
+    {
+      "position": 6,
+      "title": "Managing Type 2 Diabetes",
+      "link": "https://www.mymarinhealth.org/programs-services/endocrine-diabetes-care/diabetes-care/type-2-diabetes/managing-type-2-diabetes/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mymarinhealth.org/programs-services/endocrine-diabetes-care/diabetes-care/type-2-diabetes/managing-type-2-diabetes/&usg=AOvVaw0xfzfTs6phe-E5gBESKTQL",
+      "displayed_link": "https://www.mymarinhealth.org \u203a diabetes-care \u203a managi...",
+      "favicon": "https://serpapi.com/searches/6b11948a311b65f0d457ec26/images/6VEPpL0Fs-WEt9d-Ges8zjmBZcU5F-yAmMSIMAAym1A.png",
+      "snippet": "Metformin is usually the first medication prescribed for type 2 diabetes to help your body use insulin more effectively; Sulfonylureas and Meglitinides are two ...",
+      "snippet_highlighted_words": [
+        "Metformin is usually the first medication prescribed for type 2 diabetes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Metformin is usually the first medication prescribed for type 2 diabetes to help your body use insulin more effectively; Sulfonylureas and Meglitinides are two ...",
+          "source_info_link": "https://www.mymarinhealth.org/programs-services/endocrine-diabetes-care/diabetes-care/type-2-diabetes/managing-type-2-diabetes/",
+          "icon": "https://serpapi.com/searches/6b11948a311b65f0d457ec26/images/6VEPpL0Fs-WEt9d-Ges8zlrs-W5f0fsp6iMhS9TiRAxnxKvu4FqB_a_v-l5Tx0ku.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cn9odHRwczovL3d3dy5teW1hcmluaGVhbHRoLm9yZy9wcm9ncmFtcy1zZXJ2aWNlcy9lbmRvY3JpbmUtZGlhYmV0ZXMtY2FyZS9kaWFiZXRlcy1jYXJlL3R5cGUtMi1kaWFiZXRlcy9tYW5hZ2luZy10eXBlLTItZGlhYmV0ZXMvEgQaAggAGuUGEgAaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQMEGCAAQABgAIAAqQAoEdHlwZRXS4JZAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhXS4JZAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFVxXrUAaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVAD1A_GgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMViUk1PhoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyf2h0dHBzOi8vd3d3Lm15bWFyaW5oZWFsdGgub3JnL3Byb2dyYW1zLXNlcnZpY2VzL2VuZG9jcmluZS1kaWFiZXRlcy1jYXJlL2RpYWJldGVzLWNhcmUvdHlwZS0yLWRpYWJldGVzL21hbmFnaW5nLXR5cGUtMi1kaWFiZXRlcy86LU1hbmFnaW5nIDxiPlR5cGUgMiBEaWFiZXRlczwvYj4gLSBNYXJpbkhlYWx0aEKvATxiPk1ldGZvcm1pbiBpcyB1c3VhbGx5IHRoZSBmaXJzdCBtZWRpY2F0aW9uIHByZXNjcmliZWQgZm9yIHR5cGUgMiBkaWFiZXRlczwvYj4gdG8gaGVscCB5b3VyIGJvZHkgdXNlIGluc3VsaW4gbW9yZSBlZmZlY3RpdmVseTsgU3VsZm9ueWx1cmVhcyBhbmQgTWVnbGl0aW5pZGVzIGFyZSB0d28mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cn9odHRwczovL3d3dy5teW1hcmluaGVhbHRoLm9yZy9wcm9ncmFtcy1zZXJ2aWNlcy9lbmRvY3JpbmUtZGlhYmV0ZXMtY2FyZS9kaWFiZXRlcy1jYXJlL3R5cGUtMi1kaWFiZXRlcy9tYW5hZ2luZy10eXBlLTItZGlhYmV0ZXMvEgQaAggAGuUGEgAaACIAKgAyBggBEgJ1czoAQgQIARAASgBaAHIAegCCQMEGCAAQABgAIAAqQAoEdHlwZRXS4JZAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQqSgoBMhXS4JZAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzKmMKCGRpYWJldGVzFVxXrUAaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcxoRZGlhYmV0ZXN0cmVhdG1lbnQaDWl2O3A7ZGlhYmV0ZXMqiwEKCXRyZWF0bWVudBVAD1A_GgRjdXJlGgptYXlvY2xpbmljGghyZW1lZGllcxoLdGhlcmFwZXV0aWMaB3RoZXJhcHkaCnRyZWF0bWVudHMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaEWRpYWJldGVzdHJlYXRtZW50GhB0cmVhdG1lbnRvcHRpb25zKlQKB29wdGlvbnMViUk1PhoMYWx0ZXJuYXRpdmVzGgdjaG9pY2VzGgptYXlvY2xpbmljGgdtZXRob2RzGgZvcHRpb24aEHRyZWF0bWVudG9wdGlvbnMyf2h0dHBzOi8vd3d3Lm15bWFyaW5oZWFsdGgub3JnL3Byb2dyYW1zLXNlcnZpY2VzL2VuZG9jcmluZS1kaWFiZXRlcy1jYXJlL2RpYWJldGVzLWNhcmUvdHlwZS0yLWRpYWJldGVzL21hbmFnaW5nLXR5cGUtMi1kaWFiZXRlcy86LU1hbmFnaW5nIDxiPlR5cGUgMiBEaWFiZXRlczwvYj4gLSBNYXJpbkhlYWx0aEKvATxiPk1ldGZvcm1pbiBpcyB1c3VhbGx5IHRoZSBmaXJzdCBtZWRpY2F0aW9uIHByZXNjcmliZWQgZm9yIHR5cGUgMiBkaWFiZXRlczwvYj4gdG8gaGVscCB5b3VyIGJvZHkgdXNlIGluc3VsaW4gbW9yZSBlZmZlY3RpdmVseTsgU3VsZm9ueWx1cmVhcyBhbmQgTWVnbGl0aW5pZGVzIGFyZSB0d28mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "MarinHealth",
+      "read_more_link": "https://www.mymarinhealth.org/programs-services/endocrine-diabetes-care/diabetes-care/type-2-diabetes/managing-type-2-diabetes/#:~:text=Metformin%20is%20usually%20the%20first,pancreas%20to%20secrete%20more%20insulin"
+    },
+    {
+      "position": 7,
+      "title": "Diabetes Types and Treatments",
+      "link": "https://www.henryford.com/services/endocrinology/diabetes/types-and-treatments",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.henryford.com/services/endocrinology/diabetes/types-and-treatments&usg=AOvVaw371UTKPo0JQ8ajz0ozL2Vx",
+      "displayed_link": "https://www.henryford.com \u203a services \u203a endocrinology",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABCElEQVR4Ad3TA2hGYRiG4WfewmzbaWG2bdtGnG3HKWt5dlq2pmzbHL491bv6FRf_6jo-9-EHpdS_GEPAuesRIpr2KYIg4lyHnvedWm_tTCz6HIHmLaBrgeZpDSif0Ay0k6IGgphmQDEQwEAYA4onaihXmoEECcQQRLUEvBkIkcApDdIYA2PgQeaUTacSeKUnOqRzCXhp3EEdgagEkJM0fWmuS8CDgUAJaCj6AA86oRxqIkWpBDKhFQOPcEItQHcPUJCh-Q5KJFCs-WL_AhqPkAfwXFRSGzQDHQa-wozGV4iSwDBPBCzqOXuAZsCVcsiFILwZyGHAmgEbBnIY8ABKgfAt4PLbGMbCLzBGCrzyeYWmAAAAAElFTkSuQmCC.png",
+      "snippet": "Full-spectrum treatment: We offer the entire array of diabetes treatments, including every available technology for continuous glucose monitors, insulin pumps, ...",
+      "snippet_highlighted_words": [
+        "Full-spectrum treatment"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Full-spectrum treatment: We offer the entire array of diabetes treatments, including every available technology for continuous glucose monitors, insulin pumps, ...",
+          "source_info_link": "https://www.henryford.com/services/endocrinology/diabetes/types-and-treatments",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAABCElEQVR4Ad3TA2hGYRiG4WfewmzbaWG2bdtGnG3HKWt5dlq2pmzbHL491bv6FRf_6jo-9-EHpdS_GEPAuesRIpr2KYIg4lyHnvedWm_tTCz6HIHmLaBrgeZpDSif0Ay0k6IGgphmQDEQwEAYA4onaihXmoEECcQQRLUEvBkIkcApDdIYA2PgQeaUTacSeKUnOqRzCXhp3EEdgagEkJM0fWmuS8CDgUAJaCj6AA86oRxqIkWpBDKhFQOPcEItQHcPUJCh-Q5KJFCs-WL_AhqPkAfwXFRSGzQDHQa-wozGV4iSwDBPBCzqOXuAZsCVcsiFILwZyGHAmgEbBnIY8ABKgfAt4PLbGMbCLzBGCrzyeYWmAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck5odHRwczovL3d3dy5oZW5yeWZvcmQuY29tL3NlcnZpY2VzL2VuZG9jcmlub2xvZ3kvZGlhYmV0ZXMvdHlwZXMtYW5kLXRyZWF0bWVudHMSBBoCCAAaxgYSABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAogYIABAAGAAgACpACgR0eXBlFfWCBUAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudCpKCgEyFWfczD8aAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMqYwoIZGlhYmV0ZXMVKzPMQBoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzGhFkaWFiZXRlc3RyZWF0bWVudBoNaXY7cDtkaWFiZXRlcyqLAQoJdHJlYXRtZW50FfTZAUAaBGN1cmUaCm1heW9jbGluaWMaCHJlbWVkaWVzGgt0aGVyYXBldXRpYxoHdGhlcmFweRoKdHJlYXRtZW50cxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoRZGlhYmV0ZXN0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqVAoHb3B0aW9ucxX7I9s9GgxhbHRlcm5hdGl2ZXMaB2Nob2ljZXMaCm1heW9jbGluaWMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJOaHR0cHM6Ly93d3cuaGVucnlmb3JkLmNvbS9zZXJ2aWNlcy9lbmRvY3Jpbm9sb2d5L2RpYWJldGVzL3R5cGVzLWFuZC10cmVhdG1lbnRzOj88Yj5EaWFiZXRlcyBUeXBlczwvYj4gYW5kIDxiPlRyZWF0bWVudHM8L2I-IC0gSGVucnkgRm9yZCBIZWFsdGhCrwE8Yj5GdWxsLXNwZWN0cnVtIHRyZWF0bWVudDwvYj46IFdlIG9mZmVyIHRoZSBlbnRpcmUgYXJyYXkgb2YgZGlhYmV0ZXMgdHJlYXRtZW50cywgaW5jbHVkaW5nIGV2ZXJ5IGF2YWlsYWJsZSB0ZWNobm9sb2d5IGZvciBjb250aW51b3VzIGdsdWNvc2UgbW9uaXRvcnMsIGluc3VsaW4gcHVtcHMsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck5odHRwczovL3d3dy5oZW5yeWZvcmQuY29tL3NlcnZpY2VzL2VuZG9jcmlub2xvZ3kvZGlhYmV0ZXMvdHlwZXMtYW5kLXRyZWF0bWVudHMSBBoCCAAaxgYSABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAogYIABAAGAAgACpACgR0eXBlFfWCBUAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudCpKCgEyFWfczD8aAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMqYwoIZGlhYmV0ZXMVKzPMQBoNdHlwZTJkaWFiZXRlcxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoJMmRpYWJldGVzGhFkaWFiZXRlc3RyZWF0bWVudBoNaXY7cDtkaWFiZXRlcyqLAQoJdHJlYXRtZW50FfTZAUAaBGN1cmUaCm1heW9jbGluaWMaCHJlbWVkaWVzGgt0aGVyYXBldXRpYxoHdGhlcmFweRoKdHJlYXRtZW50cxoWdHlwZTJkaWFiZXRlc3RyZWF0bWVudBoRZGlhYmV0ZXN0cmVhdG1lbnQaEHRyZWF0bWVudG9wdGlvbnMqVAoHb3B0aW9ucxX7I9s9GgxhbHRlcm5hdGl2ZXMaB2Nob2ljZXMaCm1heW9jbGluaWMaB21ldGhvZHMaBm9wdGlvbhoQdHJlYXRtZW50b3B0aW9uczJOaHR0cHM6Ly93d3cuaGVucnlmb3JkLmNvbS9zZXJ2aWNlcy9lbmRvY3Jpbm9sb2d5L2RpYWJldGVzL3R5cGVzLWFuZC10cmVhdG1lbnRzOj88Yj5EaWFiZXRlcyBUeXBlczwvYj4gYW5kIDxiPlRyZWF0bWVudHM8L2I-IC0gSGVucnkgRm9yZCBIZWFsdGhCrwE8Yj5GdWxsLXNwZWN0cnVtIHRyZWF0bWVudDwvYj46IFdlIG9mZmVyIHRoZSBlbnRpcmUgYXJyYXkgb2YgZGlhYmV0ZXMgdHJlYXRtZW50cywgaW5jbHVkaW5nIGV2ZXJ5IGF2YWlsYWJsZSB0ZWNobm9sb2d5IGZvciBjb250aW51b3VzIGdsdWNvc2UgbW9uaXRvcnMsIGluc3VsaW4gcHVtcHMsJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Henry Ford Health",
+      "read_more_link": "https://www.henryford.com/services/endocrinology/diabetes/types-and-treatments#:~:text=Full%2Dspectrum%20treatment%3A%20We%20offer%20the,pens%20and%20other%20wearable%20devices."
+    },
+    {
+      "position": 8,
+      "title": "Diabetes (Type 2) - Treatment",
+      "link": "http://www.cardiosmart.org/topics/diabetes-and-your-heart/type-2-diabetes/treatment",
+      "redirect_link": "https://www.google.com/url?sa=t&url=http://www.cardiosmart.org/topics/diabetes-and-your-heart/type-2-diabetes/treatment&usg=AOvVaw06cGlp2Oi6FxZYoUFNguIG",
+      "displayed_link": "http://www.cardiosmart.org \u203a diabetes-and-your-heart",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwWKFMXKVQXKVMXKVQXKVQXKVMWJ1MXKVQXKVQXKVMXKVMUKVAWGk4XKVMXKVMXKVQWKVMXKlMYKlSeST9qAAAAFHRSTlMAHXi52KlgEuLKVZEIA2tA7Sig_ZQAg7AAAAD4SURBVHgBbc1XgsAgCEXRp2IEbCj7X-v0loz391DwW4iJKF8F_yuRJepVSbQ9rVW6-ucQxY57gye-Uta7dRv4Kdp9Ve3reowL4HHDvAHMsdjdJiLdrrKibH-XklIJXv6qKdTrGgMYvLqvv0gDwyaADywebj8zJuUAoG0p0_C3aaUrpwVMi9gJt7iiT-bVsiyY3nG6Asts-MB0PLo-xmOSgEFP7JEm0Ck11IRnraaAJm-4N_61JKLlVI6IQQGRFmo-YJMKNZ20cUj9iu6WpJ20MsvOZv2Eg5Mwp1ROWERS3sRHRJI3ThKOqPRGLOfNQObOC-fa2nniq1cZKArOMGlECAAAAABJRU5ErkJggg.png",
+      "date": "Mar 31, 2019",
+      "snippet": "Treatment ; Healthy eating; Exercise \u00b7 Routine blood sugar monitoring ; Get regular exercise; Maintain a healthy weight \u00b7 Avoid cigarettes and ...",
+      "snippet_highlighted_words": [
+        "Healthy eating; Exercise"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Treatment ; Healthy eating; Exercise \u00b7 Routine blood sugar monitoring ; Get regular exercise; Maintain a healthy weight \u00b7 Avoid cigarettes and ...",
+          "source_info_link": "http://www.cardiosmart.org/topics/diabetes-and-your-heart/type-2-diabetes/treatment",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwWKFMXKVQXKVMXKVQXKVQXKVMWJ1MXKVQXKVQXKVMXKVMUKVAWGk4XKVMXKVMXKVQWKVMXKlMYKlSeST9qAAAAFHRSTlMAHXi52KlgEuLKVZEIA2tA7Sig_ZQAg7AAAAD4SURBVHgBbc1XgsAgCEXRp2IEbCj7X-v0loz391DwW4iJKF8F_yuRJepVSbQ9rVW6-ucQxY57gye-Uta7dRv4Kdp9Ve3reowL4HHDvAHMsdjdJiLdrrKibH-XklIJXv6qKdTrGgMYvLqvv0gDwyaADywebj8zJuUAoG0p0_C3aaUrpwVMi9gJt7iiT-bVsiyY3nG6Asts-MB0PLo-xmOSgEFP7JEm0Ck11IRnraaAJm-4N_61JKLlVI6IQQGRFmo-YJMKNZ20cUj9iu6WpJ20MsvOZv2Eg5Mwp1ROWERS3sRHRJI3ThKOqPRGLOfNQObOC-fa2nniq1cZKArOMGlECAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClNodHRwOi8vd3d3LmNhcmRpb3NtYXJ0Lm9yZy90b3BpY3MvZGlhYmV0ZXMtYW5kLXlvdXItaGVhcnQvdHlwZS0yLWRpYWJldGVzL3RyZWF0bWVudBIEGgIIABrJBhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkClBggAEAAYACAAKkAKBHR5cGUV8LCiQBoFdHlwZXMaBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50KkoKATIVaFKeQBoCaWkaA3R3bxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcypjCghkaWFiZXRlcxUB9edAGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMaEWRpYWJldGVzdHJlYXRtZW50Gg1pdjtwO2RpYWJldGVzKosBCgl0cmVhdG1lbnQVa92vQBoEY3VyZRoKbWF5b2NsaW5pYxoIcmVtZWRpZXMaC3RoZXJhcGV1dGljGgd0aGVyYXB5Ggp0cmVhdG1lbnRzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GhFkaWFiZXRlc3RyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucypUCgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHY2hvaWNlcxoKbWF5b2NsaW5pYxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlNodHRwOi8vd3d3LmNhcmRpb3NtYXJ0Lm9yZy90b3BpY3MvZGlhYmV0ZXMtYW5kLXlvdXItaGVhcnQvdHlwZS0yLWRpYWJldGVzL3RyZWF0bWVudDpAPGI-RGlhYmV0ZXM8L2I-ICg8Yj5UeXBlIDI8L2I-KSAtIDxiPlRyZWF0bWVudDwvYj4gfCBDYXJkaW9TbWFydEKsAVRyZWF0bWVudCA7IDxiPkhlYWx0aHkgZWF0aW5nOyBFeGVyY2lzZTwvYj4gJm1pZGRvdDsgUm91dGluZSBibG9vZCBzdWdhciBtb25pdG9yaW5nIDsgR2V0IHJlZ3VsYXIgZXhlcmNpc2U7IE1haW50YWluIGEgaGVhbHRoeSB3ZWlnaHQgJm1pZGRvdDsgQXZvaWQgY2lnYXJldHRlcyBhbmQmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClNodHRwOi8vd3d3LmNhcmRpb3NtYXJ0Lm9yZy90b3BpY3MvZGlhYmV0ZXMtYW5kLXlvdXItaGVhcnQvdHlwZS0yLWRpYWJldGVzL3RyZWF0bWVudBIEGgIIABrJBhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkClBggAEAAYACAAKkAKBHR5cGUV8LCiQBoFdHlwZXMaBXR5cGUyGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50KkoKATIVaFKeQBoCaWkaA3R3bxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMaFnR5cGUyZGlhYmV0ZXN0cmVhdG1lbnQaCTJkaWFiZXRlcypjCghkaWFiZXRlcxUB9edAGg10eXBlMmRpYWJldGVzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GgkyZGlhYmV0ZXMaEWRpYWJldGVzdHJlYXRtZW50Gg1pdjtwO2RpYWJldGVzKosBCgl0cmVhdG1lbnQVa92vQBoEY3VyZRoKbWF5b2NsaW5pYxoIcmVtZWRpZXMaC3RoZXJhcGV1dGljGgd0aGVyYXB5Ggp0cmVhdG1lbnRzGhZ0eXBlMmRpYWJldGVzdHJlYXRtZW50GhFkaWFiZXRlc3RyZWF0bWVudBoQdHJlYXRtZW50b3B0aW9ucypUCgdvcHRpb25zFQAAAAAaDGFsdGVybmF0aXZlcxoHY2hvaWNlcxoKbWF5b2NsaW5pYxoHbWV0aG9kcxoGb3B0aW9uGhB0cmVhdG1lbnRvcHRpb25zMlNodHRwOi8vd3d3LmNhcmRpb3NtYXJ0Lm9yZy90b3BpY3MvZGlhYmV0ZXMtYW5kLXlvdXItaGVhcnQvdHlwZS0yLWRpYWJldGVzL3RyZWF0bWVudDpAPGI-RGlhYmV0ZXM8L2I-ICg8Yj5UeXBlIDI8L2I-KSAtIDxiPlRyZWF0bWVudDwvYj4gfCBDYXJkaW9TbWFydEKsAVRyZWF0bWVudCA7IDxiPkhlYWx0aHkgZWF0aW5nOyBFeGVyY2lzZTwvYj4gJm1pZGRvdDsgUm91dGluZSBibG9vZCBzdWdhciBtb25pdG9yaW5nIDsgR2V0IHJlZ3VsYXIgZXhlcmNpc2U7IE1haW50YWluIGEgaGVhbHRoeSB3ZWlnaHQgJm1pZGRvdDsgQXZvaWQgY2lnYXJldHRlcyBhbmQmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "CardioSmart \u2013 American College of Cardiology",
+      "read_more_link": "http://www.cardiosmart.org/topics/diabetes-and-your-heart/type-2-diabetes/treatment#:~:text=Treatment&text=Healthy%20eating,Exercise&text=Routine%20blood%20sugar%20monitoring&text=Get%20regular%20exercise,Maintain%20a%20healthy%20weight&text=Avoid%20cigarettes%20and%20alcohol"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Metformin",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&q=Metformin&sa=X&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Metformin"
+    },
+    {
+      "block_position": 1,
+      "query": "Trulicity",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&q=Trulicity&sa=X&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Trulicity"
+    },
+    {
+      "block_position": 1,
+      "query": "Januvia",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&q=Januvia&sa=X&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Januvia"
+    },
+    {
+      "block_position": 1,
+      "query": "Ozempic",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&q=Ozempic&sa=X&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Ozempic"
+    },
+    {
+      "block_position": 1,
+      "query": "GLP-1",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&q=GLP-1&sa=X&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=GLP-1"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "What are the treatment options for type 2 diabetes?",
+      "link": "https://www.findatopdoc.com/Questions/what-are-treatment-options-for-type-2-diabetes",
+      "date": "1 year ago",
+      "extensions": [
+        "3 answers"
+      ],
+      "source": "FindaTopDoc",
+      "answers": [
+        {
+          "link": "https://www.findatopdoc.com/Questions/what-are-treatment-options-for-type-2-diabetes",
+          "extensions": [
+            "Top answer"
+          ]
+        },
+        {
+          "link": "https://www.findatopdoc.com/Questions/what-are-treatment-options-for-type-2-diabetes",
+          "extensions": [
+            "Top answer"
+          ]
+        },
+        {
+          "link": "https://www.findatopdoc.com/Questions/what-are-treatment-options-for-type-2-diabetes",
+          "extensions": [
+            "Top answer"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What is the best treatment for diabetes type 2?",
+      "link": "https://www.findatopdoc.com/Questions/what-is-the-best-treatment-for-diabetes-type-2",
+      "date": "4 years ago",
+      "extensions": [
+        "1 answer"
+      ],
+      "source": "FindaTopDoc",
+      "answers": [
+        {
+          "link": "https://www.findatopdoc.com/Questions/what-is-the-best-treatment-for-diabetes-type-2",
+          "extensions": [
+            "Top answer"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=10&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8NMDegQISxAQ",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=10&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAE",
+      "3": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=20&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAG",
+      "4": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=30&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAI",
+      "5": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=40&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAK",
+      "6": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=50&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAM",
+      "7": "https://www.google.com/search?q=type+2+diabetes+treatment+options&sca_esv=dba91d472376d80f&hl=en&gl=us&sxsrf=AKL5yDjLPPTnLTGGgSJLKwSfax8N9w5-dg:1796314251019&ei=i5QRa6lf6K2Isw-Uo8mYBg&start=60&sa=N&sstk=AYl2yk_zkQ9hVgHIFIb4oMLHiysqsreQHRwB26Nb_EO-Aijf3sZ50M8lpN56_ZrTE-BBt3mr5jv7HqG79pp8MlmPdC0GqsmxkmevIw&ved=2ahUKEwjp0NiG0LeYAxXoFmIAHZRREmMQ8tMDegQISxAO"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=type+2+diabetes+treatment+options&start=60"
+    }
+  }
+}

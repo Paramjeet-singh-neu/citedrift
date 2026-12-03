@@ -1,0 +1,774 @@
+{
+  "search_metadata": {
+    "id": "6b11949bd324327cf76cbc29",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/i0PV8CcMfLMbqYpWHssfjFbwbpzLbDYI6yD8aoZMExE/6b11949bd324327cf76cbc29.json",
+    "markdown_endpoint": "https://serpapi.com/searches/i0PV8CcMfLMbqYpWHssfjFbwbpzLbDYI6yD8aoZMExE/6b11949bd324327cf76cbc29.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/i0PV8CcMfLMbqYpWHssfjFbwbpzLbDYI6yD8aoZMExE/6b11949bd324327cf76cbc29.json_with_pixel_position",
+    "created_at": "2026-12-03 16:11:07 UTC",
+    "processed_at": "2026-12-03 16:11:07 UTC",
+    "google_url": "https://www.google.com/search?q=losartan+side+effects&oq=losartan+side+effects&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/i0PV8CcMfLMbqYpWHssfjFbwbpzLbDYI6yD8aoZMExE/6b11949bd324327cf76cbc29.html",
+    "total_time_taken": 1.27
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "losartan side effects",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "losartan side effects",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "Which blood pressure medication has the least side effects?",
+      "type": "ai_overview",
+      "page_token": "uI0aDXicHdDBbpswAIBh7RH2Ej02timZiBRVorXJUCDCYBN8qVybhBQbaEBxw3GPMO22a097mD3AnmZV77_0Sf-Pd3Pq2n9ffjbTNIyrxcI5d3vs-6Opb1VvF3K8dmqhpDHPUrWr5bclvD-oNb6o8OGswoxRXBltKkMQJ2QUmDJdxufcNib1yKskQ5xDLnVkXgsPA43eZEJCpz360cCImmCbvTAnMR2k9QcJAq6L8KKQvxPz96t6MbhsxZLaqRT7ai5sU-m2GbOW9gw1oN7oOCd8U3cU74E-JDCOeZf2RdRMCQ8gi9wsr_BRIRFJRvvaAr9q_eWWm5O0NEys_8bssNWwhwKQR24DsOXpWNl0t4epTCHflHsRS5xeNPJjDQTFjZ5STvKKB77GAciQcgzzLMV3XlLq8IM5ZazZJZh5eaSmwutnwRWi1riy05KRyqkczgrxSHODhbs5qMvau_l8vX462Gk1nPvjH3Wu5VTrJzn9bb_--v0fYbCTTA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uI0aDXicHdDBbpswAIBh7RH2Ej02timZiBRVorXJUCDCYBN8qVybhBQbaEBxw3GPMO22a097mD3AnmZV77_0Sf-Pd3Pq2n9ffjbTNIyrxcI5d3vs-6Opb1VvF3K8dmqhpDHPUrWr5bclvD-oNb6o8OGswoxRXBltKkMQJ2QUmDJdxufcNib1yKskQ5xDLnVkXgsPA43eZEJCpz360cCImmCbvTAnMR2k9QcJAq6L8KKQvxPz96t6MbhsxZLaqRT7ai5sU-m2GbOW9gw1oN7oOCd8U3cU74E-JDCOeZf2RdRMCQ8gi9wsr_BRIRFJRvvaAr9q_eWWm5O0NEys_8bssNWwhwKQR24DsOXpWNl0t4epTCHflHsRS5xeNPJjDQTFjZ5STvKKB77GAciQcgzzLMV3XlLq8IM5ZazZJZh5eaSmwutnwRWi1riy05KRyqkczgrxSHODhbs5qMvau_l8vX462Gk1nPvjH3Wu5VTrJzn9bb_--v0fYbCTTA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoaWNoIGJsb29kIHByZXNzdXJlIG1lZGljYXRpb24gaGFzIHRoZSBsZWFzdCBzaWRlIGVmZmVjdHM/IiwibGsiOiJHalppWlhOMElHSnNiMjlrSUhCeVpYTnpkWEpsSUcxbFpHbGpZWFJwYjI0Z2QybDBhQ0JzWldGemRDQnphV1JsSUdWbVptVmpkSE0iLCJicyI6ImM1V1B1dzdDTUF4RnhacUp1UU40QkFaQUhSQVNRd2NtdnFDejI3akVvbzFSa3BMZnA1U0hPa0FsVnZ1Y2ExOFYxU0UzWEJvb2FoRU5WMGZldDQ2Z0ljMGxCaFlMQmowRVExQVQtZ0NlTlFGVkZaWEJaLWstMlJYVVRYX2JrWVA1b3FwU2JYS0RBZmdaYnR1bUlBZGlhWWlCVkZDTFJ4ZlFadWsyV2NlX0ZIVlU4XzZJdURQYWhfZmVkS1djN3RRc2hXUVdSeEdWcTJVZjRvMjB0WVlUNEUxWVE4QUwyX09yMy1mSFZiS0lBNWhINE9ua0RnIiwiaWQiOiJmY19tNVFSYV95dE90Q2cwUEVQNE43MWdBUV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoaWNoIGJsb29kIHByZXNzdXJlIG1lZGljYXRpb24gaGFzIHRoZSBsZWFzdCBzaWRlIGVmZmVjdHM%2FIiwibGsiOiJHalppWlhOMElHSnNiMjlrSUhCeVpYTnpkWEpsSUcxbFpHbGpZWFJwYjI0Z2QybDBhQ0JzWldGemRDQnphV1JsSUdWbVptVmpkSE0iLCJicyI6ImM1V1B1dzdDTUF4RnhacUp1UU40QkFaQUhSQVNRd2NtdnFDejI3akVvbzFSa3BMZnA1U0hPa0FsVnZ1Y2ExOFYxU0UzWEJvb2FoRU5WMGZldDQ2Z0ljMGxCaFlMQmowRVExQVQtZ0NlTlFGVkZaWEJaLWstMlJYVVRYX2JrWVA1b3FwU2JYS0RBZmdaYnR1bUlBZGlhWWlCVkZDTFJ4ZlFadWsyV2NlX0ZIVlU4XzZJdURQYWhfZmVkS1djN3RRc2hXUVdSeEdWcTJVZjRvMjB0WVlUNEUxWVE4QUwyX09yMy1mSFZiS0lBNWhINE9ua0RnIiwiaWQiOiJmY19tNVFSYV95dE90Q2cwUEVQNE43MWdBUV81In0%3D"
+    },
+    {
+      "question": "What is the number one side effect of losartan?",
+      "type": "ai_overview",
+      "page_token": "krYiu3icHdBLjpswGABg9Qi9xCwnPEIqIkWVSIAEjUEYfjuwGRGbxBmbxzBuICznCFV33c5qDtMD9DSV-h3he_9Q11b-_fJTaN2_rReLcRwfL113UfUj65pF9XZv2YJVSp0qJterbyvz-5lt_BvztgPzUsB-obiiECRPR4KZgfeg1FCDnsBAS_TC9-WL2ObHoKlC0SADZ6UdpTDzhso4QDsRsND1csvEBAwr8afXBFxyknrFqb4l4ITgl3ZGp5a1-JXT4BBLM0JN4RQUjdjCQQIi5QpHyFJlKrVHGg1clVdiKVETDJQWTnpUdhkenDgUIqdiwKA1CmMFc7nLLXw_ydEmbfnEZ_KD3I1lsvPyvOntHJw-s3qJ_ClnRznVoTv7guuYBFlBXIf7rpFabASfpLG_tBHlHuDumoJIkA82bohZyyiKKQ4gM7fZPkjQfBhjFQhuuRWYYpemD2d229gP_683z-dGr_uhu3yyoa50zZ8r_Ud-_fX7HzwbkvA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=krYiu3icHdBLjpswGABg9Qi9xCwnPEIqIkWVSIAEjUEYfjuwGRGbxBmbxzBuICznCFV33c5qDtMD9DSV-h3he_9Q11b-_fJTaN2_rReLcRwfL113UfUj65pF9XZv2YJVSp0qJterbyvz-5lt_BvztgPzUsB-obiiECRPR4KZgfeg1FCDnsBAS_TC9-WL2ObHoKlC0SADZ6UdpTDzhso4QDsRsND1csvEBAwr8afXBFxyknrFqb4l4ITgl3ZGp5a1-JXT4BBLM0JN4RQUjdjCQQIi5QpHyFJlKrVHGg1clVdiKVETDJQWTnpUdhkenDgUIqdiwKA1CmMFc7nLLXw_ydEmbfnEZ_KD3I1lsvPyvOntHJw-s3qJ_ClnRznVoTv7guuYBFlBXIf7rpFabASfpLG_tBHlHuDumoJIkA82bohZyyiKKQ4gM7fZPkjQfBhjFQhuuRWYYpemD2d229gP_683z-dGr_uhu3yyoa50zZ8r_Ud-_fX7HzwbkvA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG51bWJlciBvbmUgc2lkZSBlZmZlY3Qgb2YgbG9zYXJ0YW4/IiwibGsiOiJHaTUzYUdGMElHbHpJSFJvWlNCdWRXMWlaWElnYjI1bElITnBaR1VnWldabVpXTjBJRzltSUd4dmMyRnlkR0Z1IiwiYnMiOiJjNVdQdXc3Q01BeEZ4WnFKdVFONEJBWkFIUkFTUXdjbXZxQ3oyN2pFb28xUmtwTGZwNVNIT2tBbFZ2dWNhMThWMVNFM1hCb29haEVOVjBmZXQ0NmdJYzBsQmhZTEJqMEVRMUFULWdDZU5RRlZGWlhCWi1rLTJSWFVUWF9ia1lQNW9xcFNiWEtEQWZnWmJ0dW1JQWRpYVlpQlZGQ0xSeGZRWnVrMldjZV9GSFZVOF82SXVEUGFoX2ZlZEtXYzd0UXNoV1FXUnhHVnEyVWY0bzIwdFlZVDRFMVlROEFMMl9PcjMtZkhWYktJQTVoSDRPbmtEZyIsImlkIjoiZmNfbTVRUmFfeXRPdENnMFBFUDRONzFnQVFfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgaXMgdGhlIG51bWJlciBvbmUgc2lkZSBlZmZlY3Qgb2YgbG9zYXJ0YW4%2FIiwibGsiOiJHaTUzYUdGMElHbHpJSFJvWlNCdWRXMWlaWElnYjI1bElITnBaR1VnWldabVpXTjBJRzltSUd4dmMyRnlkR0Z1IiwiYnMiOiJjNVdQdXc3Q01BeEZ4WnFKdVFONEJBWkFIUkFTUXdjbXZxQ3oyN2pFb28xUmtwTGZwNVNIT2tBbFZ2dWNhMThWMVNFM1hCb29haEVOVjBmZXQ0NmdJYzBsQmhZTEJqMEVRMUFULWdDZU5RRlZGWlhCWi1rLTJSWFVUWF9ia1lQNW9xcFNiWEtEQWZnWmJ0dW1JQWRpYVlpQlZGQ0xSeGZRWnVrMldjZV9GSFZVOF82SXVEUGFoX2ZlZEtXYzd0UXNoV1FXUnhHVnEyVWY0bzIwdFlZVDRFMVlROEFMMl9PcjMtZkhWYktJQTVoSDRPbmtEZyIsImlkIjoiZmNfbTVRUmFfeXRPdENnMFBFUDRONzFnQVFfNSJ9"
+    },
+    {
+      "question": "What organ is losartan hard on?",
+      "type": "ai_overview",
+      "page_token": "0BZiz3icHdBBcpswAADA6RP6iRxjhGw3eMbTCUaqTY0cSZFkdMnIApsYYWhCgsWxb-it1576mD6gr-lM9wn7_Zd7vtR_P7xXfd-9LiaTYRhuT217cuWtbZuJefUXO7HGuYOx9WL-aQ4-H-0SvW3i1bdNTAVDuStcfiaSAzQYgdcswbWUzOfqznOEBiJTTmH1VTSRU196pBPtt3Jz1fI-VE3Bs7Da09EZAlOjceoOoRgf93q0ow4VxpAlVWNHNjeqeuAhC7ImooWi0_0YGxpgsVszKPE9KBF74MFsyxswtTCe5SODGmSeJLrNwi4wwqGD6hhZAb9bBVD6AKh1OyPB9VKe8ZZ60EscjaJOIaqKnkjMcxnNChQFNLSDQJISNIWZKmLB2mcqql2GBOTrThNkgX2sxsMZ70hzFwh0xXsPkjKJUwrjjR5ujvZ9CW_-fy6fjk2_6F7a02_7Upq-LJ5M_6f--OPnP1PyhjM",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=0BZiz3icHdBBcpswAADA6RP6iRxjhGw3eMbTCUaqTY0cSZFkdMnIApsYYWhCgsWxb-it1576mD6gr-lM9wn7_Zd7vtR_P7xXfd-9LiaTYRhuT217cuWtbZuJefUXO7HGuYOx9WL-aQ4-H-0SvW3i1bdNTAVDuStcfiaSAzQYgdcswbWUzOfqznOEBiJTTmH1VTSRU196pBPtt3Jz1fI-VE3Bs7Da09EZAlOjceoOoRgf93q0ow4VxpAlVWNHNjeqeuAhC7ImooWi0_0YGxpgsVszKPE9KBF74MFsyxswtTCe5SODGmSeJLrNwi4wwqGD6hhZAb9bBVD6AKh1OyPB9VKe8ZZ60EscjaJOIaqKnkjMcxnNChQFNLSDQJISNIWZKmLB2mcqql2GBOTrThNkgX2sxsMZ70hzFwh0xXsPkjKJUwrjjR5ujvZ9CW_-fy6fjk2_6F7a02_7Upq-LJ5M_6f--OPnP1PyhjM",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgb3JnYW4gaXMgbG9zYXJ0YW4gaGFyZCBvbj8iLCJsayI6IkdoNTNhR0YwSUc5eVoyRnVJR2x6SUd4dmMyRnlkR0Z1SUdoaGNtUWdiMjQiLCJicyI6ImM1V1B1dzdDTUF4RnhacUp1UU40QkFaQUhSQVNRd2NtdnFDejI3akVvbzFSa3BMZnA1U0hPa0FsVnZ1Y2ExOFYxU0UzWEJvb2FoRU5WMGZldDQ2Z0ljMGxCaFlMQmowRVExQVQtZ0NlTlFGVkZaWEJaLWstMlJYVVRYX2JrWVA1b3FwU2JYS0RBZmdaYnR1bUlBZGlhWWlCVkZDTFJ4ZlFadWsyV2NlX0ZIVlU4XzZJdURQYWhfZmVkS1djN3RRc2hXUVdSeEdWcTJVZjRvMjB0WVlUNEUxWVE4QUwyX09yMy1mSFZiS0lBNWhINE9ua0RnIiwiaWQiOiJmY19tNVFSYV95dE90Q2cwUEVQNE43MWdBUV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgb3JnYW4gaXMgbG9zYXJ0YW4gaGFyZCBvbj8iLCJsayI6IkdoNTNhR0YwSUc5eVoyRnVJR2x6SUd4dmMyRnlkR0Z1SUdoaGNtUWdiMjQiLCJicyI6ImM1V1B1dzdDTUF4RnhacUp1UU40QkFaQUhSQVNRd2NtdnFDejI3akVvbzFSa3BMZnA1U0hPa0FsVnZ1Y2ExOFYxU0UzWEJvb2FoRU5WMGZldDQ2Z0ljMGxCaFlMQmowRVExQVQtZ0NlTlFGVkZaWEJaLWstMlJYVVRYX2JrWVA1b3FwU2JYS0RBZmdaYnR1bUlBZGlhWWlCVkZDTFJ4ZlFadWsyV2NlX0ZIVlU4XzZJdURQYWhfZmVkS1djN3RRc2hXUVdSeEdWcTJVZjRvMjB0WVlUNEUxWVE4QUwyX09yMy1mSFZiS0lBNWhINE9ua0RnIiwiaWQiOiJmY19tNVFSYV95dE90Q2cwUEVQNE43MWdBUV81In0%3D"
+    },
+    {
+      "question": "What should I avoid taking with losartan?",
+      "type": "ai_overview",
+      "page_token": "fOJqrnicHdA9TvMwAABQcQQuwUjjuAW5UoUU6qRFxMV2bKdZkGundRSnLjT0Z-UMbKxMHIYDfKf5EPub3vuXb7btv4uD6_vdfjwYHI_H600IG19fm9AN9P68NQOjvV9p045vbm_A3dpM8Ns8uX-ZJ1QwvPTWKzUfrqBjzLdDEhOad_jMsO1EB4Zkmj6Rrbu3PIq1AIe6JV5jlzFc0bpDvw6RRwEai0GwwgKe2VxlYLSaJhGPWVyUFTFleljGS8Aixyoh3zhGIU_dU545p9XurPwD53EKRdZD0qWSb9tTrk5NhU8RFWghM5LKkoI8ZYlRtieg8kLZvZaoLGZspqYVKGISqpacdcsgdr9Gpnwp0chiFNHYHAWWlOAhzJVNBAsNFW6RYwE57qGdPRS8AWAhJNQFHhUlW9TZCcoOhRqjQtCrtTlM4NXf5-R53fXj3WvYfJvXWve1fdb9T3v58fkf0YuF_g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=fOJqrnicHdA9TvMwAABQcQQuwUjjuAW5UoUU6qRFxMV2bKdZkGundRSnLjT0Z-UMbKxMHIYDfKf5EPub3vuXb7btv4uD6_vdfjwYHI_H600IG19fm9AN9P68NQOjvV9p045vbm_A3dpM8Ns8uX-ZJ1QwvPTWKzUfrqBjzLdDEhOad_jMsO1EB4Zkmj6Rrbu3PIq1AIe6JV5jlzFc0bpDvw6RRwEai0GwwgKe2VxlYLSaJhGPWVyUFTFleljGS8Aixyoh3zhGIU_dU545p9XurPwD53EKRdZD0qWSb9tTrk5NhU8RFWghM5LKkoI8ZYlRtieg8kLZvZaoLGZspqYVKGISqpacdcsgdr9Gpnwp0chiFNHYHAWWlOAhzJVNBAsNFW6RYwE57qGdPRS8AWAhJNQFHhUlW9TZCcoOhRqjQtCrtTlM4NXf5-R53fXj3WvYfJvXWve1fdb9T3v58fkf0YuF_g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgc2hvdWxkIEkgYXZvaWQgdGFraW5nIHdpdGggbG9zYXJ0YW4/IiwibGsiOiJHaWgzYUdGMElITm9iM1ZzWkNCcElHRjJiMmxrSUhSaGEybHVaeUIzYVhSb0lHeHZjMkZ5ZEdGdSIsImJzIjoiYzVXUHV3N0NNQXhGeFpxSnVRTjRCQVpBSFJBU1F3Y212cUN6MjdqRW9vMVJrcExmcDVTSE9rQWxWdnVjYTE4VjFTRTNYQm9vYWhFTlYwZmV0NDZnSWMwbEJoWUxCajBFUTFBVC1nQ2VOUUZWRlpYQlotay0yUlhVVFhfYmtZUDVvcXBTYlhLREFmZ1pidHVtSUFkaWFZaUJWRkNMUnhmUVp1azJXY2VfRkhWVThfNkl1RFBhaF9mZWRLV2M3dFFzaFdRV1J4R1ZxMlVmNG8yMHRZWVQ0RTFZUThBTDJfT3IzLWZIVmJLSUE1aEg0T25rRGciLCJpZCI6ImZjX201UVJhX3l0T3RDZzBQRVA0TjcxZ0FRXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVgzZDFXRnA1VEMxelV6VTNWRjlzYkU5RU1HTjZlRVJWYWtWUFZFazNjblJDUm1GQ1IzSkplak5mYWxORWNYVlJTSE10VUdWdlNIbGZXVTFUTld3MGEyRkNXblpqVUVVMU5FZHhlbGRqWWtSSlFTMXBjbTUxTkY5elVSSVhiVFZSVW1GZmVYUlBkRU5uTUZCRlVEUk9OekZuUVZFYUlrRklUakJGTjBWMk1GUnNNMkpPUkRRMmNtaE9aRWx0YVdGRFdWUnpiamh5YjNjIiwiZmN2IjoiMyIsImVpIjoibTVRUmFfeXRPdENnMFBFUDRONzFnQVEiLCJxYyI6IkNoVnNiM05oY25SaGJpQnphV1JsSUdWbVptVmpkSE1RQUJnQmZWNHhTajgiLCJxdWVzdGlvbiI6IldoYXQgc2hvdWxkIEkgYXZvaWQgdGFraW5nIHdpdGggbG9zYXJ0YW4%2FIiwibGsiOiJHaWgzYUdGMElITm9iM1ZzWkNCcElHRjJiMmxrSUhSaGEybHVaeUIzYVhSb0lHeHZjMkZ5ZEdGdSIsImJzIjoiYzVXUHV3N0NNQXhGeFpxSnVRTjRCQVpBSFJBU1F3Y212cUN6MjdqRW9vMVJrcExmcDVTSE9rQWxWdnVjYTE4VjFTRTNYQm9vYWhFTlYwZmV0NDZnSWMwbEJoWUxCajBFUTFBVC1nQ2VOUUZWRlpYQlotay0yUlhVVFhfYmtZUDVvcXBTYlhLREFmZ1pidHVtSUFkaWFZaUJWRkNMUnhmUVp1azJXY2VfRkhWVThfNkl1RFBhaF9mZWRLV2M3dFFzaFdRV1J4R1ZxMlVmNG8yMHRZWVQ0RTFZUThBTDJfT3IzLWZIVmJLSUE1aEg0T25rRGciLCJpZCI6ImZjX201UVJhX3l0T3RDZzBQRVA0TjcxZ0FRXzUifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Losartan side effects range from mild issues\u2014like [Highlight start] dizziness, fatigue, and stuffy nose [Highlight end] \u2014to rarer but serious problems involving potassium levels, kidney function, or severe allergic reactions. Mild side effects often ease up after a few weeks as your body adjusts to the medication.",
+        "snippet_highlighted_words": [
+          "[Highlight start] dizziness, fatigue, and stuffy nose [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          4,
+          10
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Common Side Effects"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "These are relatively frequent and usually mild:",
+        "reference_indexes": [
+          1,
+          10
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Dizziness or lightheadedness: Especially when standing up quickly or when blood pressure drops too low.",
+            "reference_indexes": [
+              2,
+              11
+            ]
+          },
+          {
+            "snippet": "Fatigue or weakness: Tiredness is common early on or after a dose increase.",
+            "reference_indexes": [
+              0,
+              3,
+              11
+            ]
+          },
+          {
+            "snippet": "Headaches: Often mild and temporary.",
+            "reference_indexes": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "snippet": "Upper respiratory symptoms: Stuffy or runny nose, sore throat, or a mild dry cough (though less common than with ACE inhibitors).",
+            "reference_indexes": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "snippet": "Digestive issues: Nausea, diarrhea, stomach upset, or heartburn.",
+            "reference_indexes": [
+              1,
+              5,
+              11
+            ]
+          },
+          {
+            "snippet": "Muscle or joint discomfort: Back pain, leg pain, joint aches, or muscle cramps.",
+            "reference_indexes": [
+              0,
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Serious Side Effects (Get Medical Help)"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Contact a healthcare provider right away\u2014or seek urgent care for severe reactions\u2014if you notice:",
+        "reference_indexes": [
+          2,
+          10
+        ]
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Severe allergic reaction (angioedema): Swelling of the face, lips, tongue, or throat, or trouble breathing or swallowing."
+          },
+          {
+            "snippet": "High potassium (hyperkalemia): Muscle weakness, tingling, or a fast, slow, or irregular heartbeat."
+          },
+          {
+            "snippet": "Kidney changes: Less urine than usual, or swelling in your ankles, feet, or hands."
+          },
+          {
+            "snippet": "Severely low blood pressure: Fainting, extreme dizziness, or blurry vision."
+          },
+          {
+            "snippet": "Pregnancy warning: Losartan can harm or end a pregnancy; stop taking it and call a doctor immediately if you become pregnant or are planning to get pregnant.",
+            "reference_indexes": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Helpful Tips While Taking Losartan"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Stand up slowly: This helps prevent dizzy spells from sudden drops in blood pressure.",
+            "reference_indexes": [
+              2
+            ]
+          },
+          {
+            "snippet": "Watch potassium and NSAIDs: Avoid potassium supplements or potassium-based salt substitutes unless approved, and check with your doctor or pharmacist before taking NSAIDs like ibuprofen or naproxen.",
+            "reference_indexes": [
+              2,
+              5,
+              7
+            ]
+          },
+          {
+            "snippet": "Stay hydrated: Dehydration from vomiting, diarrhea, heavy sweating, or hot weather can increase the risk of low blood pressure and kidney strain.",
+            "reference_indexes": [
+              7,
+              8
+            ]
+          },
+          {
+            "snippet": "Don't stop abruptly: Talk with your prescriber before stopping losartan, since your blood pressure can rise or cause other problems.",
+            "reference_indexes": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "You can review more details on Mayo Clinic's losartan guide, Cleveland Clinic's losartan overview, or NHS's losartan information.",
+        "snippet_links": [
+          {
+            "text": "Mayo Clinic's losartan guide",
+            "link": "https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341"
+          },
+          {
+            "text": "Cleveland Clinic's losartan overview",
+            "link": "https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets"
+          },
+          {
+            "text": "NHS's losartan information",
+            "link": "https://www.nhs.uk/medicines/losartan/"
+          }
+        ],
+        "reference_indexes": [
+          2,
+          8,
+          12
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "13 Losartan Side Effects You Should Know About - GoodRx",
+        "link": "https://www.goodrx.com/losartan/common-side-effects",
+        "snippet": "Key takeaways: * Losartan (Cozaar) is an angiotensin II receptor blocker (ARB) commonly prescribed to treat high blood pressure. * Common losartan side effects inc...",
+        "source": "GoodRx",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.goodrx.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvu6HLt-TTRJl55M7wVPz0y78hF9Gx-L5mKTemgzii9CWyyz5WpfHes21YkLpwO9TrvsLGtegE3JJ-Bune_Y_EZHP_L5byIqYc1XnJ5SZ7J_GQ8tW7RIRUK-1u7ATKUsUiLt7e4GgqjuoNDn9ecCHN0E0"
+      },
+      {
+        "index": 1,
+        "title": "LOSARTAN [Cozaar/Lozol] | Uses, Common Doses, Side Effects & more ...",
+        "link": "https://www.youtube.com/watch?t=189&v=zPw7JP3BNpc",
+        "snippet": "Common side effects of Losartan include dizziness, headaches, nausea, vomiting, diarrhea, and joint or muscle pain, which are usually mild and improve as the body ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeBV_o4cE6AceUV-iNp7WAmY23MrkpnvCMJUkhXql3kSqFDa49Dy0Pf7RlyhJ7uHbXUAQIJzDYZMu-ySEAYKobgQv4CnHtl6AYXOp1AQd11FhovrNdVJO4iUFQHrZQkKWmAAiypPjM-hegNNtef35aIBg"
+      },
+      {
+        "index": 2,
+        "title": "Losartan Tablets",
+        "link": "https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets",
+        "snippet": "# Losartan Tablets * What if I miss a dose? If you miss a dose, take it as soon as you can. If it is almost time for your next dose, take only that dose. Do not ta...",
+        "source": "Cleveland Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://my.clevelandclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "Losartan Side Effects (& Why They Occur)",
+        "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8",
+        "snippet": "Losartan, also known as Cozaar, is an angiotensin receptor blocker (ARB) medication used to treat hypertension (high blood pressure) and diabetic nephropathy (kidn...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytPFVIegSYZRDa7Ee7c7XszRSPjH5b-b_TDAuRCSgQj2SIFHusCC7EZNSYW5lkMlCumkXNvAFIHcA4tfcfKT18md_7TcKU0x496jWkdTWjIf1w8zBm0M7PQybHvosVvqaABzuDreXZZSQYekusGV8TB0"
+      },
+      {
+        "index": 4,
+        "title": "Losartan potassium: Side effects, dosage, and uses",
+        "link": "https://www.medicalnewstoday.com/articles/losartan-oral-tablet",
+        "snippet": "Losartan treats high blood pressure in adults and children 6 years and older, reduces stroke risk in adults with high blood pressure, and helps manage diabetic nep...",
+        "source": "Medical News Today",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.medicalnewstoday.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6RSotc1e6xsbTwsFhcWg_p3UnN5t6SeUjNZGXwdYUDF79zQ25JFdxHwywq56vLYoFeqaLFHD1j33mpkDJja86yAOQcquyNPs3Qh9E8g66evKIWvib0DzUWwtt-8R_FFLMq5gt9LpRGUPL-8Gl9e69pmk"
+      },
+      {
+        "index": 5,
+        "title": "Losartan: MedlinePlus Drug Information",
+        "link": "https://medlineplus.gov/druginfo/meds/a695008.html",
+        "snippet": "# Before taking losartan, Your doctor will probably tell you not to take losartan if you have diabetes and you are also taking aliskiren. tell your doctor and phar...",
+        "source": "MedlinePlus (.gov)",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://medlineplus.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEWYHIUm47X7bq7GMQLv1XY5-_cbFuQGaWr6A-OP23b7kL2EvfkOF5lY2KJrFkXQpaRKZcZSWyVfbXbe3MaykIJnrtoH1nUjsmRxPbINTKTjFFPYJ62MHB0a5w4f1n6tp5f_UpX4LLa0Thku4Ev26EQbc"
+      },
+      {
+        "index": 6,
+        "title": "Losartan - How It Works, Side Effects, and Much More - Extended",
+        "link": "https://www.youtube.com/watch?t=152&v=1_TLbiZRxT8",
+        "snippet": "Losartan can cause side effects such as dizziness, lightheadedness, upper respiratory symptoms, and back pain. It can also increase potassium levels, leading to hy...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1kYt82AQKO1B5Z_F9d6X-BBGQOOcovRycjmxuVkIDyCvstrbGVRq0ILo0ck6D0Eox7jqRak5aD-m7Ty2E-d41e3bHGCneLZCPkGNAlDFh-F6aISyQdD70RQtS781YB31B2YQi3gEw1edn0ygblOpvEAI"
+      },
+      {
+        "index": 7,
+        "title": "Losartan | Memorial Sloan Kettering Cancer Center",
+        "link": "https://www.mskcc.org/cancer-care/patient-education/medications/adult/losartan",
+        "snippet": "# Oral suspension: This is not a list of all drugs or health problems that interact with this drug. Tell your doctor and pharmacist about all of your drugs (prescr...",
+        "source": "Memorial Sloan Kettering Cancer Center",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.mskcc.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 8,
+        "title": "Losartan: medicine for high blood pressure - NHS",
+        "link": "https://www.nhs.uk/medicines/losartan/",
+        "snippet": "# What losartan is for Losartan is mainly used to manage high blood pressure (hypertension). It's a type of medicine called an angiotensin receptor blocker (ARB). ...",
+        "source": "nhs.uk",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.nhs.uk&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 9,
+        "title": "Losartan - Your Key to Lowering High Blood Pressure",
+        "link": "https://www.youtube.com/shorts/t2ONkst6n-c",
+        "snippet": "Losartan is prescribed to lower blood pressure and reduce the strain high blood pressure places on the cardiovascular system. It is an angiotensin II receptor bloc...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_eckZXQw3O1xN0MnXUih2hb1R_WWZy0F-7CNw-N_vps-U2xXRSvCJmK2jp38FpAaxOXFLq8aifCn2EVM8nuXrQYzKJdoKkySL2IiR77rJ2tPthI7Jor2MZL5ldGw0xQce8GDbUQbw39Vi7k2BJq4Jbw"
+      },
+      {
+        "index": 10,
+        "title": "Losartan Side Effects? Why Your Body is Reacting & Medically Approved Next Steps | Ubie Doctor's Note",
+        "link": "https://ubiehealth.com/doctors-note/losartan-side-effects-body-reacting-steps-57-guide",
+        "snippet": "Losartan: Angiotensin II receptor blocker (ARB) for high blood pressure, kidney protection in diabetes, stroke risk reduction. Effects: Common (dizziness or lighth...",
+        "source": "ubiehealth.com",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ubiehealth.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 11,
+        "title": "Taking Losartan? Here Are The Most Common Side Effects",
+        "link": "https://www.youtube.com/shorts/gZZeSIG5dnA",
+        "snippet": "When taking Losartan for blood pressure, be aware of five common side effects. These include dizziness or lightheadedness, particularly when standing up suddenly. ...",
+        "source": "YouTube",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDPlMhLc0IQt0uMrNknFI2kEYEOejNYS0lHEmSkQhBxP5CITyx7Rm1UVkuwYHiEiL6Aaafwai4tzr9xRGog5jtT9euNZIbkSHzR7GJVoAbe-iAf5HcsqZWgS8KIms0qwO-10tXtMjF6ZaQ7erpRRHLWWk"
+      },
+      {
+        "index": 12,
+        "title": "Losartan (oral route) - Side effects & dosage - Mayo Clinic",
+        "link": "https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341",
+        "snippet": "# Losartan (oral route) - Side effects & dosage * Research Research at Mayo Clinic Education Mayo Clinic College of Medicine and Science # Description Losartan is ...",
+        "source": "Mayo Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mayoclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4lo_mU0QF7uW-baJ8Kjneto77awSMLr-7Jqoky-wwAFqqpJ_zRJs43M9Vmz_KbJiXn96o9zaDS6JixBWWQpFQdmJ2GG8WX9odmrdMGjTpNL5FchF20gjz-159-r1o0vGueMf1kshLSUyNhTBf6u7KegE"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Losartan (oral route) - Side effects & dosage",
+      "link": "https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341&usg=AOvVaw39c8ktB6LDoLeWeUrR5-tb",
+      "displayed_link": "https://www.mayoclinic.org \u203a drg-20067341",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png",
+      "snippet": "Check with your doctor right away if you become sick while taking this medicine, especially if you have severe or continuing nausea, vomiting, or diarrhea that ...",
+      "snippet_highlighted_words": [
+        "severe or continuing nausea, vomiting, or diarrhea"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Check with your doctor right away if you become sick while taking this medicine, especially if you have severe or continuing nausea, vomiting, or diarrhea that ...",
+          "source_info_link": "https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CllodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9sb3NhcnRhbi1vcmFsLXJvdXRlL2Rlc2NyaXB0aW9uL2RyZy0yMDA2NzM0MRIEGgIIABryAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMwDCAAQABgAIAAqHgoIbG9zYXJ0YW4V2LKiQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFeH2f0AaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVbpuEQBoGZWZmZWN0GgtzaWRlZWZmZWN0czJZaHR0cHM6Ly93d3cubWF5b2NsaW5pYy5vcmcvZHJ1Z3Mtc3VwcGxlbWVudHMvbG9zYXJ0YW4tb3JhbC1yb3V0ZS9kZXNjcmlwdGlvbi9kcmctMjAwNjczNDE6TTxiPkxvc2FydGFuPC9iPiAob3JhbCByb3V0ZSkgLSA8Yj5TaWRlIGVmZmVjdHM8L2I-ICZhbXA7IGRvc2FnZSAtIE1heW8gQ2xpbmljQq8BQ2hlY2sgd2l0aCB5b3VyIGRvY3RvciByaWdodCBhd2F5IGlmIHlvdSBiZWNvbWUgc2ljayB3aGlsZSB0YWtpbmcgdGhpcyBtZWRpY2luZSwgZXNwZWNpYWxseSBpZiB5b3UgaGF2ZSA8Yj5zZXZlcmUgb3IgY29udGludWluZyBuYXVzZWEsIHZvbWl0aW5nLCBvciBkaWFycmhlYTwvYj4gdGhhdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CllodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9sb3NhcnRhbi1vcmFsLXJvdXRlL2Rlc2NyaXB0aW9uL2RyZy0yMDA2NzM0MRIEGgIIABryAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMwDCAAQABgAIAAqHgoIbG9zYXJ0YW4V2LKiQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFeH2f0AaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVbpuEQBoGZWZmZWN0GgtzaWRlZWZmZWN0czJZaHR0cHM6Ly93d3cubWF5b2NsaW5pYy5vcmcvZHJ1Z3Mtc3VwcGxlbWVudHMvbG9zYXJ0YW4tb3JhbC1yb3V0ZS9kZXNjcmlwdGlvbi9kcmctMjAwNjczNDE6TTxiPkxvc2FydGFuPC9iPiAob3JhbCByb3V0ZSkgLSA8Yj5TaWRlIGVmZmVjdHM8L2I-ICZhbXA7IGRvc2FnZSAtIE1heW8gQ2xpbmljQq8BQ2hlY2sgd2l0aCB5b3VyIGRvY3RvciByaWdodCBhd2F5IGlmIHlvdSBiZWNvbWUgc2ljayB3aGlsZSB0YWtpbmcgdGhpcyBtZWRpY2luZSwgZXNwZWNpYWxseSBpZiB5b3UgaGF2ZSA8Yj5zZXZlcmUgb3IgY29udGludWluZyBuYXVzZWEsIHZvbWl0aW5nLCBvciBkaWFycmhlYTwvYj4gdGhhdCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Mayo Clinic",
+      "read_more_link": "https://www.mayoclinic.org/drugs-supplements/losartan-oral-route/description/drg-20067341#:~:text=Check%20with%20your%20doctor%20right,diarrhea%20that%20does%20not%20stop."
+    },
+    {
+      "position": 2,
+      "title": "13 Losartan Side Effects You Should Know About",
+      "link": "https://www.goodrx.com/losartan/common-side-effects?srsltid=AY6E963sYuDFKFq_fwH3vqFlA2-2-SZNcEEMDcaczJfdXv24SLhZBj05",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.goodrx.com/losartan/common-side-effects?srsltid=AY6E963sYuDFKFq_fwH3vqFlA2-2-SZNcEEMDcaczJfdXv24SLhZBj05&usg=AOvVaw2xdKl563yc4s625eSRZ9lY",
+      "displayed_link": "https://www.goodrx.com \u203a ... \u203a Drugs \u203a Losartan",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png",
+      "snippet": "Common losartan side effects include dizziness, respiratory infections, and back or joint pain. Fatigue, headache, and digestive issues are also possible.",
+      "snippet_highlighted_words": [
+        "dizziness, respiratory infections, and back or joint pain"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Losartan side effects list",
+            "link": "https://www.goodrx.com/losartan/common-side-effects#losartan-side-effects-list"
+          },
+          {
+            "title": "Dizziness",
+            "link": "https://www.goodrx.com/losartan/common-side-effects#dizziness"
+          },
+          {
+            "title": "Digestive side effects",
+            "link": "https://www.goodrx.com/losartan/common-side-effects#digestive-side-effects"
+          },
+          {
+            "title": "Headache",
+            "link": "https://www.goodrx.com/losartan/common-side-effects#headache"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Common losartan side effects include dizziness, respiratory infections, and back or joint pain. Fatigue, headache, and digestive issues are also possible.",
+          "source_info_link": "https://www.goodrx.com/losartan/common-side-effects?srsltid=AY6E963sYuDFKFq_fwH3vqFlA2-2-SZNcEEMDcaczJfdXv24SLhZBj05",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnRodHRwczovL3d3dy5nb29kcnguY29tL2xvc2FydGFuL2NvbW1vbi1zaWRlLWVmZmVjdHM_c3JzbHRpZD1BWTZFOTYzc1l1REZLRnFfZndIM3ZxRmxBMi0yLVNaTmNFRU1EY2FjekpmZFh2MjRTTGhaQmowNRIEGgIIABqvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIkDCAAQABgAIAAqHgoIbG9zYXJ0YW4VvGWnQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFYU_mUAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVmsmXQBoGZWZmZWN0GgtzaWRlZWZmZWN0czIzaHR0cHM6Ly93d3cuZ29vZHJ4LmNvbS9sb3NhcnRhbi9jb21tb24tc2lkZS1lZmZlY3RzOj4xMyA8Yj5Mb3NhcnRhbiBTaWRlIEVmZmVjdHM8L2I-IFlvdSBTaG91bGQgS25vdyBBYm91dCAtIEdvb2RSeEKhAUNvbW1vbiBsb3NhcnRhbiBzaWRlIGVmZmVjdHMgaW5jbHVkZSA8Yj5kaXp6aW5lc3MsIHJlc3BpcmF0b3J5IGluZmVjdGlvbnMsIGFuZCBiYWNrIG9yIGpvaW50IHBhaW48L2I-LiBGYXRpZ3VlLCBoZWFkYWNoZSwgYW5kIGRpZ2VzdGl2ZSBpc3N1ZXMgYXJlIGFsc28gcG9zc2libGUuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnRodHRwczovL3d3dy5nb29kcnguY29tL2xvc2FydGFuL2NvbW1vbi1zaWRlLWVmZmVjdHM_c3JzbHRpZD1BWTZFOTYzc1l1REZLRnFfZndIM3ZxRmxBMi0yLVNaTmNFRU1EY2FjekpmZFh2MjRTTGhaQmowNRIEGgIIABqvAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIkDCAAQABgAIAAqHgoIbG9zYXJ0YW4VvGWnQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFYU_mUAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVmsmXQBoGZWZmZWN0GgtzaWRlZWZmZWN0czIzaHR0cHM6Ly93d3cuZ29vZHJ4LmNvbS9sb3NhcnRhbi9jb21tb24tc2lkZS1lZmZlY3RzOj4xMyA8Yj5Mb3NhcnRhbiBTaWRlIEVmZmVjdHM8L2I-IFlvdSBTaG91bGQgS25vdyBBYm91dCAtIEdvb2RSeEKhAUNvbW1vbiBsb3NhcnRhbiBzaWRlIGVmZmVjdHMgaW5jbHVkZSA8Yj5kaXp6aW5lc3MsIHJlc3BpcmF0b3J5IGluZmVjdGlvbnMsIGFuZCBiYWNrIG9yIGpvaW50IHBhaW48L2I-LiBGYXRpZ3VlLCBoZWFkYWNoZSwgYW5kIGRpZ2VzdGl2ZSBpc3N1ZXMgYXJlIGFsc28gcG9zc2libGUuIgIQAUgAWABoAA",
+      "source": "GoodRx"
+    },
+    {
+      "position": 3,
+      "title": "Losartan - Johns Hopkins Health Library",
+      "link": "https://johnshopkinshealthcare.staywellsolutionsonline.com/Search/203,a695008",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://johnshopkinshealthcare.staywellsolutionsonline.com/Search/203,a695008&usg=AOvVaw16a12CNIMZd75pS3-0nx9w",
+      "displayed_link": "https://johnshopkinshealthcare.staywellsolutionsonline.com \u203a ...",
+      "favicon": "https://serpapi.com/searches/6b11949bd324327cf76cbc29/images/ocMSXfSGThHFgYU4v9JJiXv3gd0Diz9a9sjGJrFi7dI.png",
+      "snippet": "What side effects can this medicine cause? \u00b7 leg, knee, or back pain \u00b7 muscle cramps or weakness \u00b7 diarrhea \u00b7 heartburn \u00b7 decreased sensitivity to touch.",
+      "snippet_highlighted_words": [
+        "What side effects can this medicine cause"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What side effects can this medicine cause? \u00b7 leg, knee, or back pain \u00b7 muscle cramps or weakness \u00b7 diarrhea \u00b7 heartburn \u00b7 decreased sensitivity to touch.",
+          "source_info_link": "https://johnshopkinshealthcare.staywellsolutionsonline.com/Search/203,a695008",
+          "icon": "https://serpapi.com/searches/6b11949bd324327cf76cbc29/images/ocMSXfSGThHFgYU4v9JJiWrtdLUfh-rhHKDvS5x50oDcfpnaWjvvaGn5Kbpg-HcJ.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck1odHRwczovL2pvaG5zaG9wa2luc2hlYWx0aGNhcmUuc3RheXdlbGxzb2x1dGlvbnNvbmxpbmUuY29tL1NlYXJjaC8yMDMsYTY5NTAwOBIEGgIIABrZAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC1AwgAEAAYACAAKh4KCGxvc2FydGFuFagXf0AaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRUyi6M_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWHyjz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyTWh0dHBzOi8vam9obnNob3BraW5zaGVhbHRoY2FyZS5zdGF5d2VsbHNvbHV0aW9uc29ubGluZS5jb20vU2VhcmNoLzIwMyxhNjk1MDA4Oi48Yj5Mb3NhcnRhbjwvYj4gLSBKb2hucyBIb3BraW5zIEhlYWx0aCBMaWJyYXJ5QsMBPGI-V2hhdCBzaWRlIGVmZmVjdHMgY2FuIHRoaXMgbWVkaWNpbmUgY2F1c2U8L2I-PyAmbWlkZG90OyBsZWcsIGtuZWUsIG9yIGJhY2sgcGFpbiAmbWlkZG90OyBtdXNjbGUgY3JhbXBzIG9yIHdlYWtuZXNzICZtaWRkb3Q7IGRpYXJyaGVhICZtaWRkb3Q7IGhlYXJ0YnVybiAmbWlkZG90OyBkZWNyZWFzZWQgc2Vuc2l0aXZpdHkgdG8gdG91Y2guIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck1odHRwczovL2pvaG5zaG9wa2luc2hlYWx0aGNhcmUuc3RheXdlbGxzb2x1dGlvbnNvbmxpbmUuY29tL1NlYXJjaC8yMDMsYTY5NTAwOBIEGgIIABrZAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC1AwgAEAAYACAAKh4KCGxvc2FydGFuFagXf0AaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRUyi6M_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWHyjz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyTWh0dHBzOi8vam9obnNob3BraW5zaGVhbHRoY2FyZS5zdGF5d2VsbHNvbHV0aW9uc29ubGluZS5jb20vU2VhcmNoLzIwMyxhNjk1MDA4Oi48Yj5Mb3NhcnRhbjwvYj4gLSBKb2hucyBIb3BraW5zIEhlYWx0aCBMaWJyYXJ5QsMBPGI-V2hhdCBzaWRlIGVmZmVjdHMgY2FuIHRoaXMgbWVkaWNpbmUgY2F1c2U8L2I-PyAmbWlkZG90OyBsZWcsIGtuZWUsIG9yIGJhY2sgcGFpbiAmbWlkZG90OyBtdXNjbGUgY3JhbXBzIG9yIHdlYWtuZXNzICZtaWRkb3Q7IGRpYXJyaGVhICZtaWRkb3Q7IGhlYXJ0YnVybiAmbWlkZG90OyBkZWNyZWFzZWQgc2Vuc2l0aXZpdHkgdG8gdG91Y2guIgIQAUgAWABoAA",
+      "source": "Johns Hopkins Health Library",
+      "read_more_link": "https://johnshopkinshealthcare.staywellsolutionsonline.com/Search/203,a695008#:~:text=What%20side%20effects%20can%20this,medicine%20cause%3F&text=leg%2C%20knee%2C%20or%20back%20pain&text=muscle%20cramps%20or%20weakness&text=diarrhea&text=heartburn&text=decreased%20sensitivity%20to%20touch"
+    },
+    {
+      "position": 4,
+      "title": "Losartan Tablets",
+      "link": "https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets&usg=AOvVaw2ZZWTKgfBm7TDe_Uvgd8Kq",
+      "displayed_link": "https://my.clevelandclinic.org \u203a health \u203a drugs \u203a 20489...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png",
+      "snippet": "Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat \u00b7 High potassium level\u2014muscle weakness, fast or irregular heartbeat ...",
+      "snippet_highlighted_words": [
+        "Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat \u00b7 High potassium level\u2014muscle weakness, fast or irregular heartbeat ...",
+          "source_info_link": "https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkJodHRwczovL215LmNsZXZlbGFuZGNsaW5pYy5vcmcvaGVhbHRoL2RydWdzLzIwNDg5LWxvc2FydGFuLXRhYmxldHMSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCdAwgAEAAYACAAKh4KCGxvc2FydGFuFfaiQUAaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRVk9j8_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWT2Pz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyQmh0dHBzOi8vbXkuY2xldmVsYW5kY2xpbmljLm9yZy9oZWFsdGgvZHJ1Z3MvMjA0ODktbG9zYXJ0YW4tdGFibGV0czoqPGI-TG9zYXJ0YW48L2I-IFRhYmxldHMgLSBDbGV2ZWxhbmQgQ2xpbmljQroBPGI-QWxsZXJnaWMgcmVhY3Rpb25z4oCUc2tpbiByYXNoLCBpdGNoaW5nLCBoaXZlcywgc3dlbGxpbmcgb2YgdGhlIGZhY2UsIGxpcHMsIHRvbmd1ZSwgb3IgdGhyb2F0PC9iPiAmbWlkZG90OyBIaWdoIHBvdGFzc2l1bSBsZXZlbOKAlG11c2NsZSB3ZWFrbmVzcywgZmFzdCBvciBpcnJlZ3VsYXIgaGVhcnRiZWF0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkJodHRwczovL215LmNsZXZlbGFuZGNsaW5pYy5vcmcvaGVhbHRoL2RydWdzLzIwNDg5LWxvc2FydGFuLXRhYmxldHMSBBoCCAAawwMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCdAwgAEAAYACAAKh4KCGxvc2FydGFuFfaiQUAaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRVk9j8_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWT2Pz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyQmh0dHBzOi8vbXkuY2xldmVsYW5kY2xpbmljLm9yZy9oZWFsdGgvZHJ1Z3MvMjA0ODktbG9zYXJ0YW4tdGFibGV0czoqPGI-TG9zYXJ0YW48L2I-IFRhYmxldHMgLSBDbGV2ZWxhbmQgQ2xpbmljQroBPGI-QWxsZXJnaWMgcmVhY3Rpb25z4oCUc2tpbiByYXNoLCBpdGNoaW5nLCBoaXZlcywgc3dlbGxpbmcgb2YgdGhlIGZhY2UsIGxpcHMsIHRvbmd1ZSwgb3IgdGhyb2F0PC9iPiAmbWlkZG90OyBIaWdoIHBvdGFzc2l1bSBsZXZlbOKAlG11c2NsZSB3ZWFrbmVzcywgZmFzdCBvciBpcnJlZ3VsYXIgaGVhcnRiZWF0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Cleveland Clinic",
+      "read_more_link": "https://my.clevelandclinic.org/health/drugs/20489-losartan-tablets#:~:text=Allergic%20reactions%E2%80%94skin%20rash%2C%20itching%2C%20hives%2C,face%2C%20lips%2C%20tongue%2C%20or%20throat&text=High%20potassium%20level%E2%80%94muscle%20weakness%2C%20fast,or%20irregular%20heartbeat"
+    },
+    {
+      "position": 5,
+      "title": "Losartan",
+      "link": "https://www.mskcc.org/cancer-care/patient-education/medications/adult/losartan",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mskcc.org/cancer-care/patient-education/medications/adult/losartan&usg=AOvVaw29pcgrv4sELexAkFE_ouTK",
+      "displayed_link": "https://www.mskcc.org \u203a medications \u203a adult \u203a losartan",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABTUlEQVR4AW2TIayEMAyG6_HifEKefj7IE7hTJwh6chI1n7n5BDeDPkcyhz2FQs5MkaAmlpDsQel7PDh-QVm_rrRNgbhrDovmuOsPjn0jWFkw0fTjGZoCHkIqJas7FOYIG-Ct23IPrwL0_A9q0JjL-_XpFNQ77G5qu8XYZvnN_MJQfXt0VgAVvkzAPUGTvDEnTxm7oTcaaAnWmVujxZeV0qZipS6pN-iFXM8D76KUsePDGsmFR-jKF1bh5wWiWQ66dAjto4ukBZLM3SIcHliPrXXzfDa6tthdNiDsN2iAZM6QpNRmd0hpgxsnIabRhSPEgt5ZnqdpnmcY2uaWWmk_Cgo1tTJVKpy_OTHhaXz38XzTAo0vttCfW3klhqDnmT-mnaAKBKNJ1GF8gaXdviY1rUmHPidBxx3OGnhrI8rSgl2uZg5Fd73U5dVSX_8OP88ve-YjDnaVAAAAAElFTkSuQmCC.png",
+      "snippet": "What are some other side effects of this drug? \u00b7 Signs of a common cold. \u00b7 Feeling dizzy, tired, or weak. \u00b7 Diarrhea. \u00b7 Back pain. \u00b7 Stuffy nose.",
+      "snippet_highlighted_words": [
+        "Signs of a common cold"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What are some other side effects of this drug? \u00b7 Signs of a common cold. \u00b7 Feeling dizzy, tired, or weak. \u00b7 Diarrhea. \u00b7 Back pain. \u00b7 Stuffy nose.",
+          "source_info_link": "https://www.mskcc.org/cancer-care/patient-education/medications/adult/losartan",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABTUlEQVR4AW2TIayEMAyG6_HifEKefj7IE7hTJwh6chI1n7n5BDeDPkcyhz2FQs5MkaAmlpDsQel7PDh-QVm_rrRNgbhrDovmuOsPjn0jWFkw0fTjGZoCHkIqJas7FOYIG-Ct23IPrwL0_A9q0JjL-_XpFNQ77G5qu8XYZvnN_MJQfXt0VgAVvkzAPUGTvDEnTxm7oTcaaAnWmVujxZeV0qZipS6pN-iFXM8D76KUsePDGsmFR-jKF1bh5wWiWQ66dAjto4ukBZLM3SIcHliPrXXzfDa6tthdNiDsN2iAZM6QpNRmd0hpgxsnIabRhSPEgt5ZnqdpnmcY2uaWWmk_Cgo1tTJVKpy_OTHhaXz38XzTAo0vttCfW3klhqDnmT-mnaAKBKNJ1GF8gaXdviY1rUmHPidBxx3OGnhrI8rSgl2uZg5Fd73U5dVSX_8OP88ve-YjDnaVAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck5odHRwczovL3d3dy5tc2tjYy5vcmcvY2FuY2VyLWNhcmUvcGF0aWVudC1lZHVjYXRpb24vbWVkaWNhdGlvbnMvYWR1bHQvbG9zYXJ0YW4SBBoCCAAa3gMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkC4AwgAEAAYACAAKh4KCGxvc2FydGFuFTITCEAaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRWh0YY_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFVERgz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyTmh0dHBzOi8vd3d3Lm1za2NjLm9yZy9jYW5jZXItY2FyZS9wYXRpZW50LWVkdWNhdGlvbi9tZWRpY2F0aW9ucy9hZHVsdC9sb3NhcnRhbjo4PGI-TG9zYXJ0YW48L2I-IC0gTWVtb3JpYWwgU2xvYW4gS2V0dGVyaW5nIENhbmNlciBDZW50ZXJCuwFXaGF0IGFyZSBzb21lIG90aGVyIHNpZGUgZWZmZWN0cyBvZiB0aGlzIGRydWc_ICZtaWRkb3Q7IDxiPlNpZ25zIG9mIGEgY29tbW9uIGNvbGQ8L2I-LiAmbWlkZG90OyBGZWVsaW5nIGRpenp5LCB0aXJlZCwgb3Igd2Vhay4gJm1pZGRvdDsgRGlhcnJoZWEuICZtaWRkb3Q7IEJhY2sgcGFpbi4gJm1pZGRvdDsgU3R1ZmZ5IG5vc2UuIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck5odHRwczovL3d3dy5tc2tjYy5vcmcvY2FuY2VyLWNhcmUvcGF0aWVudC1lZHVjYXRpb24vbWVkaWNhdGlvbnMvYWR1bHQvbG9zYXJ0YW4SBBoCCAAa3gMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkC4AwgAEAAYACAAKh4KCGxvc2FydGFuFTITCEAaDWl2O3A7bG9zYXJ0YW4qIQoEc2lkZRWh0YY_GgdhZHZlcnNlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFVERgz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyTmh0dHBzOi8vd3d3Lm1za2NjLm9yZy9jYW5jZXItY2FyZS9wYXRpZW50LWVkdWNhdGlvbi9tZWRpY2F0aW9ucy9hZHVsdC9sb3NhcnRhbjo4PGI-TG9zYXJ0YW48L2I-IC0gTWVtb3JpYWwgU2xvYW4gS2V0dGVyaW5nIENhbmNlciBDZW50ZXJCuwFXaGF0IGFyZSBzb21lIG90aGVyIHNpZGUgZWZmZWN0cyBvZiB0aGlzIGRydWc_ICZtaWRkb3Q7IDxiPlNpZ25zIG9mIGEgY29tbW9uIGNvbGQ8L2I-LiAmbWlkZG90OyBGZWVsaW5nIGRpenp5LCB0aXJlZCwgb3Igd2Vhay4gJm1pZGRvdDsgRGlhcnJoZWEuICZtaWRkb3Q7IEJhY2sgcGFpbi4gJm1pZGRvdDsgU3R1ZmZ5IG5vc2UuIgIQAUgAWABoAA",
+      "source": "Memorial Sloan Kettering Cancer Center",
+      "read_more_link": "https://www.mskcc.org/cancer-care/patient-education/medications/adult/losartan#:~:text=What%20are%20some%20other%20side,effects%20of%20this%20drug%3F&text=Signs%20of%20a%20common%20cold.&text=Feeling%20dizzy%2C%20tired%2C%20or%20weak.&text=Diarrhea.&text=Back%20pain.&text=Stuffy%20nose."
+    },
+    {
+      "position": 6,
+      "title": "Losartan: medicine for high blood pressure",
+      "link": "https://www.nhs.uk/medicines/losartan/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.nhs.uk/medicines/losartan/&usg=AOvVaw1KXqgfL4wwUspu6h5tkgTL",
+      "displayed_link": "https://www.nhs.uk \u203a medicines \u203a losartan",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwcabwTZrsAXLgCYLoDX7kAWbZFe8OwxOOpv-CdttwAULQkar1wls7L2OzBz-iLqdb___9RgsbX4fHv8_oAQa9jjsvdPdxgAAAABXRSTlMAv7-_v3H7_ToAAADOSURBVHgB5VCHcQQhEAPfo9sji_D9l2rhUMWLsDmM3KfA-6_rennvr-tXeemTdnQXcNsTUwhmOVoBisWUY62tQ8FIMmCQiexIk1W6UJMLqUrpqXPeZEaSMTnV8IaCi0rejdbJhEyOxZUTENyxVLIXS-MvfgbNfIKFa5ODDGrRmqpSek9KKPj89JSVyJL2ZEvA7me-S5MxFZJz_O9TRsiVVKWsN0AyRtnQeN2DopnZLAD9sbtbB4YZutUWs3hxos2LM5F3eDvEHUOmvO5D8A3RmQ8H2O7IfgAAAABJRU5ErkJggg.png",
+      "snippet": "Common side effects \u00b7 dizziness \u00b7 tiredness \u00b7 headache \u00b7 tummy pain \u00b7 feeling sick (nausea) or being sick (vomiting) \u00b7 swelling in your legs, ankles or feet (oedema).",
+      "snippet_highlighted_words": [
+        "dizziness"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Common side effects \u00b7 dizziness \u00b7 tiredness \u00b7 headache \u00b7 tummy pain \u00b7 feeling sick (nausea) or being sick (vomiting) \u00b7 swelling in your legs, ankles or feet (oedema).",
+          "source_info_link": "https://www.nhs.uk/medicines/losartan/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwcabwTZrsAXLgCYLoDX7kAWbZFe8OwxOOpv-CdttwAULQkar1wls7L2OzBz-iLqdb___9RgsbX4fHv8_oAQa9jjsvdPdxgAAAABXRSTlMAv7-_v3H7_ToAAADOSURBVHgB5VCHcQQhEAPfo9sji_D9l2rhUMWLsDmM3KfA-6_rennvr-tXeemTdnQXcNsTUwhmOVoBisWUY62tQ8FIMmCQiexIk1W6UJMLqUrpqXPeZEaSMTnV8IaCi0rejdbJhEyOxZUTENyxVLIXS-MvfgbNfIKFa5ODDGrRmqpSek9KKPj89JSVyJL2ZEvA7me-S5MxFZJz_O9TRsiVVKWsN0AyRtnQeN2DopnZLAD9sbtbB4YZutUWs3hxos2LM5F3eDvEHUOmvO5D8A3RmQ8H2O7IfgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL3d3dy5uaHMudWsvbWVkaWNpbmVzL2xvc2FydGFuLxIEGgIIABrRAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKsDCAAQABgAIAAqHgoIbG9zYXJ0YW4VPN3BQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFSnnFkAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVKecWQBoGZWZmZWN0GgtzaWRlZWZmZWN0czImaHR0cHM6Ly93d3cubmhzLnVrL21lZGljaW5lcy9sb3NhcnRhbi86NzxiPkxvc2FydGFuPC9iPjogbWVkaWNpbmUgZm9yIGhpZ2ggYmxvb2QgcHJlc3N1cmUgLSBOSFNC1wFDb21tb24gc2lkZSBlZmZlY3RzICZtaWRkb3Q7IDxiPmRpenppbmVzczwvYj4gJm1pZGRvdDsgdGlyZWRuZXNzICZtaWRkb3Q7IGhlYWRhY2hlICZtaWRkb3Q7IHR1bW15IHBhaW4gJm1pZGRvdDsgZmVlbGluZyBzaWNrIChuYXVzZWEpIG9yIGJlaW5nIHNpY2sgKHZvbWl0aW5nKSAmbWlkZG90OyBzd2VsbGluZyBpbiB5b3VyIGxlZ3MsIGFua2xlcyBvciBmZWV0IChvZWRlbWEpLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiZodHRwczovL3d3dy5uaHMudWsvbWVkaWNpbmVzL2xvc2FydGFuLxIEGgIIABrRAxICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKsDCAAQABgAIAAqHgoIbG9zYXJ0YW4VPN3BQBoNaXY7cDtsb3NhcnRhbiohCgRzaWRlFSnnFkAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVKecWQBoGZWZmZWN0GgtzaWRlZWZmZWN0czImaHR0cHM6Ly93d3cubmhzLnVrL21lZGljaW5lcy9sb3NhcnRhbi86NzxiPkxvc2FydGFuPC9iPjogbWVkaWNpbmUgZm9yIGhpZ2ggYmxvb2QgcHJlc3N1cmUgLSBOSFNC1wFDb21tb24gc2lkZSBlZmZlY3RzICZtaWRkb3Q7IDxiPmRpenppbmVzczwvYj4gJm1pZGRvdDsgdGlyZWRuZXNzICZtaWRkb3Q7IGhlYWRhY2hlICZtaWRkb3Q7IHR1bW15IHBhaW4gJm1pZGRvdDsgZmVlbGluZyBzaWNrIChuYXVzZWEpIG9yIGJlaW5nIHNpY2sgKHZvbWl0aW5nKSAmbWlkZG90OyBzd2VsbGluZyBpbiB5b3VyIGxlZ3MsIGFua2xlcyBvciBmZWV0IChvZWRlbWEpLiICEAFIAFgAaAA",
+      "source": "nhs.uk",
+      "read_more_link": "https://www.nhs.uk/medicines/losartan/#:~:text=Common%20side%20effects&text=dizziness&text=tiredness&text=headache&text=tummy%20pain&text=feeling%20sick%20(nausea)%20or%20being,sick%20(vomiting)&text=swelling%20in%20your%20legs%2C%20ankles,or%20feet%20(oedema)"
+    },
+    {
+      "position": 7,
+      "title": "Label: LOSARTAN POTASSIUM TABLETS, 100 MG - DailyMed",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=726002cf-2d95-4dac-b1f6-e7f92bb13496",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=726002cf-2d95-4dac-b1f6-e7f92bb13496&usg=AOvVaw2qmtyYQSv1kBMzFuN5UAw2",
+      "displayed_link": "https://dailymed.nlm.nih.gov \u203a dailymed \u203a lookup",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png",
+      "snippet": "The most common side effects of Losartan potassium tablets in people with high blood pressure are: \u201ccolds\u201d (upper respiratory infection) dizziness stuffy nose ...",
+      "snippet_highlighted_words": [
+        "\u201ccolds\u201d (upper respiratory infection"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects of Losartan potassium tablets in people with high blood pressure are: \u201ccolds\u201d (upper respiratory infection) dizziness stuffy nose ...",
+          "source_info_link": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=726002cf-2d95-4dac-b1f6-e7f92bb13496",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CltodHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2xvb2t1cC5jZm0_c2V0aWQ9NzI2MDAyY2YtMmQ5NS00ZGFjLWIxZjYtZTdmOTJiYjEzNDk2EgQaAggAGuUDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAvwMIABAAGAAgACoeCghsb3NhcnRhbhVtYyNAGg1pdjtwO2xvc2FydGFuKiEKBHNpZGUVJSUbPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxWmi1Y_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMltodHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2xvb2t1cC5jZm0_c2V0aWQ9NzI2MDAyY2YtMmQ5NS00ZGFjLWIxZjYtZTdmOTJiYjEzNDk2OjtMYWJlbDogPGI-TE9TQVJUQU48L2I-IFBPVEFTU0lVTSBUQUJMRVRTLCAxMDAgTUcgLSBEYWlseU1lZEKyAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgTG9zYXJ0YW4gcG90YXNzaXVtIHRhYmxldHMgaW4gcGVvcGxlIHdpdGggaGlnaCBibG9vZCBwcmVzc3VyZSBhcmU6IDxiPuKAnGNvbGRz4oCdICh1cHBlciByZXNwaXJhdG9yeSBpbmZlY3Rpb248L2I-KSBkaXp6aW5lc3Mgc3R1ZmZ5IG5vc2UmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CltodHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2xvb2t1cC5jZm0_c2V0aWQ9NzI2MDAyY2YtMmQ5NS00ZGFjLWIxZjYtZTdmOTJiYjEzNDk2EgQaAggAGuUDEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAvwMIABAAGAAgACoeCghsb3NhcnRhbhVtYyNAGg1pdjtwO2xvc2FydGFuKiEKBHNpZGUVJSUbPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxWmi1Y_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMltodHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2xvb2t1cC5jZm0_c2V0aWQ9NzI2MDAyY2YtMmQ5NS00ZGFjLWIxZjYtZTdmOTJiYjEzNDk2OjtMYWJlbDogPGI-TE9TQVJUQU48L2I-IFBPVEFTU0lVTSBUQUJMRVRTLCAxMDAgTUcgLSBEYWlseU1lZEKyAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgTG9zYXJ0YW4gcG90YXNzaXVtIHRhYmxldHMgaW4gcGVvcGxlIHdpdGggaGlnaCBibG9vZCBwcmVzc3VyZSBhcmU6IDxiPuKAnGNvbGRz4oCdICh1cHBlciByZXNwaXJhdG9yeSBpbmZlY3Rpb248L2I-KSBkaXp6aW5lc3Mgc3R1ZmZ5IG5vc2UmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "National Institutes of Health (NIH) | (.gov)"
+    },
+    {
+      "position": 8,
+      "title": "Losartan Side Effects (& Why They Occur)",
+      "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8",
+      "displayed_link": "688.7K+ views",
+      "date": "1 year ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGmMyINMlldx6IPdGQq7LoanIsmdF55pX-p-1bLQip-7JvEwNu0IEIgA&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png",
+      "snippet": "Losartan-induced blockade of angiotensin receptors leads to reduced angiotensin II (Ang II) effects levels. Effects (Skin, Gastrointestinal, ...",
+      "duration": "9:13",
+      "key_moments": [
+        {
+          "time": "00:33",
+          "title": "Mechanism of Action of Lowartin",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=33"
+        },
+        {
+          "time": "02:03",
+          "title": "Common Side Effects of Low Certain",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=123"
+        },
+        {
+          "time": "02:07",
+          "title": "Fatigue",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=127"
+        },
+        {
+          "time": "03:23",
+          "title": "Reason for the Anemia",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=203"
+        },
+        {
+          "time": "04:36",
+          "title": "Anemia and Hypoglycemia",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=276"
+        },
+        {
+          "time": "05:12",
+          "title": "Symptoms of a Urinary Tract Infection",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=312"
+        },
+        {
+          "time": "05:51",
+          "title": "Diarrhea",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=351"
+        },
+        {
+          "time": "06:55",
+          "title": "Hypotension",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=415"
+        },
+        {
+          "time": "07:31",
+          "title": "Dizziness",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=451"
+        },
+        {
+          "time": "08:38",
+          "title": "Chest Pain",
+          "link": "https://www.youtube.com/watch?v=YOfdyhJO9r8&t=518"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Losartan-induced blockade of angiotensin receptors leads to reduced angiotensin II (Ang II) effects levels. Effects (Skin, Gastrointestinal, ...",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAh0lEQVR4AWP4__8_RXgwGMBgzA_EU4H4DBA_B-JPQPwfB_4EVXMGqocfZMAMkCSZeCrIgKsUGHAFZMAXrJIZbf__u-cQMuATA07JCcv-g8H2o___a4bgNASvAXDw4-f__xYJWNVR7AKKw4AqsTCdknQAS4nTgPgsEL8glBKhas5A9fAPfGYCADVteZOv2-CaAAAAAElFTkSuQmCC.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVlPZmR5aEpPOXI4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVlPZmR5aEpPOXI4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQwD8ulkMQ9KGBN5IFk0lvKX2egfn1AUBoizw",
+      "source": "YouTube \u00b7 JJ Medicine"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Losartan 25 mg",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+25+mg&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAgvEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+25+mg"
+    },
+    {
+      "block_position": 1,
+      "query": "Losartan side effects in females",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+side+effects+in+females&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAhIEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+side+effects+in+females"
+    },
+    {
+      "block_position": 1,
+      "query": "What are the long term side effects of losartan",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=What+are+the+long+term+side+effects+of+losartan&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAhCEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=What+are+the+long+term+side+effects+of+losartan"
+    },
+    {
+      "block_position": 1,
+      "query": "Losartan side effects in men",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+side+effects+in+men&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+side+effects+in+men"
+    },
+    {
+      "block_position": 1,
+      "query": "Losartan is killing me",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+is+killing+me&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+is+killing+me"
+    },
+    {
+      "block_position": 1,
+      "query": "What are the worst side effects of losartan",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=What+are+the+worst+side+effects+of+losartan&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAg5EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=What+are+the+worst+side+effects+of+losartan"
+    },
+    {
+      "block_position": 1,
+      "query": "Losartan 50 mg side effects",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+50+mg+side+effects&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAg2EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+50+mg+side+effects"
+    },
+    {
+      "block_position": 1,
+      "query": "Losartan side effects in elderly",
+      "link": "https://www.google.com/search?sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&q=Losartan+side+effects+in+elderly&sa=X&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Losartan+side+effects+in+elderly"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Medication side effects",
+      "link": "https://connect.mayoclinic.org/discussion/medication-side-effects-1/",
+      "date": "1 year ago",
+      "source": "Mayo Clinic Connect",
+      "answers": [
+        {
+          "link": "https://connect.mayoclinic.org/discussion/medication-side-effects-1/"
+        }
+      ]
+    },
+    {
+      "title": "Horrible Side Effects from Losartan 50mg",
+      "link": "https://www.reddit.com/r/hypertension/comments/1hlsl41/horrible_side_effects_from_losartan_50mg/",
+      "date": "1 year ago",
+      "extensions": [
+        "r/hypertension",
+        "70+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "link": "https://www.reddit.com/r/hypertension/comments/1hlsl41/horrible_side_effects_from_losartan_50mg/"
+        }
+      ]
+    },
+    {
+      "title": "Anyone experience side effects from Lorsartan and Rosuvatatin?",
+      "link": "https://connect.mayoclinic.org/discussion/medications-4/",
+      "date": "1 year ago",
+      "source": "Mayo Clinic Connect",
+      "answers": [
+        {
+          "link": "https://connect.mayoclinic.org/discussion/medications-4/"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=10&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8NMDegQIUBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=10&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAE",
+      "3": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=20&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAG",
+      "4": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=30&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAI",
+      "5": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=40&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAK",
+      "6": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=50&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAM",
+      "7": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=60&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAO",
+      "8": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=70&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAQ",
+      "9": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=80&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAS",
+      "10": "https://www.google.com/search?q=losartan+side+effects&sca_esv=dba91d472376d80f&gl=us&hl=en&sxsrf=AKL5yDip0Q-w06rzTu4rAbOTOkU0ZDDGYQ:1796314267964&ei=m5QRa_ytOtCg0PEP4N71gAQ&start=90&sa=N&sstk=AYl2yk_-JTFW8ZcyQdLijaSLtLjt-szuf-uDQJ3809J1DuYqr0sVH1AAmA5VZOmcvZwPZ9h3VMM6aNq-9_la6WENa-EJjR-bBx4dlw&ved=2ahUKEwi85-KO0LeYAxVQEDQIHWBvHUAQ8tMDegQIUBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=10",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=10",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=20",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=30",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=40",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=50",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=60",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=70",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=80",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=losartan+side+effects&start=90"
+    }
+  }
+}
