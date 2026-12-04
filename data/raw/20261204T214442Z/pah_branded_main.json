@@ -1,0 +1,631 @@
+{
+  "search_metadata": {
+    "id": "6b133466c85051ef5d30b8ef",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/jNTAGjrCrlBFh81Ab8jrSqvcm4OZxUgDaRgGq1TReyo/6b133466c85051ef5d30b8ef.json",
+    "markdown_endpoint": "https://serpapi.com/searches/jNTAGjrCrlBFh81Ab8jrSqvcm4OZxUgDaRgGq1TReyo/6b133466c85051ef5d30b8ef.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/jNTAGjrCrlBFh81Ab8jrSqvcm4OZxUgDaRgGq1TReyo/6b133466c85051ef5d30b8ef.json_with_pixel_position",
+    "created_at": "2026-12-04 21:45:10 UTC",
+    "processed_at": "2026-12-04 21:45:10 UTC",
+    "google_url": "https://www.google.com/search?q=opsumit+side+effects&oq=opsumit+side+effects&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/jNTAGjrCrlBFh81Ab8jrSqvcm4OZxUgDaRgGq1TReyo/6b133466c85051ef5d30b8ef.html",
+    "total_time_taken": 1.08
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "opsumit side effects",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "opsumit side effects",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What are the common side effects of medication?",
+      "type": "ai_overview",
+      "page_token": "LvoJI3icHdBLToNAAIDheAbv4LIw5aE2aUyQhyWWysAwMJtmmOFRmCm0xSJdehZXHsYDeBobL_B_yf_5JXb79vcmrYehPy0UZRzHWdV1lShmrJMKPU17pjAqRE5ZuzDvTfBUsqVzGq3nbrRCBJ1McIGFr4dNrYdaIteqkFTtYQi4QRp-od7qEsxBhDEYoQqi2CMAI7-LbJJRBOfM5kbcZMP6pYYEVAaRnY4QT4t4pRM0rMkE3lIt8AM7VJnmHuK2GnPs1rkN-8KFEkpOaMr3XLJhg5GKWm4WXqDGwMWba5um7VQ4Pdmk5BgK95CI7IPgh8gF_QElsH7FSRnJ5D2MrRAm1jnDRkcTd-_tfCty9BHG3MOOq-Xi6oPAzuftxJJHA3swzVKBIIYmaqB2V7LzUrv7P7bclnJY9Meu-mbHgg4F39Lhp73Vyz-xh36h",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=LvoJI3icHdBLToNAAIDheAbv4LIw5aE2aUyQhyWWysAwMJtmmOFRmCm0xSJdehZXHsYDeBobL_B_yf_5JXb79vcmrYehPy0UZRzHWdV1lShmrJMKPU17pjAqRE5ZuzDvTfBUsqVzGq3nbrRCBJ1McIGFr4dNrYdaIteqkFTtYQi4QRp-od7qEsxBhDEYoQqi2CMAI7-LbJJRBOfM5kbcZMP6pYYEVAaRnY4QT4t4pRM0rMkE3lIt8AM7VJnmHuK2GnPs1rkN-8KFEkpOaMr3XLJhg5GKWm4WXqDGwMWba5um7VQ4Pdmk5BgK95CI7IPgh8gF_QElsH7FSRnJ5D2MrRAm1jnDRkcTd-_tfCty9BHG3MOOq-Xi6oPAzuftxJJHA3swzVKBIIYmaqB2V7LzUrv7P7bclnJY9Meu-mbHgg4F39Lhp73Vyz-xh36h",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgbWVkaWNhdGlvbj8iLCJsayI6IkdoZHRaV1JwWTJGMGFXOXVJSE5wWkdVZ1pXWm1aV04wY3ciLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgbWVkaWNhdGlvbj8iLCJsayI6IkdoZHRaV1JwWTJGMGFXOXVJSE5wWkdVZ1pXWm1aV04wY3ciLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0%3D"
+    },
+    {
+      "question": "What are the benefits of OPSUMIT?",
+      "type": "ai_overview",
+      "page_token": "CDlGYHicHdBdbpswHABw7Qy9Qx8bPpJWixRVyjBOqCCzwfbwS-UPCKn_CSyhgfLYs-xph-kBdppVPcLv9_4HDif379u16fvuspzNhmG427ftHqo70x5n6vJ2MjOjALQybnn_cO8_1maFXrfrH7-3a8IoKsFC6Siy0OCKx4qiriVHP2a-jSiPZXni3Hr9E5_owEJ40TzL0xNs02AcLJdzIhZ4hyEsIslzAcIiNJduDGm0vpbcTbtN9pThcijwWKceJRUkLOWwLcNmUN530Dg56yiJCmy9HMygjnwuomSUGzkJMRY6Xi9Ugd70C5p04I0pslm6kWcjMqFclvMg8c2URDKUNA3IgjOfosYqBTErcx9-eR1ohwaGONFB_KowUDm2B8KaXYpYSN3iJwm6w6cvEZhKFpVT5stOo4vH3TgSlwSM3Nbmugpvvz5Xz_WxX3bndv_XnCvVV_ZZ9R_uZl7_B8lKia8",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=CDlGYHicHdBdbpswHABw7Qy9Qx8bPpJWixRVyjBOqCCzwfbwS-UPCKn_CSyhgfLYs-xph-kBdppVPcLv9_4HDif379u16fvuspzNhmG427ftHqo70x5n6vJ2MjOjALQybnn_cO8_1maFXrfrH7-3a8IoKsFC6Siy0OCKx4qiriVHP2a-jSiPZXni3Hr9E5_owEJ40TzL0xNs02AcLJdzIhZ4hyEsIslzAcIiNJduDGm0vpbcTbtN9pThcijwWKceJRUkLOWwLcNmUN530Dg56yiJCmy9HMygjnwuomSUGzkJMRY6Xi9Ugd70C5p04I0pslm6kWcjMqFclvMg8c2URDKUNA3IgjOfosYqBTErcx9-eR1ohwaGONFB_KowUDm2B8KaXYpYSN3iJwm6w6cvEZhKFpVT5stOo4vH3TgSlwSM3Nbmugpvvz5Xz_WxX3bndv_XnCvVV_ZZ9R_uZl7_B8lKia8",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJlbmVmaXRzIG9mIE9QU1VNSVQ/IiwibGsiOiJHaUIzYUdGMElHRnlaU0IwYUdVZ1ltVnVaV1pwZEhNZ2IyWWdiM0J6ZFcxcGRBIiwiYnMiOiJjM1hQTVF2Q01CQ0dZVnd6dVlrQjlSVFVVZWdmS09JZ2dxS2k0cHltbHpiUTVFcVNVdnozRmxSc0VjZUQ1M3ZoMko2dDdya0lJQnhDeUJFa0dVTVd2RTRSVUNtVXdRTXBNSmhxS1lJbUcwZERQdmllSGNtMmJOcXBKV2hSNlZmaWVMcmNEcnRySE0wNDFQOFFsYjR5T3JBelcyeUVfV3lnb0JvZFBLaHlrQlJFS1pRT3ZhOGN4dEdTejJVajM4UF9rcTNadUoyVW92SUlOZW9zRDVBSjNUdzI0YU4yNmtmMGUwOCIsImlkIjoiZmNfWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWdfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIGJlbmVmaXRzIG9mIE9QU1VNSVQ%2FIiwibGsiOiJHaUIzYUdGMElHRnlaU0IwYUdVZ1ltVnVaV1pwZEhNZ2IyWWdiM0J6ZFcxcGRBIiwiYnMiOiJjM1hQTVF2Q01CQ0dZVnd6dVlrQjlSVFVVZWdmS09JZ2dxS2k0cHltbHpiUTVFcVNVdnozRmxSc0VjZUQ1M3ZoMko2dDdya0lJQnhDeUJFa0dVTVd2RTRSVUNtVXdRTXBNSmhxS1lJbUcwZERQdmllSGNtMmJOcXBKV2hSNlZmaWVMcmNEcnRySE0wNDFQOFFsYjR5T3JBelcyeUVfV3lnb0JvZFBLaHlrQlJFS1pRT3ZhOGN4dEdTejJVajM4UF9rcTNadUoyVW92SUlOZW9zRDVBSjNUdzI0YU4yNmtmMGUwOCIsImlkIjoiZmNfWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWdfNSJ9"
+    },
+    {
+      "question": "Can OPSUMIT lower your blood pressure?",
+      "type": "ai_overview",
+      "page_token": "VOzxhHicHdBLcpswAADQ6Rl6hyxjCeyk9oynU7kSMRkgkpFA2mSEBP4gAzbEOFnmLFn1MD1AT5NMl2_73j_cvqn_fbvshqHrF5PJOI6327bduvLWtMeJ7l8bMzHauUKbenF3fwd_VmaJX9ZodVojyhmWzjqZGY-T-XQTkJbyOSy5gTKbEQHJOfLsSQVhKvBAaYOAhCiWAAw5UBHD4om-xVo9xEgL6gls8zL9NdXpDknHrxungpSHv40ImyRloIAu1E18Kh5QxYQ4FAd2VrVaFRjWBg-i3MOnCJOeNSJJ6xn4cp9k_WuS_bjqI_FTb36U2RwxYi_cj316cKHK7ZU75TEQN0VDOgkswjurtSNcbqDLQeeKGo8cC1p45EUHjqlru6d8l0SY--ytBhp2JwG7Rw3RKs7DSgckLw_rWerUSmQ2UuNNZS5L_-b_5_K5Og6L7txu_5hzqYfSPuvhb_19Wn0CkBOH6g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=VOzxhHicHdBLcpswAADQ6Rl6hyxjCeyk9oynU7kSMRkgkpFA2mSEBP4gAzbEOFnmLFn1MD1AT5NMl2_73j_cvqn_fbvshqHrF5PJOI6327bduvLWtMeJ7l8bMzHauUKbenF3fwd_VmaJX9ZodVojyhmWzjqZGY-T-XQTkJbyOSy5gTKbEQHJOfLsSQVhKvBAaYOAhCiWAAw5UBHD4om-xVo9xEgL6gls8zL9NdXpDknHrxungpSHv40ImyRloIAu1E18Kh5QxYQ4FAd2VrVaFRjWBg-i3MOnCJOeNSJJ6xn4cp9k_WuS_bjqI_FTb36U2RwxYi_cj316cKHK7ZU75TEQN0VDOgkswjurtSNcbqDLQeeKGo8cC1p45EUHjqlru6d8l0SY--ytBhp2JwG7Rw3RKs7DSgckLw_rWerUSmQ2UuNNZS5L_-b_5_K5Og6L7txu_5hzqYfSPuvhb_19Wn0CkBOH6g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiQ2FuIE9QU1VNSVQgbG93ZXIgeW91ciBibG9vZCBwcmVzc3VyZT8iLCJsayI6IkdpVmpZVzRnYjNCemRXMXBkQ0JzYjNkbGNpQjViM1Z5SUdKc2IyOWtJSEJ5WlhOemRYSmwiLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiQ2FuIE9QU1VNSVQgbG93ZXIgeW91ciBibG9vZCBwcmVzc3VyZT8iLCJsayI6IkdpVmpZVzRnYjNCemRXMXBkQ0JzYjNkbGNpQjViM1Z5SUdKc2IyOWtJSEJ5WlhOemRYSmwiLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0%3D"
+    },
+    {
+      "question": "Can OPSUMIT cause weight gain?",
+      "type": "ai_overview",
+      "page_token": "L3OHG3icHdBNboJAGADQ9Ay9g0sVFduYmKYoo9KKnYFvEDZmmAERPn6q1FGXPUtXPUwP0NM06TvC-_zCQ1X83m2ztm1Ok15Pa93d1_Uek66sy544XSvZkwIxFrKYjB_GxlMqp_ZJW7NaWxSYHaLCoFDHMHcpm8uRmxMC6K4SyOy17yLlePABr6pyAAYMBaBFvf5lA7XhYaMptObGV1FSrgyRQ7s-GJ5busY6MNPtMAMF7A1yZx7fGAdUGSuzVBKn8CAaC-LMaEk0W7iRnPOBGiCNbfOyXpI8Atfmi8ch5WwkC7OSATK55c2GwxVuzx4xmnfgLHsNeOqV_IP6FmXcOoeBWQtOqsXBsTx7pJmviMqJjgN8kX3mh_3w6i2zMCKNEwTtMs4Z2Q5J1UnleTrs_I9Nd2nZTppjvf-Wx0S0idqJ9qe4H6V_XFGAqw",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=L3OHG3icHdBNboJAGADQ9Ay9g0sVFduYmKYoo9KKnYFvEDZmmAERPn6q1FGXPUtXPUwP0NM06TvC-_zCQ1X83m2ztm1Ok15Pa93d1_Uek66sy544XSvZkwIxFrKYjB_GxlMqp_ZJW7NaWxSYHaLCoFDHMHcpm8uRmxMC6K4SyOy17yLlePABr6pyAAYMBaBFvf5lA7XhYaMptObGV1FSrgyRQ7s-GJ5busY6MNPtMAMF7A1yZx7fGAdUGSuzVBKn8CAaC-LMaEk0W7iRnPOBGiCNbfOyXpI8Atfmi8ch5WwkC7OSATK55c2GwxVuzx4xmnfgLHsNeOqV_IP6FmXcOoeBWQtOqsXBsTx7pJmviMqJjgN8kX3mh_3w6i2zMCKNEwTtMs4Z2Q5J1UnleTrs_I9Nd2nZTppjvf-Wx0S0idqJ9qe4H6V_XFGAqw",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiQ2FuIE9QU1VNSVQgY2F1c2Ugd2VpZ2h0IGdhaW4/IiwibGsiOiJHaDFqWVc0Z2IzQnpkVzFwZENCallYVnpaU0IzWldsbmFIUWdaMkZwYmciLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5rUTViMDlyWDBsTFozTktaVXN5YXpFNWExRTVhR0U1Y2pKaE4xUjVhM28wVUZKQlJWWXRhVzUyTVRaRVdFWmhTMVphVTBocFdHcGtPVWRmYzJkWFYycFBZbWxJZEMwMFExaEdUemRIWXpjNVRqVkpaRXRaVkRWVFFSSVhXbXBSVkdFdFpWOUtaVzVCTUZCRlVHOWhibWhwVVdjYUlrRklUakJGTjBkeGRFbFJlSEo0ZDBOTFVESTNaR1EwVlZsWVVtdDZYM1Y1YUZFIiwiZmN2IjoiMyIsImVpIjoiWmpRVGEtZV9KZW5BMFBFUG9hbmhpUWciLCJxYyI6IkNoUnZjSE4xYldsMElITnBaR1VnWldabVpXTjBjeEFBR0FGOVQ3RW1QdyIsInF1ZXN0aW9uIjoiQ2FuIE9QU1VNSVQgY2F1c2Ugd2VpZ2h0IGdhaW4%2FIiwibGsiOiJHaDFqWVc0Z2IzQnpkVzFwZENCallYVnpaU0IzWldsbmFIUWdaMkZwYmciLCJicyI6ImMzWFBNUXZDTUJDR1lWd3p1WWtCOVJUVVVlZ2ZLT0lnZ3FLaTRweW1semJRNUVxU1V2ejNGbFJzRWNlRDUzdmgySjZ0N3JrSUlCeEN5QkVrR1VNV3ZFNFJVQ21Vd1FNcE1KaHFLWUltRzBkRFB2aWVIY20yYk5xcEpXaFI2VmZpZUxyY0RydHJITTA0MVA4UWxiNHlPckF6VzJ5RV9XeWdvQm9kUEtoeWtCUkVLWlFPdmE4Y3h0R1N6MlVqMzhQX2txM1p1SjJVb3ZJSU5lb3NENUFKM1R3MjRhTjI2a2YwZTA4IiwiaWQiOiJmY19aalFUYS1lX0plbkEwUEVQb2FuaGlRZ181In0%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Opsumit (macitentan) commonly causes low red blood cell counts (anemia), headache, nasal congestion or sore throat (nasopharyngitis), bronchitis, and urinary tract infections. It also carries serious risks, including [Highlight start] severe birth defects during pregnancy, liver problems, and fluid retention [Highlight end] .",
+        "snippet_highlighted_words": [
+          "[Highlight start] severe birth defects during pregnancy, liver problems, and fluid retention [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          3,
+          6,
+          7
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Common Side Effects"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Anemia (low red blood cells): Often occurs in the first few weeks of treatment and may cause fatigue or pale skin."
+          },
+          {
+            "snippet": "Upper respiratory and other infections: Includes sore throat or runny/stuffy nose (nasopharyngitis), bronchitis, flu (influenza), and urinary tract infections."
+          },
+          {
+            "snippet": "Headache: Reported in about 14% of patients in clinical studies."
+          },
+          {
+            "snippet": "Lower blood pressure (hypotension): Can cause lightheadedness or dizziness.",
+            "reference_indexes": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For a fuller breakdown of how these effects show up, see the GoodRx Opsumit side effects guide.",
+        "snippet_links": [
+          {
+            "text": "GoodRx Opsumit side effects guide",
+            "link": "https://www.goodrx.com/opsumit/opsumit-side-effects"
+          }
+        ],
+        "reference_indexes": [
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Serious Side Effects & Warnings"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Birth defects (Boxed Warning): Do not take Opsumit if you are pregnant or planning to become pregnant. Effective contraception is required before starting, during treatment, and for one month after stopping.",
+            "reference_indexes": [
+              0,
+              2
+            ]
+          },
+          {
+            "snippet": "Liver problems: Endothelin receptor antagonists can cause liver injury. Doctors typically check liver blood tests before and during treatment. Watch for nausea, vomiting, loss of appetite, upper right stomach pain, dark urine, or yellowing skin/eyes.",
+            "reference_indexes": [
+              3,
+              4,
+              8
+            ]
+          },
+          {
+            "snippet": "Fluid retention (edema): Can happen in the first weeks after starting, leading to swelling in the legs, ankles, feet, or hands, rapid weight gain, or trouble breathing.",
+            "reference_indexes": [
+              0,
+              4
+            ]
+          },
+          {
+            "snippet": "Decreased sperm counts: May affect fertility in men.",
+            "reference_indexes": [
+              0,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Official safety details are available on the OPSUMIT official site and the OPSUMIT Important Safety Information page.",
+        "snippet_links": [
+          {
+            "text": "OPSUMIT official site",
+            "link": "https://www.opsumit.com/"
+          },
+          {
+            "text": "OPSUMIT Important Safety Information page",
+            "link": "https://www.opsumit.com/about-opsumit/important-safety-information/"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          3
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "OPSUMIT\u00ae (macitentan) Pulmonary Arterial Hypertension (PAH) Treatment",
+        "link": "https://www.opsumit.com/",
+        "snippet": "# Do not take OPSUMIT \u00ae if you are pregnant or trying to get pregnant. OPSUMIT \u00ae can cause serious birth defects if taken while pregnant. Women who are able to get...",
+        "source": "Opsumit",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.opsumit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMSxMpxfRigAaGHhcPOS8d1_DM2pSEMpiFwmEX5N07RgziHUGZs8Y2lZWrfNImcmK6icU_YcoDWTsTgg6BGvRJZHHEV5I_RlBzROyT"
+      },
+      {
+        "index": 1,
+        "title": "8 Opsumit Side Effects You Should Know About - GoodRx",
+        "link": "https://www.goodrx.com/opsumit/opsumit-side-effects",
+        "snippet": "Key takeaways: * Opsumit (macitentan) is a once-daily oral medication used to manage pulmonary arterial hypertension in adults. It's often taken in combination wit...",
+        "source": "GoodRx",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.goodrx.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInuFruC6BIY0WNI89skLxxvrl3hVTgfMc1yzYviBQK_Bbi-n-24bRalQoqxZ9frhAmWypFeotOP1AFgXYyo2YPZUQk_f9xgEtz-6j"
+      },
+      {
+        "index": 2,
+        "title": "DailyMed - OPSUMIT- macitentan tablet, film coated",
+        "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e484a50-55db-4b85-8c57-6cd1b0353abd",
+        "snippet": "# Drug Label Information These highlights do not include all the information needed to use OPSUMIT safely and effectively. See full prescribing information for OPS...",
+        "source": "DailyMed (.gov)",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://dailymed.nlm.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 3,
+        "title": "OPSUMIT\u00ae (macitentan) Important Safety Information for Patients",
+        "link": "https://www.opsumit.com/about-opsumit/important-safety-information/",
+        "snippet": "OPSUMIT\u00ae can cause serious side effects, including: * Serious birth defects. * Some medicines that are like OPSUMIT\u00ae can cause liver problems. * Fluid retention co...",
+        "source": "Opsumit",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.opsumit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIJgfO16twY_49FBVTqseJ_chhXadD2Dld51laqRsIaWR_yqtsRjBcgaGSivl11KmfsOM6epaXQOItFWVpGfd1p5syemSp3OUPo1KP"
+      },
+      {
+        "index": 4,
+        "title": "Macitentan (oral route) - Side effects & dosage - Mayo Clinic",
+        "link": "https://www.mayoclinic.org/drugs-supplements/macitentan-oral-route/description/drg-20061394",
+        "snippet": "# Breastfeeding Drug Interactions Although certain medicines should not be used together at all, in other cases two different medicines may be used together even i...",
+        "source": "Mayo Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mayoclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEM2DeZ8fSQGF1MQe-vvELJpf8GSlU3f4BsgwnQTxbyBCNDGGFqJ0A0C1fQcbf3gcvjubwEONjemUHl7hrvUfR__VYLBv2gtU5PbsM"
+      },
+      {
+        "index": 5,
+        "title": "Opsumit (macitentan): Uses, Side Effects, Interactions, Pictures, Warnings & Dosing - WebMD",
+        "link": "https://www.webmd.com/drugs/opsumit-macitentan",
+        "snippet": "Opsumit (macitentan): Prescription endothelin receptor antagonist (10 mg oral tablets); blocks endothelin-1 to relax blood vessels, lower lung blood pressure, trea...",
+        "source": "WebMD",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.webmd.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrPJzBW-bh3DB2Olmpionjaml0Q8RWpwpZdPsFjukSGTpnE2fbGsCoOu7FYTGlzd7IqvgMWkGc0PzMCtJqnkrsOyTZojXsYr38BDjc"
+      },
+      {
+        "index": 6,
+        "title": "Opsumit | MedEd Center",
+        "link": "https://www.mededcenter.org/opsumit/",
+        "snippet": "OPSUMIT (macitentan) is a once-daily 10 mg oral medication targeting the endothelin pathway to open narrowed lung blood vessels in pulmonary arterial hypertension ...",
+        "source": "www.mededcenter.org",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.mededcenter.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKadgARBIICmzR_pvzf91YZxJJ9x1WWtrUOVvY38RM2QqjUH5waOW5ZP3nbEW7N4FJQS46uSvbenwA_u2YZP12k97VV1OJYfAPWCi8"
+      },
+      {
+        "index": 7,
+        "title": "Safety and Tolerability | OPSUMIT\u00ae (macitentan) HCP",
+        "link": "https://www.opsumithcp.com/safety/safety-and-tolerability/",
+        "snippet": "OPSUMIT (macitentan) is an endothelin receptor antagonist indicated for adult pulmonary arterial hypertension (PAH, WHO Group I) to reduce disease progression and ...",
+        "source": "www.opsumithcp.com",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.opsumithcp.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-vnGD3rxa3lmlvuwoMgazl-IHgJc1LLxDq0MGWwSy3BpEDR83OmAhWEJJ1LhFFph5rFOdO-BQhw5dZ7xBA9Faadr1JpcwIiiUW8qf"
+      },
+      {
+        "index": 8,
+        "title": "Macitentan (Opsumit) - PH Association",
+        "link": "https://phassociation.org/pulmonary-hypertension/treatments/targeted-therapies/macitentan/",
+        "snippet": "Flu-like illness. * More serious side effects include: * Birth defects: Macitentan can cause serious birth defects if taken during pregnancy. Because of the potent...",
+        "source": "PH Association",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://phassociation.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLiJn2VaEwaAC3nXBDXrA0HnD9-vRrVr1s1FPxWWcGoJiVAjTccv4AXB119UWGn41FFkP87wP2K1Ng4w-EsktZeLs"
+      },
+      {
+        "index": 9,
+        "title": "Understanding the Side Effects of Pulmonary Hypertension Medication",
+        "link": "https://www.youtube.com/watch?v=qMytP5DEMTM",
+        "snippet": "um and with these The side effects you have to worry about the most commonly is like we already talked about mentioned uh flushing headache heartburn lower blood p...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEMze_Xj6PTox7wQ7iWl1C2qfsbCWJgtPM5foZBocF4lswxDAs1ZxkWpDPisWUhdivFRl_U2mAF9RmIbJ98zrBwuZguBU3sTwYzoar"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "OPSUMIT \u00ae (macitentan) Important Safety Information",
+      "link": "https://opsumit.com/about-opsumit/important-safety-information/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://opsumit.com/about-opsumit/important-safety-information/&usg=AOvVaw0iNyA4z3oh1EgZ0Eisd0S_",
+      "displayed_link": "https://opsumit.com \u203a about-opsumit \u203a important-safety-i...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png",
+      "snippet": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+      "snippet_highlighted_words": [
+        "Stuffy nose or sore throat"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+          "source_info_link": "https://opsumit.com/about-opsumit/important-safety-information/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL29wc3VtaXQuY29tL2Fib3V0LW9wc3VtaXQvaW1wb3J0YW50LXNhZmV0eS1pbmZvcm1hdGlvbi8SBBoCCAAaxQMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoPCAESC29wc3VtaXQuY29tcgB6AIJAkgMIABAAGAAgAComCgdvcHN1bWl0FcaHDEEaCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRUTgpM_GgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxXkWo0_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMj9odHRwczovL29wc3VtaXQuY29tL2Fib3V0LW9wc3VtaXQvaW1wb3J0YW50LXNhZmV0eS1pbmZvcm1hdGlvbi86OzxiPk9QU1VNSVQ8L2I-IMKuIChtYWNpdGVudGFuKSBJbXBvcnRhbnQgU2FmZXR5IEluZm9ybWF0aW9uQo8BVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBhcmU6IDxiPlN0dWZmeSBub3NlIG9yIHNvcmUgdGhyb2F0PC9iPiBJcnJpdGF0aW9uIG9mIHRoZSBhaXJ3YXlzIChicm9uY2hpdGlzKSBIZWFkYWNoZSBGbHUgVXJpbmFyeSB0cmFjdCBpbmZlY3Rpb24iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cj9odHRwczovL29wc3VtaXQuY29tL2Fib3V0LW9wc3VtaXQvaW1wb3J0YW50LXNhZmV0eS1pbmZvcm1hdGlvbi8SBBoCCAAaxQMSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoPCAESC29wc3VtaXQuY29tcgB6AIJAkgMIABAAGAAgAComCgdvcHN1bWl0FcaHDEEaCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRUTgpM_GgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxXkWo0_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMj9odHRwczovL29wc3VtaXQuY29tL2Fib3V0LW9wc3VtaXQvaW1wb3J0YW50LXNhZmV0eS1pbmZvcm1hdGlvbi86OzxiPk9QU1VNSVQ8L2I-IMKuIChtYWNpdGVudGFuKSBJbXBvcnRhbnQgU2FmZXR5IEluZm9ybWF0aW9uQo8BVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBhcmU6IDxiPlN0dWZmeSBub3NlIG9yIHNvcmUgdGhyb2F0PC9iPiBJcnJpdGF0aW9uIG9mIHRoZSBhaXJ3YXlzIChicm9uY2hpdGlzKSBIZWFkYWNoZSBGbHUgVXJpbmFyeSB0cmFjdCBpbmZlY3Rpb24iAhABSABYAGgA",
+      "source": "Opsumit"
+    },
+    {
+      "position": 2,
+      "title": "OPSUMIT\u00ae (macitentan) Pulmonary Arterial Hypertension ...",
+      "link": "https://opsumit.com/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://opsumit.com/&usg=AOvVaw2GFfETYlG7TvoruO5UXRy2",
+      "displayed_link": "https://opsumit.com",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png",
+      "snippet": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+      "snippet_highlighted_words": [
+        "Stuffy nose or sore throat"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "About OPSUMIT",
+            "link": "https://www.opsumit.com/about-opsumit/how-opsumit-can-help-treat-pah-patients/"
+          },
+          {
+            "title": "Starting OPSUMIT",
+            "link": "https://www.opsumit.com/starting-opsumit/getting-started-on-opsumit-pah-treatment/"
+          },
+          {
+            "title": "Understanding PAH",
+            "link": "https://www.opsumit.com/pah-explained/what-is-pulmonary-arterial-hypertension/"
+          },
+          {
+            "title": "Finding Support",
+            "link": "https://www.opsumit.com/patient-support/opsumit-prescription-assistance/"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+          "source_info_link": "https://opsumit.com/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ChRodHRwczovL29wc3VtaXQuY29tLxIEGgIIABqiAxICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaDwgBEgtvcHN1bWl0LmNvbXIAegCCQO0CCAAQABgAIAAqJgoHb3BzdW1pdBViIBRBGghvcCBzdW1pdBoMaXY7cDtvcHN1bWl0KisKBHNpZGUVE-uMPxoHYWR2ZXJzZRoIbmVnYXRpdmUaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMV4XuGPxoGZWZmZWN0GgtzaWRlZWZmZWN0czIUaHR0cHM6Ly9vcHN1bWl0LmNvbS86QTxiPk9QU1VNSVQ8L2I-wq4gKG1hY2l0ZW50YW4pIFB1bG1vbmFyeSBBcnRlcmlhbCBIeXBlcnRlbnNpb24gLi4uQo8BVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBhcmU6IDxiPlN0dWZmeSBub3NlIG9yIHNvcmUgdGhyb2F0PC9iPiBJcnJpdGF0aW9uIG9mIHRoZSBhaXJ3YXlzIChicm9uY2hpdGlzKSBIZWFkYWNoZSBGbHUgVXJpbmFyeSB0cmFjdCBpbmZlY3Rpb24iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ChRodHRwczovL29wc3VtaXQuY29tLxIEGgIIABqiAxICCAEaACIAKgAyBggBEgJ1czoAQgQIARAASgBaDwgBEgtvcHN1bWl0LmNvbXIAegCCQO0CCAAQABgAIAAqJgoHb3BzdW1pdBViIBRBGghvcCBzdW1pdBoMaXY7cDtvcHN1bWl0KisKBHNpZGUVE-uMPxoHYWR2ZXJzZRoIbmVnYXRpdmUaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMV4XuGPxoGZWZmZWN0GgtzaWRlZWZmZWN0czIUaHR0cHM6Ly9vcHN1bWl0LmNvbS86QTxiPk9QU1VNSVQ8L2I-wq4gKG1hY2l0ZW50YW4pIFB1bG1vbmFyeSBBcnRlcmlhbCBIeXBlcnRlbnNpb24gLi4uQo8BVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBhcmU6IDxiPlN0dWZmeSBub3NlIG9yIHNvcmUgdGhyb2F0PC9iPiBJcnJpdGF0aW9uIG9mIHRoZSBhaXJ3YXlzIChicm9uY2hpdGlzKSBIZWFkYWNoZSBGbHUgVXJpbmFyeSB0cmFjdCBpbmZlY3Rpb24iAhABSABYAGgA",
+      "source": "Opsumit"
+    },
+    {
+      "position": 3,
+      "title": "8 Opsumit Side Effects You Should Know About",
+      "link": "https://www.goodrx.com/opsumit/opsumit-side-effects?srsltid=AY6E963L7VAkrLzrdKQP4FJkuhazRIbAOYFZz6vSns2cpGSdCNwmZ173",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.goodrx.com/opsumit/opsumit-side-effects?srsltid=AY6E963L7VAkrLzrdKQP4FJkuhazRIbAOYFZz6vSns2cpGSdCNwmZ173&usg=AOvVaw0ckwgbKYUWZ8K0Ej5gpHOx",
+      "displayed_link": "https://www.goodrx.com \u203a ... \u203a Drugs \u203a Opsumit",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png",
+      "date": "Jul 17, 2024",
+      "snippet": "The most common Opsumit side effects include the common cold, headache, and a low red blood cell count. More serious side effects include liver ...",
+      "snippet_highlighted_words": [
+        "common cold, headache, and a low red blood cell count"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Opsumit side effects list",
+            "link": "https://www.goodrx.com/opsumit/opsumit-side-effects#opsumit-side-effects-list"
+          },
+          {
+            "title": "Headache",
+            "link": "https://www.goodrx.com/opsumit/opsumit-side-effects#headache"
+          },
+          {
+            "title": "Anemia",
+            "link": "https://www.goodrx.com/opsumit/opsumit-side-effects#anemia"
+          },
+          {
+            "title": "Swelling",
+            "link": "https://www.goodrx.com/opsumit/opsumit-side-effects#swelling"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The most common Opsumit side effects include the common cold, headache, and a low red blood cell count. More serious side effects include liver ...",
+          "source_info_link": "https://www.goodrx.com/opsumit/opsumit-side-effects?srsltid=AY6E963L7VAkrLzrdKQP4FJkuhazRIbAOYFZz6vSns2cpGSdCNwmZ173",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CnRodHRwczovL3d3dy5nb29kcnguY29tL29wc3VtaXQvb3BzdW1pdC1zaWRlLWVmZmVjdHM_c3JzbHRpZD1BWTZFOTYzTDdWQWtyTHpyZEtRUDRGSmt1aGF6UkliQU9ZRlp6NnZTbnMyY3BHU2RDTndtWjE3MxIEGgIIABq7AxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCXAwgAEAAYACAAKiYKB29wc3VtaXQVHhanQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFQqkmEAaB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFYxxlkAaBmVmZmVjdBoLc2lkZWVmZmVjdHMyM2h0dHBzOi8vd3d3Lmdvb2RyeC5jb20vb3BzdW1pdC9vcHN1bWl0LXNpZGUtZWZmZWN0czo8OCA8Yj5PcHN1bWl0IFNpZGUgRWZmZWN0czwvYj4gWW91IFNob3VsZCBLbm93IEFib3V0IC0gR29vZFJ4Qp8BVGhlIG1vc3QgY29tbW9uIE9wc3VtaXQgc2lkZSBlZmZlY3RzIGluY2x1ZGUgdGhlIDxiPmNvbW1vbiBjb2xkLCBoZWFkYWNoZSwgYW5kIGEgbG93IHJlZCBibG9vZCBjZWxsIGNvdW50PC9iPi4gTW9yZSBzZXJpb3VzIHNpZGUgZWZmZWN0cyBpbmNsdWRlIGxpdmVyJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CnRodHRwczovL3d3dy5nb29kcnguY29tL29wc3VtaXQvb3BzdW1pdC1zaWRlLWVmZmVjdHM_c3JzbHRpZD1BWTZFOTYzTDdWQWtyTHpyZEtRUDRGSmt1aGF6UkliQU9ZRlp6NnZTbnMyY3BHU2RDTndtWjE3MxIEGgIIABq7AxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCXAwgAEAAYACAAKiYKB29wc3VtaXQVHhanQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFQqkmEAaB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFYxxlkAaBmVmZmVjdBoLc2lkZWVmZmVjdHMyM2h0dHBzOi8vd3d3Lmdvb2RyeC5jb20vb3BzdW1pdC9vcHN1bWl0LXNpZGUtZWZmZWN0czo8OCA8Yj5PcHN1bWl0IFNpZGUgRWZmZWN0czwvYj4gWW91IFNob3VsZCBLbm93IEFib3V0IC0gR29vZFJ4Qp8BVGhlIG1vc3QgY29tbW9uIE9wc3VtaXQgc2lkZSBlZmZlY3RzIGluY2x1ZGUgdGhlIDxiPmNvbW1vbiBjb2xkLCBoZWFkYWNoZSwgYW5kIGEgbG93IHJlZCBibG9vZCBjZWxsIGNvdW50PC9iPi4gTW9yZSBzZXJpb3VzIHNpZGUgZWZmZWN0cyBpbmNsdWRlIGxpdmVyJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "GoodRx",
+      "read_more_link": "https://www.goodrx.com/opsumit/opsumit-side-effects?srsltid=AY6E963L7VAkrLzrdKQP4FJkuhazRIbAOYFZz6vSns2cpGSdCNwmZ173#:~:text=The%20most%20common%20Opsumit%20side,on%20to%20too%20much%20fluid."
+    },
+    {
+      "position": 4,
+      "title": "Macitentan (oral route) - Side effects & dosage",
+      "link": "https://www.mayoclinic.org/drugs-supplements/macitentan-oral-route/description/drg-20061394",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mayoclinic.org/drugs-supplements/macitentan-oral-route/description/drg-20061394&usg=AOvVaw1rVfSV1BS9oqKFT5Yw4Ac7",
+      "displayed_link": "https://www.mayoclinic.org \u203a drg-20061394",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png",
+      "snippet": "This medicine may cause serious liver problems. Check urine, fatigue, loss of appetite, nausea or vomiting, severe stomach pain, or yellow eyes or skin. This ...",
+      "snippet_highlighted_words": [
+        "serious liver problems"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "This medicine may cause serious liver problems. Check urine, fatigue, loss of appetite, nausea or vomiting, severe stomach pain, or yellow eyes or skin. This ...",
+          "source_info_link": "https://www.mayoclinic.org/drugs-supplements/macitentan-oral-route/description/drg-20061394",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CltodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9tYWNpdGVudGFuLW9yYWwtcm91dGUvZGVzY3JpcHRpb24vZHJnLTIwMDYxMzk0EgQaAggAGv8DEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA2QMIABAAGAAgAComCgdvcHN1bWl0FSYOvz4aCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRVyQFNAGgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxU69VJAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMltodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9tYWNpdGVudGFuLW9yYWwtcm91dGUvZGVzY3JpcHRpb24vZHJnLTIwMDYxMzk0OkhNYWNpdGVudGFuIChvcmFsIHJvdXRlKSAtIDxiPlNpZGUgZWZmZWN0czwvYj4gJmFtcDsgZG9zYWdlIC0gTWF5byBDbGluaWNCrQFUaGlzIG1lZGljaW5lIG1heSBjYXVzZSA8Yj5zZXJpb3VzIGxpdmVyIHByb2JsZW1zPC9iPi4gQ2hlY2sgdXJpbmUsIGZhdGlndWUsIGxvc3Mgb2YgYXBwZXRpdGUsIG5hdXNlYSBvciB2b21pdGluZywgc2V2ZXJlIHN0b21hY2ggcGFpbiwgb3IgeWVsbG93IGV5ZXMgb3Igc2tpbi4gVGhpcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CltodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9tYWNpdGVudGFuLW9yYWwtcm91dGUvZGVzY3JpcHRpb24vZHJnLTIwMDYxMzk0EgQaAggAGv8DEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA2QMIABAAGAAgAComCgdvcHN1bWl0FSYOvz4aCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRVyQFNAGgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxU69VJAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMltodHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kcnVncy1zdXBwbGVtZW50cy9tYWNpdGVudGFuLW9yYWwtcm91dGUvZGVzY3JpcHRpb24vZHJnLTIwMDYxMzk0OkhNYWNpdGVudGFuIChvcmFsIHJvdXRlKSAtIDxiPlNpZGUgZWZmZWN0czwvYj4gJmFtcDsgZG9zYWdlIC0gTWF5byBDbGluaWNCrQFUaGlzIG1lZGljaW5lIG1heSBjYXVzZSA8Yj5zZXJpb3VzIGxpdmVyIHByb2JsZW1zPC9iPi4gQ2hlY2sgdXJpbmUsIGZhdGlndWUsIGxvc3Mgb2YgYXBwZXRpdGUsIG5hdXNlYSBvciB2b21pdGluZywgc2V2ZXJlIHN0b21hY2ggcGFpbiwgb3IgeWVsbG93IGV5ZXMgb3Igc2tpbi4gVGhpcyZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "Mayo Clinic"
+    },
+    {
+      "position": 5,
+      "title": "Macitentan (Opsumit)",
+      "link": "https://phassociation.org/pulmonary-hypertension/treatments/targeted-therapies/macitentan/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://phassociation.org/pulmonary-hypertension/treatments/targeted-therapies/macitentan/&usg=AOvVaw3b9SEWAZkGMogajACO-E9O",
+      "displayed_link": "https://phassociation.org \u203a treatments \u203a targeted-therapies",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX_____2H____3_zlf_wxr_1XT_wQD_y0v_7cj_wAD_wyD_yT3_9uT_xCX_5rL_whD_4J7_4aP_3ZL_9N7_-ev_0WX_8tb_0mv_2Yb_3pf_xi7_78__6br__fb_5Kv_13xYUQ5qAAAAtElEQVR4AZXQBRKEMBBE0cHpgV7H7f6nXPcE-6WpF5cVOe64ef64BWE0ajHUG8VENRmzFKQ_hpstiXQEd1fc7ieQ_sS23B7seASv4WRXVZJ-ZiNXDtv70ty0YyIn3NAvTCxRiePfFK6BtSJ9LA0b40TQ9yTSG7b_2IFE3t-faqBsb69IcVsZG1j4JO6IzsAc5HaztT9FnJDq6dj_DaBS0Yi1HurXRxmp8wMZj4ffcfJdXf8ML63-CsjToauvAAAAAElFTkSuQmCC.png",
+      "snippet": "The most frequent side effects are: Nasal inflammation (stuffy nose). Headache. Anemia. Bronchitis (irritation of the airways). Urinary tract infection. Flu- ...",
+      "snippet_highlighted_words": [
+        "side effects"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most frequent side effects are: Nasal inflammation (stuffy nose). Headache. Anemia. Bronchitis (irritation of the airways). Urinary tract infection. Flu- ...",
+          "source_info_link": "https://phassociation.org/pulmonary-hypertension/treatments/targeted-therapies/macitentan/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEX_____2H____3_zlf_wxr_1XT_wQD_y0v_7cj_wAD_wyD_yT3_9uT_xCX_5rL_whD_4J7_4aP_3ZL_9N7_-ev_0WX_8tb_0mv_2Yb_3pf_xi7_78__6br__fb_5Kv_13xYUQ5qAAAAtElEQVR4AZXQBRKEMBBE0cHpgV7H7f6nXPcE-6WpF5cVOe64ef64BWE0ajHUG8VENRmzFKQ_hpstiXQEd1fc7ieQ_sS23B7seASv4WRXVZJ-ZiNXDtv70ty0YyIn3NAvTCxRiePfFK6BtSJ9LA0b40TQ9yTSG7b_2IFE3t-faqBsb69IcVsZG1j4JO6IzsAc5HaztT9FnJDq6dj_DaBS0Yi1HurXRxmp8wMZj4ffcfJdXf8ML63-CsjToauvAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClpodHRwczovL3BoYXNzb2NpYXRpb24ub3JnL3B1bG1vbmFyeS1oeXBlcnRlbnNpb24vdHJlYXRtZW50cy90YXJnZXRlZC10aGVyYXBpZXMvbWFjaXRlbnRhbi8SBBoCCAAa9gMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDQAwgAEAAYACAAKiYKB29wc3VtaXQVm6nbPxoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFWiCLz8aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFY8FHT8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyWmh0dHBzOi8vcGhhc3NvY2lhdGlvbi5vcmcvcHVsbW9uYXJ5LWh5cGVydGVuc2lvbi90cmVhdG1lbnRzL3RhcmdldGVkLXRoZXJhcGllcy9tYWNpdGVudGFuLzpATWFjaXRlbnRhbiAoPGI-T3BzdW1pdDwvYj4pIC0gUHVsbW9uYXJ5IEh5cGVydGVuc2lvbiBBc3NvY2lhdGlvbkKtAVRoZSBtb3N0IGZyZXF1ZW50IDxiPnNpZGUgZWZmZWN0czwvYj4gYXJlOiBOYXNhbCBpbmZsYW1tYXRpb24gKHN0dWZmeSBub3NlKS4gSGVhZGFjaGUuIEFuZW1pYS4gQnJvbmNoaXRpcyAoaXJyaXRhdGlvbiBvZiB0aGUgYWlyd2F5cykuIFVyaW5hcnkgdHJhY3QgaW5mZWN0aW9uLiBGbHUtJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClpodHRwczovL3BoYXNzb2NpYXRpb24ub3JnL3B1bG1vbmFyeS1oeXBlcnRlbnNpb24vdHJlYXRtZW50cy90YXJnZXRlZC10aGVyYXBpZXMvbWFjaXRlbnRhbi8SBBoCCAAa9gMSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDQAwgAEAAYACAAKiYKB29wc3VtaXQVm6nbPxoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFWiCLz8aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFY8FHT8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyWmh0dHBzOi8vcGhhc3NvY2lhdGlvbi5vcmcvcHVsbW9uYXJ5LWh5cGVydGVuc2lvbi90cmVhdG1lbnRzL3RhcmdldGVkLXRoZXJhcGllcy9tYWNpdGVudGFuLzpATWFjaXRlbnRhbiAoPGI-T3BzdW1pdDwvYj4pIC0gUHVsbW9uYXJ5IEh5cGVydGVuc2lvbiBBc3NvY2lhdGlvbkKtAVRoZSBtb3N0IGZyZXF1ZW50IDxiPnNpZGUgZWZmZWN0czwvYj4gYXJlOiBOYXNhbCBpbmZsYW1tYXRpb24gKHN0dWZmeSBub3NlKS4gSGVhZGFjaGUuIEFuZW1pYS4gQnJvbmNoaXRpcyAoaXJyaXRhdGlvbiBvZiB0aGUgYWlyd2F5cykuIFVyaW5hcnkgdHJhY3QgaW5mZWN0aW9uLiBGbHUtJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "PH Association",
+      "read_more_link": "https://phassociation.org/pulmonary-hypertension/treatments/targeted-therapies/macitentan/#:~:text=Drug%20interactions"
+    },
+    {
+      "position": 6,
+      "title": "Label: Opsumit- macitentan tablet, film coated - DailyMed",
+      "link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e484a50-55db-4b85-8c57-6cd1b0353abd",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e484a50-55db-4b85-8c57-6cd1b0353abd&usg=AOvVaw2EBNsxoCsEHpk2Dg0ZhX4_",
+      "displayed_link": "https://dailymed.nlm.nih.gov \u203a dailymed \u203a drugInfo",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png",
+      "snippet": "The most common side effects of OPSUMIT are: Stuffy nose or sore throat; Irritation of the airways (bronchitis); Headache; Flu; Urinary tract infection. Tell ...",
+      "snippet_highlighted_words": [
+        "side effects",
+        "OPSUMIT"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects of OPSUMIT are: Stuffy nose or sore throat; Irritation of the airways (bronchitis); Headache; Flu; Urinary tract infection. Tell ...",
+          "source_info_link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e484a50-55db-4b85-8c57-6cd1b0353abd",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cl1odHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2RydWdJbmZvLmNmbT9zZXRpZD0xZTQ4NGE1MC01NWRiLTRiODUtOGM1Ny02Y2QxYjAzNTNhYmQSBBoCCAAagAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDaAwgAEAAYACAAKiYKB29wc3VtaXQVPG4BQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFVJ7jD4aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWV0Bz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyXWh0dHBzOi8vZGFpbHltZWQubmxtLm5paC5nb3YvZGFpbHltZWQvZHJ1Z0luZm8uY2ZtP3NldGlkPTFlNDg0YTUwLTU1ZGItNGI4NS04YzU3LTZjZDFiMDM1M2FiZDpATGFiZWw6IDxiPk9wc3VtaXQ8L2I-LSBtYWNpdGVudGFuIHRhYmxldCwgZmlsbSBjb2F0ZWQgLSBEYWlseU1lZEK0AVRoZSBtb3N0IGNvbW1vbiA8Yj5zaWRlIGVmZmVjdHM8L2I-IG9mIDxiPk9QU1VNSVQ8L2I-IGFyZTogU3R1ZmZ5IG5vc2Ugb3Igc29yZSB0aHJvYXQ7IElycml0YXRpb24gb2YgdGhlIGFpcndheXMgKGJyb25jaGl0aXMpOyBIZWFkYWNoZTsgRmx1OyBVcmluYXJ5IHRyYWN0IGluZmVjdGlvbi4gVGVsbCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cl1odHRwczovL2RhaWx5bWVkLm5sbS5uaWguZ292L2RhaWx5bWVkL2RydWdJbmZvLmNmbT9zZXRpZD0xZTQ4NGE1MC01NWRiLTRiODUtOGM1Ny02Y2QxYjAzNTNhYmQSBBoCCAAagAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDaAwgAEAAYACAAKiYKB29wc3VtaXQVPG4BQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFVJ7jD4aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFWV0Bz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyXWh0dHBzOi8vZGFpbHltZWQubmxtLm5paC5nb3YvZGFpbHltZWQvZHJ1Z0luZm8uY2ZtP3NldGlkPTFlNDg0YTUwLTU1ZGItNGI4NS04YzU3LTZjZDFiMDM1M2FiZDpATGFiZWw6IDxiPk9wc3VtaXQ8L2I-LSBtYWNpdGVudGFuIHRhYmxldCwgZmlsbSBjb2F0ZWQgLSBEYWlseU1lZEK0AVRoZSBtb3N0IGNvbW1vbiA8Yj5zaWRlIGVmZmVjdHM8L2I-IG9mIDxiPk9QU1VNSVQ8L2I-IGFyZTogU3R1ZmZ5IG5vc2Ugb3Igc29yZSB0aHJvYXQ7IElycml0YXRpb24gb2YgdGhlIGFpcndheXMgKGJyb25jaGl0aXMpOyBIZWFkYWNoZTsgRmx1OyBVcmluYXJ5IHRyYWN0IGluZmVjdGlvbi4gVGVsbCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "DailyMed (.gov)",
+      "read_more_link": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e484a50-55db-4b85-8c57-6cd1b0353abd#:~:text=PRINCIPAL%20DISPLAY%20PANEL%20%2D%2010"
+    },
+    {
+      "position": 7,
+      "title": "Opsumit | MedEd Center",
+      "link": "https://www.mededcenter.org/opsumit/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.mededcenter.org/opsumit/&usg=AOvVaw0hFXN76A4plATptFpLwhkd",
+      "displayed_link": "https://www.mededcenter.org \u203a opsumit",
+      "snippet": "OPSUMIT side effects ; Likely (>10%), Nasopharyngitis/Pharyngitis (20%) Headache (14%) Bronchitis (12%), Anemia (13%) ; Less Likely (1\u201310%), Influenza/Influenza ...",
+      "snippet_highlighted_words": [
+        "OPSUMIT side effects"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "OPSUMIT side effects ; Likely (>10%), Nasopharyngitis/Pharyngitis (20%) Headache (14%) Bronchitis (12%), Anemia (13%) ; Less Likely (1\u201310%), Influenza/Influenza ...",
+          "source_info_link": "https://www.mededcenter.org/opsumit/"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CiRodHRwczovL3d3dy5tZWRlZGNlbnRlci5vcmcvb3BzdW1pdC8SBBoCCAAaowMSABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJA_wIIABAAGAAgAComCgdvcHN1bWl0FZLkxUAaCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRWIG8c_GgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxVFvtQ_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMiRodHRwczovL3d3dy5tZWRlZGNlbnRlci5vcmcvb3BzdW1pdC86HTxiPk9wc3VtaXQ8L2I-IHwgTWVkRWQgQ2VudGVyQrUBPGI-T1BTVU1JVCBzaWRlIGVmZmVjdHM8L2I-IDsgTGlrZWx5ICgmZ3Q7MTAlKSwgTmFzb3BoYXJ5bmdpdGlzL1BoYXJ5bmdpdGlzICgyMCUpIEhlYWRhY2hlICgxNCUpIEJyb25jaGl0aXMgKDEyJSksIEFuZW1pYSAoMTMlKSA7IExlc3MgTGlrZWx5ICgx4oCTMTAlKSwgSW5mbHVlbnphL0luZmx1ZW56YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CiRodHRwczovL3d3dy5tZWRlZGNlbnRlci5vcmcvb3BzdW1pdC8SBBoCCAAaowMSABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJA_wIIABAAGAAgAComCgdvcHN1bWl0FZLkxUAaCG9wIHN1bWl0GgxpdjtwO29wc3VtaXQqKwoEc2lkZRWIG8c_GgdhZHZlcnNlGghuZWdhdGl2ZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxVFvtQ_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMiRodHRwczovL3d3dy5tZWRlZGNlbnRlci5vcmcvb3BzdW1pdC86HTxiPk9wc3VtaXQ8L2I-IHwgTWVkRWQgQ2VudGVyQrUBPGI-T1BTVU1JVCBzaWRlIGVmZmVjdHM8L2I-IDsgTGlrZWx5ICgmZ3Q7MTAlKSwgTmFzb3BoYXJ5bmdpdGlzL1BoYXJ5bmdpdGlzICgyMCUpIEhlYWRhY2hlICgxNCUpIEJyb25jaGl0aXMgKDEyJSksIEFuZW1pYSAoMTMlKSA7IExlc3MgTGlrZWx5ICgx4oCTMTAlKSwgSW5mbHVlbnphL0luZmx1ZW56YSZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "mededcenter.org",
+      "read_more_link": "https://www.mededcenter.org/opsumit/#:~:text=OPSUMIT%20side%20effects&text=Likely%20(%3E10%25),Anemia%20(13%25)&text=Less%20Likely%20(1%E2%80%9310%25),Influenza%2FInfluenza%20like%20symptoms%20(6%25)"
+    },
+    {
+      "position": 8,
+      "title": "Caring for Someone with PAH",
+      "link": "https://opsumit.com/patient-support/caring-for-someone-with-pulmonary-arterial-hypertension/",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://opsumit.com/patient-support/caring-for-someone-with-pulmonary-arterial-hypertension/&usg=AOvVaw3XOa7f2FRkplp65bvUpcOC",
+      "displayed_link": "https://opsumit.com \u203a patient-support \u203a caring-for-someo...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png",
+      "snippet": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+      "snippet_highlighted_words": [
+        "Stuffy nose or sore throat"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects are: Stuffy nose or sore throat Irritation of the airways (bronchitis) Headache Flu Urinary tract infection",
+          "source_info_link": "https://opsumit.com/patient-support/caring-for-someone-with-pulmonary-arterial-hypertension/",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAABnRSTlMAAAAAAABupgeRAAAArElEQVR4AWNAA4oa7gzrDjKQBAIT1zDsOkeCBu-ohb6xS4F6SLOEf8ZWEvSERy2EOIwoPb28-m_F_YEa_OOWE9YTzCENVA3RALFEctHOqMhynBqASiFohno0RA-Ei0_1WXEPoDo4inSpx67ntZgfUDTfoQau1DdmsZN_j3vodKA4up6pfIZwdytpeuJysAGLAJQFUa2g5oosjc-joBAkHli6VJKgOkbdn4GmAAC8N1lE_9q4QAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClxodHRwczovL29wc3VtaXQuY29tL3BhdGllbnQtc3VwcG9ydC9jYXJpbmctZm9yLXNvbWVvbmUtd2l0aC1wdWxtb25hcnktYXJ0ZXJpYWwtaHlwZXJ0ZW5zaW9uLxIEGgIIABriAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg8IARILb3BzdW1pdC5jb21yAHoAgkCvAwgAEAAYACAAKiYKB29wc3VtaXQVg0IJQRoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFf0-iT8aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFTH4gz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyXGh0dHBzOi8vb3BzdW1pdC5jb20vcGF0aWVudC1zdXBwb3J0L2NhcmluZy1mb3Itc29tZW9uZS13aXRoLXB1bG1vbmFyeS1hcnRlcmlhbC1oeXBlcnRlbnNpb24vOjtDYXJpbmcgZm9yIFNvbWVvbmUgd2l0aCBQQUggfCA8Yj5PUFNVTUlUPC9iPsKuIChtYWNpdGVudGFuKUKPAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgYXJlOiA8Yj5TdHVmZnkgbm9zZSBvciBzb3JlIHRocm9hdDwvYj4gSXJyaXRhdGlvbiBvZiB0aGUgYWlyd2F5cyAoYnJvbmNoaXRpcykgSGVhZGFjaGUgRmx1IFVyaW5hcnkgdHJhY3QgaW5mZWN0aW9uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClxodHRwczovL29wc3VtaXQuY29tL3BhdGllbnQtc3VwcG9ydC9jYXJpbmctZm9yLXNvbWVvbmUtd2l0aC1wdWxtb25hcnktYXJ0ZXJpYWwtaHlwZXJ0ZW5zaW9uLxIEGgIIABriAxIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWg8IARILb3BzdW1pdC5jb21yAHoAgkCvAwgAEAAYACAAKiYKB29wc3VtaXQVg0IJQRoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFf0-iT8aB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFTH4gz8aBmVmZmVjdBoLc2lkZWVmZmVjdHMyXGh0dHBzOi8vb3BzdW1pdC5jb20vcGF0aWVudC1zdXBwb3J0L2NhcmluZy1mb3Itc29tZW9uZS13aXRoLXB1bG1vbmFyeS1hcnRlcmlhbC1oeXBlcnRlbnNpb24vOjtDYXJpbmcgZm9yIFNvbWVvbmUgd2l0aCBQQUggfCA8Yj5PUFNVTUlUPC9iPsKuIChtYWNpdGVudGFuKUKPAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgYXJlOiA8Yj5TdHVmZnkgbm9zZSBvciBzb3JlIHRocm9hdDwvYj4gSXJyaXRhdGlvbiBvZiB0aGUgYWlyd2F5cyAoYnJvbmNoaXRpcykgSGVhZGFjaGUgRmx1IFVyaW5hcnkgdHJhY3QgaW5mZWN0aW9uIgIQAUgAWABoAA",
+      "source": "Opsumit"
+    },
+    {
+      "position": 9,
+      "title": "Opsumit Side Effects: Common, Severe, Long Term",
+      "link": "https://www.drugs.com/sfx/opsumit-side-effects.html",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.drugs.com/sfx/opsumit-side-effects.html&usg=AOvVaw3Rk4Q19S9E7NHY1ErEa6Jk",
+      "displayed_link": "https://www.drugs.com \u203a Opsumit",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8GXDhyz5T4t_tifOw-X_l_bYwf6GuqmM8jJYvbMDbx_oMNPz5lAL6&usqp=CAE&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA81BMVEX____Q5vTD3_Lk8fn54-zxxNT0z92-3PEAltZ1ueOOxOdCpdv3-Pv99vnZQIHljK7cWo7SAGTvvdD3_f_SAGbVIHQbmthgsN8WnNKsAF0XfbOu1O0AoN3RUYn7x9fH6ftapNbaAGbsrMThdqD10t8AAEr27vIoADrS0tkAADPeZZXdcGEAAADKy80fADBkdrKmMhb6ycHFzOEpQ4fYTiweeaWmFWI5Z6jVPyEdAAAOADUwU6Pfemzsta4tXaixu9dxhLnxyMP72NMqAADU2-7ih3vTMgiBkcD44-AkR4QYRZ1Ra63i5fDZWkfWSC_mmpGTochYbEzZAAABKElEQVR4AcXMA7ZDMRRA0VMr6Tdr27bN-U-mbtbrCLrjXPBMOr2BC6PJzCOL1WZ3OARIp_Pl9e0dDb3jsls_5KcJ-HKaUPj-tlp_BLrfNzPy9fONTxSDA-ul7u__Q556fvJqVEGdDZsLndvj9fkDZoIhQmEV_PiGbz26SFTEzJg-4VOinOo-3HriiUQc7ykQTKLxbSGVzgDEsznev9DiN1-QaYCEKJacPCpXfOIalN5qDS3qhY-fxrVt85ViC4125xwnk05nKHah10eRdagPGI5END2-1LWECg4nTDoMp7nxINUa05sxG6vgPMWUwVR-LPKIZZElqzXKlOk0JRmWu2NEbrlstVAYbLZwrj3XAasi2ug0tdtsJIjVaj-7ZGgNB3Mu1sUxT3QEq0Yj_uHgACAAAAAASUVORK5CYII.png",
+      "date": "Oct 4, 2025",
+      "snippet": "The most common adverse reactions are peripheral edema, upper respiratory tract infection, nasopharyngitis, headache, anemia, and bronchitis.",
+      "snippet_highlighted_words": [
+        "adverse"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common adverse reactions are peripheral edema, upper respiratory tract infection, nasopharyngitis, headache, anemia, and bronchitis.",
+          "source_info_link": "https://www.drugs.com/sfx/opsumit-side-effects.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA81BMVEX____Q5vTD3_Lk8fn54-zxxNT0z92-3PEAltZ1ueOOxOdCpdv3-Pv99vnZQIHljK7cWo7SAGTvvdD3_f_SAGbVIHQbmthgsN8WnNKsAF0XfbOu1O0AoN3RUYn7x9fH6ftapNbaAGbsrMThdqD10t8AAEr27vIoADrS0tkAADPeZZXdcGEAAADKy80fADBkdrKmMhb6ycHFzOEpQ4fYTiweeaWmFWI5Z6jVPyEdAAAOADUwU6Pfemzsta4tXaixu9dxhLnxyMP72NMqAADU2-7ih3vTMgiBkcD44-AkR4QYRZ1Ra63i5fDZWkfWSC_mmpGTochYbEzZAAABKElEQVR4AcXMA7ZDMRRA0VMr6Tdr27bN-U-mbtbrCLrjXPBMOr2BC6PJzCOL1WZ3OARIp_Pl9e0dDb3jsls_5KcJ-HKaUPj-tlp_BLrfNzPy9fONTxSDA-ul7u__Q556fvJqVEGdDZsLndvj9fkDZoIhQmEV_PiGbz26SFTEzJg-4VOinOo-3HriiUQc7ykQTKLxbSGVzgDEsznev9DiN1-QaYCEKJacPCpXfOIalN5qDS3qhY-fxrVt85ViC4125xwnk05nKHah10eRdagPGI5END2-1LWECg4nTDoMp7nxINUa05sxG6vgPMWUwVR-LPKIZZElqzXKlOk0JRmWu2NEbrlstVAYbLZwrj3XAasi2ug0tdtsJIjVaj-7ZGgNB3Mu1sUxT3QEq0Yj_uHgACAAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjNodHRwczovL3d3dy5kcnVncy5jb20vc2Z4L29wc3VtaXQtc2lkZS1lZmZlY3RzLmh0bWwSBBoCCAAauAMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCSAwgAEAAYACAAKiYKB29wc3VtaXQVdgejQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFWttr0AaB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFfBctUAaBmVmZmVjdBoLc2lkZWVmZmVjdHMyM2h0dHBzOi8vd3d3LmRydWdzLmNvbS9zZngvb3BzdW1pdC1zaWRlLWVmZmVjdHMuaHRtbDpCPGI-T3BzdW1pdCBTaWRlIEVmZmVjdHM8L2I-OiBDb21tb24sIFNldmVyZSwgTG9uZyBUZXJtIC0gRHJ1Z3MuY29tQpQBVGhlIG1vc3QgY29tbW9uIDxiPmFkdmVyc2U8L2I-IHJlYWN0aW9ucyBhcmUgcGVyaXBoZXJhbCBlZGVtYSwgdXBwZXIgcmVzcGlyYXRvcnkgdHJhY3QgaW5mZWN0aW9uLCBuYXNvcGhhcnluZ2l0aXMsIGhlYWRhY2hlLCBhbmVtaWEsIGFuZCBicm9uY2hpdGlzLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjNodHRwczovL3d3dy5kcnVncy5jb20vc2Z4L29wc3VtaXQtc2lkZS1lZmZlY3RzLmh0bWwSBBoCCAAauAMSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCSAwgAEAAYACAAKiYKB29wc3VtaXQVdgejQBoIb3Agc3VtaXQaDGl2O3A7b3BzdW1pdCorCgRzaWRlFWttr0AaB2FkdmVyc2UaCG5lZ2F0aXZlGgtzaWRlZWZmZWN0cyojCgdlZmZlY3RzFfBctUAaBmVmZmVjdBoLc2lkZWVmZmVjdHMyM2h0dHBzOi8vd3d3LmRydWdzLmNvbS9zZngvb3BzdW1pdC1zaWRlLWVmZmVjdHMuaHRtbDpCPGI-T3BzdW1pdCBTaWRlIEVmZmVjdHM8L2I-OiBDb21tb24sIFNldmVyZSwgTG9uZyBUZXJtIC0gRHJ1Z3MuY29tQpQBVGhlIG1vc3QgY29tbW9uIDxiPmFkdmVyc2U8L2I-IHJlYWN0aW9ucyBhcmUgcGVyaXBoZXJhbCBlZGVtYSwgdXBwZXIgcmVzcGlyYXRvcnkgdHJhY3QgaW5mZWN0aW9uLCBuYXNvcGhhcnluZ2l0aXMsIGhlYWRhY2hlLCBhbmVtaWEsIGFuZCBicm9uY2hpdGlzLiICEAFIAFgAaAA",
+      "source": "Drugs.com",
+      "read_more_link": "https://www.drugs.com/sfx/opsumit-side-effects.html#:~:text=The%20most%20common%20adverse%20reactions,nasopharyngitis%2C%20headache%2C%20anemia%2C%20and%20bronchitis."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Opsumit 10 mg side effects",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Opsumit+10+mg+side+effects&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAguEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Opsumit+10+mg+side+effects"
+    },
+    {
+      "block_position": 1,
+      "query": "Opsumit cost per month",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Opsumit+cost+per+month&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAhMEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Opsumit+cost+per+month"
+    },
+    {
+      "block_position": 1,
+      "query": "Macitentan side effects",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Macitentan+side+effects&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAhFEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Macitentan+side+effects"
+    },
+    {
+      "block_position": 1,
+      "query": "Opsumit price",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Opsumit+price&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAg9EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Opsumit+price"
+    },
+    {
+      "block_position": 1,
+      "query": "Why is Opsumit so expensive",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Why+is+Opsumit+so+expensive&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAg8EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Why+is+Opsumit+so+expensive"
+    },
+    {
+      "block_position": 1,
+      "query": "Opsumit mechanism of action",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Opsumit+mechanism+of+action&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAg7EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Opsumit+mechanism+of+action"
+    },
+    {
+      "block_position": 1,
+      "query": "Macitentan 10 mg side effects",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Macitentan+10+mg+side+effects&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAg4EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Macitentan+10+mg+side+effects"
+    },
+    {
+      "block_position": 1,
+      "query": "Opsumit 10 mg price",
+      "link": "https://www.google.com/search?sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&q=Opsumit+10+mg+price&sa=X&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Opsumit+10+mg+price"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=opsumit+side+effects&sca_esv=03f6d0454bd62983&hl=en&gl=us&sxsrf=AKL5yDgbTygowrUmVd1n7vqSFQws0jD8UQ:1796420710622&ei=ZjQTa-e_JenA0PEPoanhiQg&start=10&sa=N&sstk=AYl2yk_IazZ0uYPy89zjBL_jKPM3f0TF5hbIXqTwoRegS2xr8bUaDHyzNj6yo5gxfQBMt4bQvkNjyTXoXXFB1eNVqzV61EXrYlIliw&ved=2ahUKEwjnisvS3LqYAxVpIDQIHaFUOIEQ8NMDegQIWhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=opsumit+side+effects&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=opsumit+side+effects&start=10"
+  }
+}
