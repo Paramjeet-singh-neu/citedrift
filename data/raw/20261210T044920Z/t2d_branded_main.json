@@ -1,0 +1,511 @@
+{
+  "search_metadata": {
+    "id": "6b1a2f562c7c69070a03aa12",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/_CRIb62u2c2QVOb1bnfcXr_lmSOp7xoHCP9w43JFPuI/6b1a2f562c7c69070a03aa12.json",
+    "markdown_endpoint": "https://serpapi.com/searches/_CRIb62u2c2QVOb1bnfcXr_lmSOp7xoHCP9w43JFPuI/6b1a2f562c7c69070a03aa12.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/_CRIb62u2c2QVOb1bnfcXr_lmSOp7xoHCP9w43JFPuI/6b1a2f562c7c69070a03aa12.json_with_pixel_position",
+    "created_at": "2026-12-10 04:49:26 UTC",
+    "processed_at": "2026-12-10 04:49:26 UTC",
+    "google_url": "https://www.google.com/search?q=jardiance+side+effects&oq=jardiance+side+effects&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/_CRIb62u2c2QVOb1bnfcXr_lmSOp7xoHCP9w43JFPuI/6b1a2f562c7c69070a03aa12.html",
+    "total_time_taken": 0.75
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "jardiance side effects",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "jardiance side effects",
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What to avoid while taking Jardiance?",
+      "type": "ai_overview",
+      "page_token": "NLuKhXicHdBLbuIwAABQ9RpzgC6bhEBHRUKVQmwIM5jG8SfxpnLsgCFOHCD8uuxZuupheoCepqPZv9V7_7Dbtv6-O5u-745jz7tcLg8b5za2elCu8eTx1ipPSWtLqerx4-_H4HmtJuCURNN9EqUUg8Jqy6k15RwBngVpOcAHUY-kAigm1viFDxMOAi6b0ZG-4b8amFFh4QLHxVAxtkMcdUuCr-lA7Ko57AjFNaPHG25Rw_xrvJxpX4RmoeLFXoZiVVgzzbZBTUK7K_NigIFo8hDute9uaQ4pItbSOYskd6G2ts0H2AmGVgIumOZsXxB2Y8z1FEDECD4JmIQlwNMl6EgGYJTNcQuM5pIY88_2knZn3QwD0jylaqfzKjZ4FbltSs1qCWiYzRguKBgqjqRuRi941s8UjE4aiG3W4kTU1z_6cr9W50l4__9z8rpu-nF3cJtPdahkX-lX2X_Vvzz2A38vifY",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NLuKhXicHdBLbuIwAABQ9RpzgC6bhEBHRUKVQmwIM5jG8SfxpnLsgCFOHCD8uuxZuupheoCepqPZv9V7_7Dbtv6-O5u-745jz7tcLg8b5za2elCu8eTx1ipPSWtLqerx4-_H4HmtJuCURNN9EqUUg8Jqy6k15RwBngVpOcAHUY-kAigm1viFDxMOAi6b0ZG-4b8amFFh4QLHxVAxtkMcdUuCr-lA7Ko57AjFNaPHG25Rw_xrvJxpX4RmoeLFXoZiVVgzzbZBTUK7K_NigIFo8hDute9uaQ4pItbSOYskd6G2ts0H2AmGVgIumOZsXxB2Y8z1FEDECD4JmIQlwNMl6EgGYJTNcQuM5pIY88_2knZn3QwD0jylaqfzKjZ4FbltSs1qCWiYzRguKBgqjqRuRi941s8UjE4aiG3W4kTU1z_6cr9W50l4__9z8rpu-nF3cJtPdahkX-lX2X_Vvzz2A38vifY",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IHRvIGF2b2lkIHdoaWxlIHRha2luZyBKYXJkaWFuY2U/IiwibGsiOiJHaVIzYUdGMElIUnZJR0YyYjJsa0lIZG9hV3hsSUhSaGEybHVaeUJxWVhKa2FXRnVZMlUiLCJicyI6ImM0M09zUTdDTUF3RVVMRm1ZczVrMFpZUlVILWdNeURFeUd3bGJtTktFeFJINVBlcGtGQVpxR0QyODkycHM2b3VEaE9rQVBnSWJDRTd2aEVrN05sM2NNQm9HYjJocGw3ck1zX0Q2eHNxbzdhdlFJemowUkhjWXhCQWI4RUVMeERhTDlFN3Zjbl92RXdsUjFWOGxFU2lrUTVEOENCc0NhaHR5U1JwNmxLdjhrLW1UcXJjeTdRSEVCeDNEaUpMRHdOWk5wZzQtS2F1ZE1FeWpaaHh5OFVUIiwiaWQiOiJmY19WaThhYTVtaUpvdm41Tm9QcjdXeDhROF81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IHRvIGF2b2lkIHdoaWxlIHRha2luZyBKYXJkaWFuY2U%2FIiwibGsiOiJHaVIzYUdGMElIUnZJR0YyYjJsa0lIZG9hV3hsSUhSaGEybHVaeUJxWVhKa2FXRnVZMlUiLCJicyI6ImM0M09zUTdDTUF3RVVMRm1ZczVrMFpZUlVILWdNeURFeUd3bGJtTktFeFJINVBlcGtGQVpxR0QyODkycHM2b3VEaE9rQVBnSWJDRTd2aEVrN05sM2NNQm9HYjJocGw3ck1zX0Q2eHNxbzdhdlFJemowUkhjWXhCQWI4RUVMeERhTDlFN3Zjbl92RXdsUjFWOGxFU2lrUTVEOENCc0NhaHR5U1JwNmxLdjhrLW1UcXJjeTdRSEVCeDNEaUpMRHdOWk5wZzQtS2F1ZE1FeWpaaHh5OFVUIiwiaWQiOiJmY19WaThhYTVtaUpvdm41Tm9QcjdXeDhROF81In0%3D"
+    },
+    {
+      "question": "What are the pros and cons of taking Jardiance?",
+      "type": "ai_overview",
+      "page_token": "S_vKxHicHdBRToMwAADQeA0P4KdQwBmXLCYVyoZStgJt4cdAy4ajBRw4Nj89i18exgN4Go0neMn7-FQvbfNzwetx7Ie5YUzTdL3rup2qrkWnjWI4t8IQhVJlIZr57HYG7rdi4Q0TfOgmuEmJlympMk1ehSfb3ArqJ9ZnEsFHoumJafVaNbTBNlZsH_CwzawMqJuMQ0YQQpG_cp44ftio8IboIBfNYAoTnDGAyzLJjzmlbmKHTtH2QeyfemkGa_mu3mKUmylXiVD1mgI1VC5F2AImQ7CVbGUmWs1Eit0q7ddx41nUwlC0oU04JNKVNGJhjEDeRz6qMQN9rO-sck-jEsA_WzoR8hz_JYCx50wkkT5jJJZcjhWtrWpJwIajfapHH3N5kDpIS5WTq604Luyr_7HF81aP8_7Q7b7EoSrGSj4X43dzadBfv11-KA",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=S_vKxHicHdBRToMwAADQeA0P4KdQwBmXLCYVyoZStgJt4cdAy4ajBRw4Nj89i18exgN4Go0neMn7-FQvbfNzwetx7Ie5YUzTdL3rup2qrkWnjWI4t8IQhVJlIZr57HYG7rdi4Q0TfOgmuEmJlympMk1ehSfb3ArqJ9ZnEsFHoumJafVaNbTBNlZsH_CwzawMqJuMQ0YQQpG_cp44ftio8IboIBfNYAoTnDGAyzLJjzmlbmKHTtH2QeyfemkGa_mu3mKUmylXiVD1mgI1VC5F2AImQ7CVbGUmWs1Eit0q7ddx41nUwlC0oU04JNKVNGJhjEDeRz6qMQN9rO-sck-jEsA_WzoR8hz_JYCx50wkkT5jJJZcjhWtrWpJwIajfapHH3N5kDpIS5WTq604Luyr_7HF81aP8_7Q7b7EoSrGSj4X43dzadBfv11-KA",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgcHJvcyBhbmQgY29ucyBvZiB0YWtpbmcgSmFyZGlhbmNlPyIsImxrIjoiR2k1M2FHRjBJR0Z5WlNCMGFHVWdjSEp2Y3lCaGJtUWdZMjl1Y3lCdlppQjBZV3RwYm1jZ2FtRnlaR2xoYm1ObCIsImJzIjoiYzQzT3NRN0NNQXdFVUxGbVlzNWswWllSVUgtZ015REV5R3dsYm1OS0V4Ukg1UGVwa0ZBWnFHRDI4OTJwczZvdURoT2tBUGdJYkNFN3ZoRWs3TmwzY01Cb0diMmhwbDdyTXNfRDZ4c3FvN2F2UUl6ajBSSGNZeEJBYjhFRUx4RGFMOUU3dmNuX3ZFd2xSMVY4bEVTaWtRNUQ4Q0JzQ2FodHlTUnA2bEt2OGstbVRxcmN5N1FIRUJ4M0RpSkxEd05aTnBnNC1LYXVkTUV5alpoeHk4VVQiLCJpZCI6ImZjX1ZpOGFhNW1pSm92bjVOb1ByN1d4OFE4XzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgcHJvcyBhbmQgY29ucyBvZiB0YWtpbmcgSmFyZGlhbmNlPyIsImxrIjoiR2k1M2FHRjBJR0Z5WlNCMGFHVWdjSEp2Y3lCaGJtUWdZMjl1Y3lCdlppQjBZV3RwYm1jZ2FtRnlaR2xoYm1ObCIsImJzIjoiYzQzT3NRN0NNQXdFVUxGbVlzNWswWllSVUgtZ015REV5R3dsYm1OS0V4Ukg1UGVwa0ZBWnFHRDI4OTJwczZvdURoT2tBUGdJYkNFN3ZoRWs3TmwzY01Cb0diMmhwbDdyTXNfRDZ4c3FvN2F2UUl6ajBSSGNZeEJBYjhFRUx4RGFMOUU3dmNuX3ZFd2xSMVY4bEVTaWtRNUQ4Q0JzQ2FodHlTUnA2bEt2OGstbVRxcmN5N1FIRUJ4M0RpSkxEd05aTnBnNC1LYXVkTUV5alpoeHk4VVQiLCJpZCI6ImZjX1ZpOGFhNW1pSm92bjVOb1ByN1d4OFE4XzUifQ%3D%3D"
+    },
+    {
+      "question": "What are three common side effects?",
+      "type": "ai_overview",
+      "page_token": "hHUynHicHdBLcpswAADQ6TVygCyDBI0z8YwnE2LkT4oYyUgIbTJYAhMkGZwo4HjZs3SVw_QAPU073b_V-_nLvh7Nn29j6_3wPg-CaZpuDn1_sPWN6l1QvX8eVaAqa_eVMvPZ3Qw-NGqRfGzip9MmJowmpdW2YJTLDm04H0zN2hWOHqF24Ewd7mVntzpHY70ygIBzVjK8ZnDoiIOjTtiF_9OcQaA5T7J1CfZQdmmeTDqS5W4ZcxI9ehFZzB2DFd8i4s4XccEnDGSWFigtQQqp0cfC8nyH4lEyPxCxPdKcz0g0rGuBPtjqVsjQeA1uIQH3P2god_sQFaUBYcHjJjXDc5Egp9gh5OZMk1YXVd62Zc59xYZRu-8wd_dEdVrUy5Zmcf9KWJulCYt2S9ykIoYYoVMq2pyu9BNd8mde4M9SxBOFUjBy3ahxEV3__1y8NM7Ph7f-8KXe6srX-qXyv81VwP8CmmiH-w",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=hHUynHicHdBLcpswAADQ6TVygCyDBI0z8YwnE2LkT4oYyUgIbTJYAhMkGZwo4HjZs3SVw_QAPU073b_V-_nLvh7Nn29j6_3wPg-CaZpuDn1_sPWN6l1QvX8eVaAqa_eVMvPZ3Qw-NGqRfGzip9MmJowmpdW2YJTLDm04H0zN2hWOHqF24Ewd7mVntzpHY70ygIBzVjK8ZnDoiIOjTtiF_9OcQaA5T7J1CfZQdmmeTDqS5W4ZcxI9ehFZzB2DFd8i4s4XccEnDGSWFigtQQqp0cfC8nyH4lEyPxCxPdKcz0g0rGuBPtjqVsjQeA1uIQH3P2god_sQFaUBYcHjJjXDc5Egp9gh5OZMk1YXVd62Zc59xYZRu-8wd_dEdVrUy5Zmcf9KWJulCYt2S9ykIoYYoVMq2pyu9BNd8mde4M9SxBOFUjBy3ahxEV3__1y8NM7Ph7f-8KXe6srX-qXyv81VwP8CmmiH-w",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aHJlZSBjb21tb24gc2lkZSBlZmZlY3RzPyIsImxrIjoiR2lKM2FHRjBJR0Z5WlNCMGFISmxaU0JqYjIxdGIyNGdjMmxrWlNCbFptWmxZM1J6IiwiYnMiOiJjNDNPc1E3Q01Bd0VVTEZtWXM1azBaWVJVSC1nTXlERXlHd2xibU5LRXhSSDVQZXBrRkFacUdEMjg5MnBzNm91RGhPa0FQZ0liQ0U3dmhFazdObDNjTUJvR2IyaHBsN3JNc19ENnhzcW83YXZRSXpqMFJIY1l4QkFiOEVFTHhEYUw5RTd2Y25fdkV3bFIxVjhsRVNpa1E1RDhDQnNDYWh0eVNScDZsS3Y4ay1tVHFyY3k3UUhFQngzRGlKTER3TlpOcGc0LUthdWRNRXlqWmh4eThVVCIsImlkIjoiZmNfVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UThfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aHJlZSBjb21tb24gc2lkZSBlZmZlY3RzPyIsImxrIjoiR2lKM2FHRjBJR0Z5WlNCMGFISmxaU0JqYjIxdGIyNGdjMmxrWlNCbFptWmxZM1J6IiwiYnMiOiJjNDNPc1E3Q01Bd0VVTEZtWXM1azBaWVJVSC1nTXlERXlHd2xibU5LRXhSSDVQZXBrRkFacUdEMjg5MnBzNm91RGhPa0FQZ0liQ0U3dmhFazdObDNjTUJvR2IyaHBsN3JNc19ENnhzcW83YXZRSXpqMFJIY1l4QkFiOEVFTHhEYUw5RTd2Y25fdkV3bFIxVjhsRVNpa1E1RDhDQnNDYWh0eVNScDZsS3Y4ay1tVHFyY3k3UUhFQngzRGlKTER3TlpOcGc0LUthdWRNRXlqWmh4eThVVCIsImlkIjoiZmNfVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UThfNSJ9"
+    },
+    {
+      "question": "Is Jardiance a high risk medication?",
+      "type": "ai_overview",
+      "page_token": "CtMhaHicHdDPTsIwAIDx-Bo-gEc2NsFAQkzqOpxhw3Vt9-diuhYoW8cK1G1y9Fk8-TA-gE8j8fwlv8P3-aX2h_r3ppPG6PPcsvq-H-3adqc2I942Fjt_HLjFmVIl4_V8-jAdP275Ar4H4OkYgJggmCuh8orYBOpziYs2TAeXO_Ykr4pXlr5MCk_G5AB6Zs8ShFFV-vKe1bMLgugZZSpMochKrzbcA4h5xKZZ4OAlXUb2ziGYnjhBR3yhSZnpMHIBSMiLi6mWzFfZiow9UvkBUnRa1EJzzM3aV1VoUxN6_ppTQFeZCCgFSUp1F5HhiDM9WaW6wvbELh1qmGP6RAEnvEQRboY9r2cISpEyLGWOr53oTjT3Y9zMYl6JbONJtAbtPiZyHULiIoW6K54Wy3wgvnKxI2X4DHwMNS2XwyonsBf93ZZ3C_fu_-fibduYuT61u29-2jCzEW_M_NS3Fv0DWB-J7g",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=CtMhaHicHdDPTsIwAIDx-Bo-gEc2NsFAQkzqOpxhw3Vt9-diuhYoW8cK1G1y9Fk8-TA-gE8j8fwlv8P3-aX2h_r3ppPG6PPcsvq-H-3adqc2I942Fjt_HLjFmVIl4_V8-jAdP275Ar4H4OkYgJggmCuh8orYBOpziYs2TAeXO_Ykr4pXlr5MCk_G5AB6Zs8ShFFV-vKe1bMLgugZZSpMochKrzbcA4h5xKZZ4OAlXUb2ziGYnjhBR3yhSZnpMHIBSMiLi6mWzFfZiow9UvkBUnRa1EJzzM3aV1VoUxN6_ppTQFeZCCgFSUp1F5HhiDM9WaW6wvbELh1qmGP6RAEnvEQRboY9r2cISpEyLGWOr53oTjT3Y9zMYl6JbONJtAbtPiZyHULiIoW6K54Wy3wgvnKxI2X4DHwMNS2XwyonsBf93ZZ3C_fu_-fibduYuT61u29-2jCzEW_M_NS3Fv0DWB-J7g",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJJcyBKYXJkaWFuY2UgYSBoaWdoIHJpc2sgbWVkaWNhdGlvbj8iLCJsayI6IkdpTnBjeUJxWVhKa2FXRnVZMlVnWVNCb2FXZG9JSEpwYzJzZ2JXVmthV05oZEdsdmJnIiwiYnMiOiJjNDNPc1E3Q01Bd0VVTEZtWXM1azBaWVJVSC1nTXlERXlHd2xibU5LRXhSSDVQZXBrRkFacUdEMjg5MnBzNm91RGhPa0FQZ0liQ0U3dmhFazdObDNjTUJvR2IyaHBsN3JNc19ENnhzcW83YXZRSXpqMFJIY1l4QkFiOEVFTHhEYUw5RTd2Y25fdkV3bFIxVjhsRVNpa1E1RDhDQnNDYWh0eVNScDZsS3Y4ay1tVHFyY3k3UUhFQngzRGlKTER3TlpOcGc0LUthdWRNRXlqWmh4eThVVCIsImlkIjoiZmNfVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UThfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaGJrVjFhWEZKVG1OUVkydGxYM1E0VFZGbFpIQnRRVlp3YkdaM1ptMDNObmcxZUhodVJVTXlhVTFTYjNGaFgzUlFSa1IxYldWdVF6WlFla1ZDVDBGNFpFMDVXVlJGTVc1dVpYZ3lZM1JIYkU1S2RsOTRWV2N5WlZGWmR4SVhWbWs0WVdFMWJXbEtiM1p1TlU1dlVISTNWM2c0VVRnYUlrRklUakJGTjBaSExWWnZORlJUVmtjMVoyaEdPVzl6WlRJd2JrVlRhVmc0V1hjIiwiZmN2IjoiMyIsImVpIjoiVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UTgiLCJxYyI6IkNoWnFZWEprYVdGdVkyVWdjMmxrWlNCbFptWmxZM1J6RUFBWUFYM2l1RGdfIiwicXVlc3Rpb24iOiJJcyBKYXJkaWFuY2UgYSBoaWdoIHJpc2sgbWVkaWNhdGlvbj8iLCJsayI6IkdpTnBjeUJxWVhKa2FXRnVZMlVnWVNCb2FXZG9JSEpwYzJzZ2JXVmthV05oZEdsdmJnIiwiYnMiOiJjNDNPc1E3Q01Bd0VVTEZtWXM1azBaWVJVSC1nTXlERXlHd2xibU5LRXhSSDVQZXBrRkFacUdEMjg5MnBzNm91RGhPa0FQZ0liQ0U3dmhFazdObDNjTUJvR2IyaHBsN3JNc19ENnhzcW83YXZRSXpqMFJIY1l4QkFiOEVFTHhEYUw5RTd2Y25fdkV3bFIxVjhsRVNpa1E1RDhDQnNDYWh0eVNScDZsS3Y4ay1tVHFyY3k3UUhFQngzRGlKTER3TlpOcGc0LUthdWRNRXlqWmh4eThVVCIsImlkIjoiZmNfVmk4YWE1bWlKb3ZuNU5vUHI3V3g4UThfNSJ9"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Common side effects of Jardiance (empagliflozin) include [Highlight start] urinary tract infections and yeast infections [Highlight end] , while serious risks include ketoacidosis, dehydration, kidney problems, and rare but severe genital infections.",
+        "snippet_links": [
+          {
+            "text": "Jardiance",
+            "link": "https://www.google.com/url?sa=i&source=web&url=CAESfAHEIkXXu9wojxxrVG5ROzC1VqOrQqlid1XM-WSSWhN9xKI4KST9WBkBuTgGsNMwzW4LGym17Y2NruG2cvMCIVpOzcOCMCDUV-su4sTEZThYs6A9x7-Z2TspouWZs7z2ngyIoSnaaiw1XreCRmFtid_Ht0_7yOCqM2bIdQs&uoh=2&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Qy_kOeggIAggACAEQAw&opi=89978449&cd&psig=AOvVaw35w3IOIc5KKNlHZlPDCnql&ust=1796964566741000"
+          }
+        ],
+        "snippet_highlighted_words": [
+          "[Highlight start] urinary tract infections and yeast infections [Highlight end]"
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Common Side Effects"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Urinary tract infections (UTIs): Pain or burning when urinating, frequent urges, or cloudy urine."
+          },
+          {
+            "snippet": "Genital yeast infections: Itching, redness, or unusual discharge in men or women."
+          },
+          {
+            "snippet": "Increased urination and thirst: Happens because the medication helps your body flush out extra sugar through urine."
+          },
+          {
+            "snippet": "Upper respiratory symptoms: Stuffy or runny nose and sore throat can occur in some people."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Serious Side Effects (Get Medical Help Promptly)"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Ketoacidosis: A dangerous buildup of acids in the blood, which can happen even if blood sugar isn't very high. Watch for nausea, vomiting, stomach pain, trouble breathing, or unusual fatigue."
+          },
+          {
+            "snippet": "Dehydration and low blood pressure: Dizziness, lightheadedness, or fainting, especially when standing up\u2014more likely if you take water pills (diuretics) or are older."
+          },
+          {
+            "snippet": "Kidney injury: Sudden drops in kidney function, sometimes linked to dehydration."
+          },
+          {
+            "snippet": "Fournier\u2019s gangrene: A rare but serious bacterial infection around the genitals or perineum. Seek urgent care for pain, tenderness, redness, or swelling in that area along with fever or feeling unwell."
+          },
+          {
+            "snippet": "Low blood sugar (hypoglycemia): More likely if Jardiance is combined with insulin or sulfonylureas. Signs include shakiness, sweating, confusion, and fast heartbeat."
+          },
+          {
+            "snippet": "Severe allergic reactions: Swelling of the face, lips, tongue, or throat, or trouble breathing."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Talk with your doctor or pharmacist before stopping Jardiance or changing your dose, and let a doctor know right away if you develop any severe symptoms."
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Possible Side Effects | Jardiance\u00ae (empagliflozin) tablets",
+      "link": "https://patient.boehringer-ingelheim.com/us/products/jardiance/taking-jardiance/side-effects",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESlwEBxCJF1y_NScvaTlO_wZUaGqoo66pXH35ERubL-l3ICLZs46-g1n8WLzKBTOfTP9PCFQgRWYCGbu-zWk1Yq65aEfoCvFDK0ktbiey3n7GdBBotVBQa7xw8-K7NjuEfHfGZRrXer0G9ZipMC3ZV5XXa5w93DmRS6vdUx2OdyZIN-_jWhepdFC7lA-EiAG17J7h-7cI2n_nz&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw2b3ot4UD4UywVOKELVNUPv",
+      "displayed_link": "https://patient.boehringer-ingelheim.com \u203a jardiance \u203a s...",
+      "thumbnail": "https://serpapi.com/searches/6b1a2f562c7c69070a03aa12/images/EAjjbm7Mr_iKccjDvrIVKzdaS8JaJz2eDIZP4JD5Pfw.jpg",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png",
+      "snippet": "The most common side effects of JARDIANCE include urinary tract infections and yeast infections in females. These are not all the possible side effects of ...",
+      "snippet_highlighted_words": [
+        "urinary tract infections and yeast infections in females"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects of JARDIANCE include urinary tract infections and yeast infections in females. These are not all the possible side effects of ...",
+          "source_info_link": "https://patient.boehringer-ingelheim.com/us/products/jardiance/taking-jardiance/side-effects",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CtoBL2dvdG8_dXJsPUNBRVNsd0VCeENKRjE3dmVNbDh2d0FTZ0xoT0ZOVWwzTktBS1hfYmRkQkJJbmhoaHhqWHNUNEhxVGZDSUpSb3JPM0lxdnAtSGFSamNqUmN6MWNxaTd1dWM2RVRDN3F2d0tUUklXQzB4N201U3Q5blpXSUgzQll5ai1BYk1sTWxva1pHZW01RWthZVBNQ3EtYWlmTWxyaGFaXzh3anE1QXRPMWpDUndLcXJpM20wLW9lb3hQdEhBQ0VqQnMyV25OLWd6Q0JKTl81M2RtOE0yM2sSBBoCCAAa8wQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDNBAgAEAAYACAAKiYKCWphcmRpYW5jZRV4lhJBGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFZMEo0AaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVkwSjQBoGZWZmZWN0GgtzaWRlZWZmZWN0czLaAS9nb3RvP3VybD1DQUVTbHdFQnhDSkYxN3ZlTWw4dndBU2dMaE9GTlVsM05LQUtYX2JkZEJCSW5oaGh4alhzVDRIcVRmQ0lKUm9yTzNJcXZwLUhhUmpjalJjejFjcWk3dXVjNkVUQzdxdndLVFJJV0MweDdtNVN0OW5aV0lIM0JZeWotQWJNbE1sb2taR2VtNUVrYWVQTUNxLWFpZk1scmhhWl84d2pxNUF0TzFqQ1J3S3FyaTNtMC1vZW94UHRIQUNFakJzMlduTi1nekNCSk5fNTNkbThNMjNrOklQb3NzaWJsZSA8Yj5TaWRlIEVmZmVjdHM8L2I-IHwgPGI-SmFyZGlhbmNlPC9iPsKuIChlbXBhZ2xpZmxvemluKSB0YWJsZXRzQqoBVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBvZiBKQVJESUFOQ0UgaW5jbHVkZSA8Yj51cmluYXJ5IHRyYWN0IGluZmVjdGlvbnMgYW5kIHllYXN0IGluZmVjdGlvbnMgaW4gZmVtYWxlczwvYj4uIFRoZXNlIGFyZSBub3QgYWxsIHRoZSBwb3NzaWJsZSBzaWRlIGVmZmVjdHMgb2YmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CtoBL2dvdG8_dXJsPUNBRVNsd0VCeENKRjE3dmVNbDh2d0FTZ0xoT0ZOVWwzTktBS1hfYmRkQkJJbmhoaHhqWHNUNEhxVGZDSUpSb3JPM0lxdnAtSGFSamNqUmN6MWNxaTd1dWM2RVRDN3F2d0tUUklXQzB4N201U3Q5blpXSUgzQll5ai1BYk1sTWxva1pHZW01RWthZVBNQ3EtYWlmTWxyaGFaXzh3anE1QXRPMWpDUndLcXJpM20wLW9lb3hQdEhBQ0VqQnMyV25OLWd6Q0JKTl81M2RtOE0yM2sSBBoCCAAa8wQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDNBAgAEAAYACAAKiYKCWphcmRpYW5jZRV4lhJBGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFZMEo0AaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVkwSjQBoGZWZmZWN0GgtzaWRlZWZmZWN0czLaAS9nb3RvP3VybD1DQUVTbHdFQnhDSkYxN3ZlTWw4dndBU2dMaE9GTlVsM05LQUtYX2JkZEJCSW5oaGh4alhzVDRIcVRmQ0lKUm9yTzNJcXZwLUhhUmpjalJjejFjcWk3dXVjNkVUQzdxdndLVFJJV0MweDdtNVN0OW5aV0lIM0JZeWotQWJNbE1sb2taR2VtNUVrYWVQTUNxLWFpZk1scmhhWl84d2pxNUF0TzFqQ1J3S3FyaTNtMC1vZW94UHRIQUNFakJzMlduTi1nekNCSk5fNTNkbThNMjNrOklQb3NzaWJsZSA8Yj5TaWRlIEVmZmVjdHM8L2I-IHwgPGI-SmFyZGlhbmNlPC9iPsKuIChlbXBhZ2xpZmxvemluKSB0YWJsZXRzQqoBVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBvZiBKQVJESUFOQ0UgaW5jbHVkZSA8Yj51cmluYXJ5IHRyYWN0IGluZmVjdGlvbnMgYW5kIHllYXN0IGluZmVjdGlvbnMgaW4gZmVtYWxlczwvYj4uIFRoZXNlIGFyZSBub3QgYWxsIHRoZSBwb3NzaWJsZSBzaWRlIGVmZmVjdHMgb2YmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Boehringer Ingelheim",
+      "read_more_link": "https://www.google.com/goto?url=CAES8QEBxCJF12lhFA5Y2c17Qs3N2HUimTuIpDLE_Ra_RqNxvGCm_PLXq1oOtoY5csvmIWC4DWn02D8UtdnsmfdmKejn6_POWhaMHnSvvVVTZmvs5S_xFOvadgWM28nF1C0c0ABLAZFcE9SrqLusKFTG539fSe20FDmxxweyOxQmdMpxT-AfDnixX1zprnf3CU2Vi5JRJJsLawz-oa6NihEZ3hPFPbtAlZvAFZCRGWwF7PvaLwSvWD6dpTyaHbqOcarIuUYSUKJiOdoPgTR9E9Ll-OFlL4qozLpQWmHJK4f1bed9T_ort6WjQVpKTC-9enChhTEE&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 2,
+      "title": "Empagliflozin (oral route) - Side effects & dosage",
+      "link": "https://www.mayoclinic.org/drugs-supplements/empagliflozin-oral-route/description/drg-20113010",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESmQEBxCJF1xFtA8_WIWYITBBGaxqYLts50MgTENgTm7bET6PrWcbE50POxcr5TXOy22KJ_FHruAFfFDU9snJ486-m32ZbVE94LqLj3fxNeE8bw4xpiUqUnaYLAGRGL2ECbLSaedD2vt2MXMJzPPOAXjKKYu7oDjib6nfcgO6HKeW5cpcOjn7AE5D2iNDf4_v-Ksm10TwmLmB26f4&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw3rK5HoY3w56Rw5HkJmIMVQ",
+      "displayed_link": "https://www.mayoclinic.org \u203a drg-20113010",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png",
+      "date": "Jun 1, 2026",
+      "snippet": "Dry mouth \u00b7 fever \u00b7 flushed, dry skin \u00b7 fruit-like breath odor \u00b7 increased thirst \u00b7 itching, skin rash \u00b7 large, hive-like swelling on the face, ...",
+      "snippet_highlighted_words": [
+        "Dry mouth"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Dry mouth \u00b7 fever \u00b7 flushed, dry skin \u00b7 fruit-like breath odor \u00b7 increased thirst \u00b7 itching, skin rash \u00b7 large, hive-like swelling on the face, ...",
+          "source_info_link": "https://www.mayoclinic.org/drugs-supplements/empagliflozin-oral-route/description/drg-20113010",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ct0BL2dvdG8_dXJsPUNBRVNtUUVCeENKRjF4N3p4VEFaeG5fOThSZ0NIVW9SdnpXYlIxWkhaMnYyTmUtVGtzY2ZxZUk1ZTNkdmhHZjlmUkJHaUZfc2ZULVhoQ0t2cGl6MHktTGtUY2d6U3RJZXU3dW1KdWoyenpNdUNKV1NmeW8wcHN4UEFKc2pWMDhZUmNGX3cxUU03QjluZlc2b3VjY3Npank5bXlZZDZISXF3cGZWd2FqWTVJUjhsQ2NzZGhFTm53S25BYW5lOWJOYkdzeFdHWldwTXJ5OWlITVZDTnMSBBoCCAAalwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDxBAgAEAAYACAAKiYKCWphcmRpYW5jZRVW0ok-GgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFc-PREAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVmuNHQBoGZWZmZWN0GgtzaWRlZWZmZWN0czLdAS9nb3RvP3VybD1DQUVTbVFFQnhDSkYxeDd6eFRBWnhuXzk4UmdDSFVvUnZ6V2JSMVpIWjJ2Mk5lLVRrc2NmcWVJNWUzZHZoR2Y5ZlJCR2lGX3NmVC1YaENLdnBpejB5LUxrVGNnelN0SWV1N3VtSnVqMnp6TXVDSldTZnlvMHBzeFBBSnNqVjA4WVJjRl93MVFNN0I5bmZXNm91Y2NzaWp5OW15WWQ2SElxd3BmVndhalk1SVI4bENjc2RoRU5ud0tuQWFuZTliTmJHc3hXR1pXcE1yeTlpSE1WQ05zOktFbXBhZ2xpZmxvemluIChvcmFsIHJvdXRlKSAtIDxiPlNpZGUgZWZmZWN0czwvYj4gJmFtcDsgZG9zYWdlIC0gTWF5byBDbGluaWNCyQE8Yj5EcnkgbW91dGg8L2I-ICZtaWRkb3Q7IGZldmVyICZtaWRkb3Q7IGZsdXNoZWQsIGRyeSBza2luICZtaWRkb3Q7IGZydWl0LWxpa2UgYnJlYXRoIG9kb3IgJm1pZGRvdDsgaW5jcmVhc2VkIHRoaXJzdCAmbWlkZG90OyBpdGNoaW5nLCBza2luIHJhc2ggJm1pZGRvdDsgbGFyZ2UsIGhpdmUtbGlrZSBzd2VsbGluZyBvbiB0aGUgZmFjZSwmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ct0BL2dvdG8_dXJsPUNBRVNtUUVCeENKRjF4N3p4VEFaeG5fOThSZ0NIVW9SdnpXYlIxWkhaMnYyTmUtVGtzY2ZxZUk1ZTNkdmhHZjlmUkJHaUZfc2ZULVhoQ0t2cGl6MHktTGtUY2d6U3RJZXU3dW1KdWoyenpNdUNKV1NmeW8wcHN4UEFKc2pWMDhZUmNGX3cxUU03QjluZlc2b3VjY3Npank5bXlZZDZISXF3cGZWd2FqWTVJUjhsQ2NzZGhFTm53S25BYW5lOWJOYkdzeFdHWldwTXJ5OWlITVZDTnMSBBoCCAAalwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDxBAgAEAAYACAAKiYKCWphcmRpYW5jZRVW0ok-GgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFc-PREAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVmuNHQBoGZWZmZWN0GgtzaWRlZWZmZWN0czLdAS9nb3RvP3VybD1DQUVTbVFFQnhDSkYxeDd6eFRBWnhuXzk4UmdDSFVvUnZ6V2JSMVpIWjJ2Mk5lLVRrc2NmcWVJNWUzZHZoR2Y5ZlJCR2lGX3NmVC1YaENLdnBpejB5LUxrVGNnelN0SWV1N3VtSnVqMnp6TXVDSldTZnlvMHBzeFBBSnNqVjA4WVJjRl93MVFNN0I5bmZXNm91Y2NzaWp5OW15WWQ2SElxd3BmVndhalk1SVI4bENjc2RoRU5ud0tuQWFuZTliTmJHc3hXR1pXcE1yeTlpSE1WQ05zOktFbXBhZ2xpZmxvemluIChvcmFsIHJvdXRlKSAtIDxiPlNpZGUgZWZmZWN0czwvYj4gJmFtcDsgZG9zYWdlIC0gTWF5byBDbGluaWNCyQE8Yj5EcnkgbW91dGg8L2I-ICZtaWRkb3Q7IGZldmVyICZtaWRkb3Q7IGZsdXNoZWQsIGRyeSBza2luICZtaWRkb3Q7IGZydWl0LWxpa2UgYnJlYXRoIG9kb3IgJm1pZGRvdDsgaW5jcmVhc2VkIHRoaXJzdCAmbWlkZG90OyBpdGNoaW5nLCBza2luIHJhc2ggJm1pZGRvdDsgbGFyZ2UsIGhpdmUtbGlrZSBzd2VsbGluZyBvbiB0aGUgZmFjZSwmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Mayo Clinic",
+      "read_more_link": "https://www.google.com/goto?url=CAESjQMBxCJF14EGIKJ3sfWFIAVf88G0Zezbi68QOBY-7ViG7ZojUXKGW8erHuPS8qN4iKjWDxA2cjY0vg9FQh1DX9IpQXjcvMpiY9y6Zh4I0mtfp4etP58Rpv-4DHgyVxKsmqPj-b-MvYdVPI-3mYHC5hYMdXv2eIQU-JeGcIK-hJEXsdPSt1w1ib-w6wfpGGUBDS9WuGA9tEskJnN8svbF6Q3GN-Ltos16B_CH585cyzW0ZKIDT4vgER2JgufRRI5kmo73wk62FW3ET6yGPjFOxRe02QonUfP-EvIlz7khhW66FbJA6wT98NTKbECX-ap3Bb93GR3a2b2qTV3TMOLe4mzCVpRT2rLO3V6CuoUJd4iwC3ZruE6zzRGRD5h__9mDF9LeokyTahq-PMeXdPC65Rzw-TNM2AL4B32ShvALafyYH0vnR_uiceovrRvKqRH2PbVB6dZQogiQXeZMkfWCujPuo-_GsY43fwiZaWuYTogbmnBKzN0q0xlEBNillyHpTfdGQItXfEPHeXimBT2s&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 3,
+      "title": "JARDIANCE can cause serious side effects, including",
+      "link": "https://www.google.com/goto?url=CAESnAEBxCJF10FZsHFhn8b8UGwHosWSUTDcJQVRZRy_-2ijOSoPkbDSARuiNlBCXQCai_8i_3bbqlsG30CfgMdn-MdSJXvwZsPm1VOv2t-TGwyTEutsHgQPpxj_Ab7RDh9z95tcz1q1YbixQHVkJIaG7W-h6645ZjCjpexQEVVKgvXKr8TpLFyXzYtnYXE14_bx0Iz6C392gagwXuR1Nx8",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESnAEBxCJF19ZUoLhRoqLAEt6zD7GilZMTA0c2DeEB-W0gwz7NvbMJ1Waz2W4kBgpMC18JsUW2_CH49Z1jWBDGGTgieCFD1uRJaodzTkj35CNV9GsRP_NE5f15ETMYD17RlaJrAbK8M1kC2pwqdsSl_Z97bRjdSiS-8MDgFNbp_tfWr4LOb0HeUGjcz71c4Un60MXWUwADU9FZRmxmhXM&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw3RsTTuBYBxhNjxSLpeRIhF",
+      "displayed_link": "https://www.dailymed.nlm.nih.gov \u203a medguide",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png",
+      "snippet": "JARDIANCE can cause some people to become dehydrated (the loss of body water and salt). Dehydration may cause you to feel dizzy, faint, light-headed, or weak, ...",
+      "snippet_highlighted_words": [
+        "JARDIANCE can cause some people to become dehydrated"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "JARDIANCE can cause some people to become dehydrated (the loss of body water and salt). Dehydration may cause you to feel dizzy, faint, light-headed, or weak, ...",
+          "source_info_link": "https://www.google.com/goto?url=CAESnAEBxCJF10FZsHFhn8b8UGwHosWSUTDcJQVRZRy_-2ijOSoPkbDSARuiNlBCXQCai_8i_3bbqlsG30CfgMdn-MdSJXvwZsPm1VOv2t-TGwyTEutsHgQPpxj_Ab7RDh9z95tcz1q1YbixQHVkJIaG7W-h6645ZjCjpexQEVVKgvXKr8TpLFyXzYtnYXE14_bx0Iz6C392gagwXuR1Nx8",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAt1BMVEX_____-_X_79P-3qT-1oz-04j4pFD6tnf817X_9OH-0X3-ymX-y2n-zG3-zXH-yWv4kyT3jBT3igD3iAD4mTL96NT_9uf-y2v-4av_6sf7yZz948v83L7806v-7Nr_-O3_8dn-0Hr3lCf-5br4nD3-2Zb5sm3-5Lb4ok75ql_7xZL6vH37yZX5vofSbmj25ubv0M7ZiYbdlZLns7HVeXbqwb_8z6TiqKXempfRZGD5rFj78fDUdG-TV7drAAABCUlEQVR4Ac3LRWLDQAAEwRXzihnNthjN_39XLArTLelrzYA_C0ExvI8ghygaeTGG5XhegIIgSrKi9mn6bIZgQsu2CAhFSXFcz6cem2BCnGfDiDXhgC54FGgKOZrBmRHDC3DGPk9Rx6vNLQA-2AsiS9UHfSueCHn4FsFadWZkPqA2YcRB1HyHgax6YAgKm8U73CoSMqLNjTQjom8V1QdTO16YUd4fDmtZVWPwXLSBfB-nqH3ywQOvCyO0z-tzDfDLkiQGceClbhxmeVFWVd20bTfhFhz9JKUp1yW9_FS3-ak7g8uMSHzdknHiIcmtbuv6Xpbn24xO5vkgSOnMp29dWXSnuqnrAvzDngDz2B83wuLGUAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CuEBL2dvdG8_dXJsPUNBRVNuQUVCeENKRjEwRlpzSEZobjhiOFVHd0hvc1dTVVREY0pRVlJaUnlfLTJpak9Tb1BrYkRTQVJ1aU5sQkNYUUNhaV84aV8zYmJxbHNHMzBDZmdNZG4tTWRTSlh2d1pzUG0xVk92MnQtVEd3eVRFdXRzSGdRUHB4al9BYjdSRGg5ejk1dGN6MXExWWJpeFFIVmtKSWFHN1ctaDY2NDVaakNqcGV4UUVWVktndlhLcjhUcExGeVh6WXRuWVhFMTRfYngwSXo2QzM5MmdhZ3dYdVIxTng4EgQaAggAGvQEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNAECAAQABgAIAAqJgoJamFyZGlhbmNlFbSAmUAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVXP2uPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxVc_a4_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMuEBL2dvdG8_dXJsPUNBRVNuQUVCeENKRjEwRlpzSEZobjhiOFVHd0hvc1dTVVREY0pRVlJaUnlfLTJpak9Tb1BrYkRTQVJ1aU5sQkNYUUNhaV84aV8zYmJxbHNHMzBDZmdNZG4tTWRTSlh2d1pzUG0xVk92MnQtVEd3eVRFdXRzSGdRUHB4al9BYjdSRGg5ejk1dGN6MXExWWJpeFFIVmtKSWFHN1ctaDY2NDVaakNqcGV4UUVWVktndlhLcjhUcExGeVh6WXRuWVhFMTRfYngwSXo2QzM5MmdhZ3dYdVIxTng4OkE8Yj5KQVJESUFOQ0U8L2I-IGNhbiBjYXVzZSBzZXJpb3VzIDxiPnNpZGUgZWZmZWN0czwvYj4sIGluY2x1ZGluZ0KuATxiPkpBUkRJQU5DRSBjYW4gY2F1c2Ugc29tZSBwZW9wbGUgdG8gYmVjb21lIGRlaHlkcmF0ZWQ8L2I-ICh0aGUgbG9zcyBvZiBib2R5IHdhdGVyIGFuZCBzYWx0KS4gRGVoeWRyYXRpb24gbWF5IGNhdXNlIHlvdSB0byBmZWVsIGRpenp5LCBmYWludCwgbGlnaHQtaGVhZGVkLCBvciB3ZWFrLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CuEBL2dvdG8_dXJsPUNBRVNuQUVCeENKRjEwRlpzSEZobjhiOFVHd0hvc1dTVVREY0pRVlJaUnlfLTJpak9Tb1BrYkRTQVJ1aU5sQkNYUUNhaV84aV8zYmJxbHNHMzBDZmdNZG4tTWRTSlh2d1pzUG0xVk92MnQtVEd3eVRFdXRzSGdRUHB4al9BYjdSRGg5ejk1dGN6MXExWWJpeFFIVmtKSWFHN1ctaDY2NDVaakNqcGV4UUVWVktndlhLcjhUcExGeVh6WXRuWVhFMTRfYngwSXo2QzM5MmdhZ3dYdVIxTng4EgQaAggAGvQEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNAECAAQABgAIAAqJgoJamFyZGlhbmNlFbSAmUAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVXP2uPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxVc_a4_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMuEBL2dvdG8_dXJsPUNBRVNuQUVCeENKRjEwRlpzSEZobjhiOFVHd0hvc1dTVVREY0pRVlJaUnlfLTJpak9Tb1BrYkRTQVJ1aU5sQkNYUUNhaV84aV8zYmJxbHNHMzBDZmdNZG4tTWRTSlh2d1pzUG0xVk92MnQtVEd3eVRFdXRzSGdRUHB4al9BYjdSRGg5ejk1dGN6MXExWWJpeFFIVmtKSWFHN1ctaDY2NDVaakNqcGV4UUVWVktndlhLcjhUcExGeVh6WXRuWVhFMTRfYngwSXo2QzM5MmdhZ3dYdVIxTng4OkE8Yj5KQVJESUFOQ0U8L2I-IGNhbiBjYXVzZSBzZXJpb3VzIDxiPnNpZGUgZWZmZWN0czwvYj4sIGluY2x1ZGluZ0KuATxiPkpBUkRJQU5DRSBjYW4gY2F1c2Ugc29tZSBwZW9wbGUgdG8gYmVjb21lIGRlaHlkcmF0ZWQ8L2I-ICh0aGUgbG9zcyBvZiBib2R5IHdhdGVyIGFuZCBzYWx0KS4gRGVoeWRyYXRpb24gbWF5IGNhdXNlIHlvdSB0byBmZWVsIGRpenp5LCBmYWludCwgbGlnaHQtaGVhZGVkLCBvciB3ZWFrLCZuYnNwOy4uLiICEAFIAFgAaAA",
+      "source": "National Institutes of Health (NIH) | (.gov)",
+      "read_more_link": "https://www.google.com/goto?url=CAES_QEBxCJF16VK1WAQr_Dmq8RezXK83crCEJPmsfszeBrKC0xY5Xpuw9WJyL7TO4ojSUlmUfapUH38MNH3scPamYqGky64HLtDIfEOjDCVPi40xhNC-AZkxqp7qQLnk4E7N6prA5K6yXLMHEB0JksKPNh0Frpj-DvNHBeAsANO8GxzFZ2S1Pq4DB7xegaRZwcxVes_EM-LcEtJgc5HPzhevty5hbcdVtvIHmd1qEqcKm4Y1Aw6MyK4JC1eW6dhK94hlVTeHUCHniCJlDAUUTYrw-m0vfZFUPZ4gDgw4CYNT-qC3Kq2IFG8-OgvRp7Mkp79uTgJwZuyWogirOnh10rg&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 4,
+      "title": "10 Jardiance Side Effects: What You Need to Know",
+      "link": "https://www.google.com/goto?url=CAESswEBxCJF19eus6tQ4oZ6wimfDDqq91YZG8By_j-9s8ppJKgNku3cMdjvQQkz3eHtuXoz6RsqKRHYmAa5mhdfTMW3jsKQaFycs4HQqLWr5V-sNplKFmNkO9b6mWj_HdqUYGr4kBaLuf5Bmcpn7AZlFC--tso0bcgETLklqlovNCGLXcsXkpwEQCIzt-PjV4mEegJUybvxQEfK0UGXsiWch0opnq2LitlDARiKcciNjWBlN-2-GQ",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESswEBxCJF1y9u1MmmJ9qbVfwUmOOziZVI3u77k0u7clOX7VbSPLl-itMB1mN2br04dkYG0H63T_8FhlRHrrUbs9sY36pP-HjItinDU7mso3kIXncyZ3PRVF4Lu-T6I4Neal0qUhFLNhEThmAXbUhFnE0qWA04G0K5ZErgiXVN8-ouTec8Z3KycejQCbJ4SztnRe_52RF4-V-Tz2A5-E7PequlZwdEQw6vfQlK0p_yf3VAFmeWIA&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw2WIm-8KxN_Tzu7nAiRoqvK",
+      "displayed_link": "https://www.goodrx.com \u203a ... \u203a Drugs \u203a Jardiance",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png",
+      "snippet": "Key takeaways: Common Jardiance (empagliflozin) side effects include urinary tract infections (UTIs) and fungal (yeast) infections of the genitals.",
+      "snippet_highlighted_words": [
+        "urinary tract infections (UTIs"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Jardiance side effects list",
+            "link": "https://www.google.com/goto?url=CAESjgEBxCJF1-AZPtCQbsRhHu7c65iK5i2_TCvYLWvZZ7P37uYJ9uvt4v3KRzoG-0F3lIIElMQyNrUoCAr-z5PbbLeZDAJ6r9CeCGaBfATN1M_BbWJkv0js4iaCCLVqTYuwV7--D4s5N5nQ0-RGqSPXcyar3-aORthFuTcwJVjzxXRbAfo5e8uXTatj74Aogpkw&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+          },
+          {
+            "title": "UTIs",
+            "link": "https://www.google.com/goto?url=CAESdwHEIkXXt0iKxZsY6ssv8twXw31sp8YCObx48xcxbWjpBMhGoglwbl8kqhRv6g7MFGljPCVQH6JJ4Zpvr9jy7dlkQPJYeidTNpbTEAiCunVG8wSnAiIVzf-EdcxXLKMwVWL9BUGL_dddr5MWbGKrYoT-9sw01HJw&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+          },
+          {
+            "title": "Genital infections",
+            "link": "https://www.google.com/goto?url=CAEShQEBxCJF19HE1P6AvlelEEYtnw23dcrMqKcAiKGU3eWXVI2JeaI39wrP4bYOdSneGFs3hodASDd7XLBe0lWfew3ZhK50GuMmyNCZUpIqC8ol9loTgdcfaK7EV9n2yXfAEZxJtJIO564uq6pVr0rT67x936jrJ5_UCgRvlMxx34Hk4K6pjFiH&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+          },
+          {
+            "title": "Respiratory infections",
+            "link": "https://www.google.com/goto?url=CAESiQEBxCJF14iWFIeOu-2ohCc1sZxrqauBglDa1BRmmMFWBH-O4Cl4j4jaMMbfLc66okpouCTUUAc7d8DK07fc5EEUMAh-ZZySpWJ5thBpKansHHlbd2Z3qfzJsyD2H2CE2ZbcnryMdNCo1AHrbYKz6626lm0i5Gx6vVTIWPcg0JXXttVAXAfKrsnFvQ&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "Key takeaways: Common Jardiance (empagliflozin) side effects include urinary tract infections (UTIs) and fungal (yeast) infections of the genitals.",
+          "source_info_link": "https://www.google.com/goto?url=CAESswEBxCJF19eus6tQ4oZ6wimfDDqq91YZG8By_j-9s8ppJKgNku3cMdjvQQkz3eHtuXoz6RsqKRHYmAa5mhdfTMW3jsKQaFycs4HQqLWr5V-sNplKFmNkO9b6mWj_HdqUYGr4kBaLuf5Bmcpn7AZlFC--tso0bcgETLklqlovNCGLXcsXkpwEQCIzt-PjV4mEegJUybvxQEfK0UGXsiWch0opnq2LitlDARiKcciNjWBlN-2-GQ",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABNUlEQVR4Ae2XIWgDQRBFv6iujC8UKlLv6lVEVb33VBbqZe2JepfW15sSqrqZa110PNnZyX1YQmBJSI7sDYEMfJGIfU_czf1FnzHBtbZ4VUHoErXFMgmmFvCA2mO_uEmCVgVWBqnLcz34F65UMCNsT1IUTFBjYsBTCSyTBN-oMSpoCDgk1mKEU08UfBwhcI9TTxpC4CLAh8cEYx6wldseAo_bZ-QzR_sesAlfnx0H_pQC_UJGsSe4vfIWs8oC5cbk_i7g9QWYtOrYPHTKPxwEjGzwS-YlQDZUEL0EyKZAcBQIYLHwEiAbbDcsGEMLkEn2puWwaAwoMCOzaDu5cDQExTk-GUb_8JYX1gt_90mWb8ggC2c5KnjXORaHxP5xd-kD7gK-pVQwdq_lrhcT96vZ2VxO3a_na60_9oUHCv6SAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CoACL2dvdG8_dXJsPUNBRVNzd0VCeENKRjE5ZXVzNnRRNG9aNndpbWZERHFxOTFZWkc4Qnlfai05czhwcEpLZ05rdTNjTWRqdlFRa3ozZUh0dVhvejZSc3FLUkhZbUFhNW1oZGZUTVczanNLUWFGeWNzNEhRcUxXcjVWLXNOcGxLRm1Oa085YjZtV2pfSGRxVVlHcjRrQmFMdWY1Qm1jcG43QVpsRkMtLXRzbzBiY2dFVExrbHFsb3ZOQ0dMWGNzWGtwd0VRQ0l6dC1QalY0bUVlZ0pVeWJ2eFFFZkswVUdYc2lXY2gwb3BucTJMaXRsREFSaUtjY2lOaldCbE4tMi1HURIEGgIIABqoBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIIECAAQABgAIAAqJgoJamFyZGlhbmNlFQCnqUAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVq2GYQBoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxXUNZVAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMqgBL2dvdG8_dXJsPUNBRVNjZ0hFSWtYWFVyZ080WWE2ZXgzalVVNFowZkRqOGZaeDdlRHhYQk5TLTJrRzZpdGtLRmxEM2t5M0JUaGg1enhMVjhBSEFja1Z1bmxBUEJ5T2ZiZGpXdmFxTUZNRXdjRnJodlFCdUt3c3BVWXdSbWpWbk9fTlFqMWpfZXdYcTFSQ2hLalhKd1prTm1peW0yWUlOM3hES3hBdlNnOkAxMCA8Yj5KYXJkaWFuY2UgU2lkZSBFZmZlY3RzPC9iPjogV2hhdCBZb3UgTmVlZCB0byBLbm93IC0gR29vZFJ4QpoBS2V5IHRha2Vhd2F5czogQ29tbW9uIEphcmRpYW5jZSAoZW1wYWdsaWZsb3ppbikgc2lkZSBlZmZlY3RzIGluY2x1ZGUgPGI-dXJpbmFyeSB0cmFjdCBpbmZlY3Rpb25zIChVVElzPC9iPikgYW5kIGZ1bmdhbCAoeWVhc3QpIGluZmVjdGlvbnMgb2YgdGhlIGdlbml0YWxzLiICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CoACL2dvdG8_dXJsPUNBRVNzd0VCeENKRjE5ZXVzNnRRNG9aNndpbWZERHFxOTFZWkc4Qnlfai05czhwcEpLZ05rdTNjTWRqdlFRa3ozZUh0dVhvejZSc3FLUkhZbUFhNW1oZGZUTVczanNLUWFGeWNzNEhRcUxXcjVWLXNOcGxLRm1Oa085YjZtV2pfSGRxVVlHcjRrQmFMdWY1Qm1jcG43QVpsRkMtLXRzbzBiY2dFVExrbHFsb3ZOQ0dMWGNzWGtwd0VRQ0l6dC1QalY0bUVlZ0pVeWJ2eFFFZkswVUdYc2lXY2gwb3BucTJMaXRsREFSaUtjY2lOaldCbE4tMi1HURIEGgIIABqoBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIIECAAQABgAIAAqJgoJamFyZGlhbmNlFQCnqUAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVq2GYQBoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxXUNZVAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMqgBL2dvdG8_dXJsPUNBRVNjZ0hFSWtYWFVyZ080WWE2ZXgzalVVNFowZkRqOGZaeDdlRHhYQk5TLTJrRzZpdGtLRmxEM2t5M0JUaGg1enhMVjhBSEFja1Z1bmxBUEJ5T2ZiZGpXdmFxTUZNRXdjRnJodlFCdUt3c3BVWXdSbWpWbk9fTlFqMWpfZXdYcTFSQ2hLalhKd1prTm1peW0yWUlOM3hES3hBdlNnOkAxMCA8Yj5KYXJkaWFuY2UgU2lkZSBFZmZlY3RzPC9iPjogV2hhdCBZb3UgTmVlZCB0byBLbm93IC0gR29vZFJ4QpoBS2V5IHRha2Vhd2F5czogQ29tbW9uIEphcmRpYW5jZSAoZW1wYWdsaWZsb3ppbikgc2lkZSBlZmZlY3RzIGluY2x1ZGUgPGI-dXJpbmFyeSB0cmFjdCBpbmZlY3Rpb25zIChVVElzPC9iPikgYW5kIGZ1bmdhbCAoeWVhc3QpIGluZmVjdGlvbnMgb2YgdGhlIGdlbml0YWxzLiICEAFIAFgAaAA",
+      "source": "GoodRx",
+      "read_more_link": "https://www.google.com/goto?url=CAESgAIBxCJF12v1f8pj1eUN8_PEuWvAREqSehpkwGo7-cNqRUa1EgvhGRzizAKKhin5J_p1r6M_szbFEJB0gMoT6VWui2DMG2JqOsc0X7vM38yc2mbCaC203gxaLPXa87xmsU43PcXdMN5qe62chQvAVxssCFo4oy6eamrsmDypnQjONvoRdyKjA-vtItMpzddeMF5vwLe6mY7qYxQCDShNLL1O8MLwAInleuRmqWX6fIwSmORuwteiRNutG-tljh2nK3ubKkSYdCsrwUCV8Q8TekirOSpmlGQ_F_SMxFNAjvRSG5W0pV6hy7FIm70ytgjza_ySrYhWR0IQSq6yCa59_HG2&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 5,
+      "title": "Empagliflozin (Jardiance): Uses & Side Effects",
+      "link": "https://www.google.com/goto?url=CAESggEBxCJF196zVdhYNA7S-sLj64ix59AG4s0Zs30XCKvEB2mUMY0mE_kAkSgFqLSEWOqClL-tHIhZTnQfnHjoamBa6wCVtMgm27HaTv46-CbZuil_thGuKmBJi1eNucDgH1UmrbexvTxrmBUY1ThHjj3E3FXMuzYRWOZIze3dlhz7dt3E",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESggEBxCJF1y4Latv88S7N5joB3342pmXpZhGQXnWyNjiKs5i16bpP_WDtQ-XtljNQk_f7OFUSlvlHIgau4IGigLbngtBF7i-u3xwWHFk3NtMwRMyKFCznBDeeBySOi3L6zIMXyvNtvtQ-wiaJZu7Eah36vZUI4l0jZ85s6Kw6QzVl4Bd7&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw3tR0B6OoDZNoqUcUPNhMwc",
+      "displayed_link": "https://my.clevelandclinic.org \u203a health \u203a drugs \u203a 20359...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png",
+      "snippet": "What side effects may I notice from receiving this medication? \u00b7 Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat ...",
+      "snippet_highlighted_words": [
+        "Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What side effects may I notice from receiving this medication? \u00b7 Allergic reactions\u2014skin rash, itching, hives, swelling of the face, lips, tongue, or throat ...",
+          "source_info_link": "https://www.google.com/goto?url=CAESggEBxCJF196zVdhYNA7S-sLj64ix59AG4s0Zs30XCKvEB2mUMY0mE_kAkSgFqLSEWOqClL-tHIhZTnQfnHjoamBa6wCVtMgm27HaTv46-CbZuil_thGuKmBJi1eNucDgH1UmrbexvTxrmBUY1ThHjj3E3FXMuzYRWOZIze3dlhz7dt3E",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjE5NnpWZGhZTkE3Uy1zTGo2NGl4NTlBRzRzMFpzMzBYQ0t2RUIybVVNWTBtRV9rQWtTZ0ZxTFNFV09xQ2xMLXRISWhaVG5RZm5Iam9hbUJhNndDVnRNZ20yN0hhVHY0Ni1DYlp1aWxfdGhHdUttQkppMWVOdWNEZ0gxVW1yYmV4dlR4cm1CVVkxVGhIamozRTNGWE11ellSV09aSXplM2RsaHo3ZHQzRRIEGgIIABrZBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLMECAAQABgAIAAqJgoJamFyZGlhbmNlFXSyVkAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVJd9LQBoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxUl30tAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjE5NnpWZGhZTkE3Uy1zTGo2NGl4NTlBRzRzMFpzMzBYQ0t2RUIybVVNWTBtRV9rQWtTZ0ZxTFNFV09xQ2xMLXRISWhaVG5RZm5Iam9hbUJhNndDVnRNZ20yN0hhVHY0Ni1DYlp1aWxfdGhHdUttQkppMWVOdWNEZ0gxVW1yYmV4dlR4cm1CVVkxVGhIamozRTNGWE11ellSV09aSXplM2RsaHo3ZHQzRTpARW1wYWdsaWZsb3ppbiAoPGI-SmFyZGlhbmNlPC9iPik6IFVzZXMgJmFtcDsgPGI-U2lkZSBFZmZlY3RzPC9iPkK1AVdoYXQgc2lkZSBlZmZlY3RzIG1heSBJIG5vdGljZSBmcm9tIHJlY2VpdmluZyB0aGlzIG1lZGljYXRpb24_ICZtaWRkb3Q7IDxiPkFsbGVyZ2ljIHJlYWN0aW9uc-KAlHNraW4gcmFzaCwgaXRjaGluZywgaGl2ZXMsIHN3ZWxsaW5nIG9mIHRoZSBmYWNlLCBsaXBzLCB0b25ndWUsIG9yIHRocm9hdDwvYj4mbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjE5NnpWZGhZTkE3Uy1zTGo2NGl4NTlBRzRzMFpzMzBYQ0t2RUIybVVNWTBtRV9rQWtTZ0ZxTFNFV09xQ2xMLXRISWhaVG5RZm5Iam9hbUJhNndDVnRNZ20yN0hhVHY0Ni1DYlp1aWxfdGhHdUttQkppMWVOdWNEZ0gxVW1yYmV4dlR4cm1CVVkxVGhIamozRTNGWE11ellSV09aSXplM2RsaHo3ZHQzRRIEGgIIABrZBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLMECAAQABgAIAAqJgoJamFyZGlhbmNlFXSyVkAaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVJd9LQBoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxUl30tAGgZlZmZlY3QaC3NpZGVlZmZlY3RzMr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjE5NnpWZGhZTkE3Uy1zTGo2NGl4NTlBRzRzMFpzMzBYQ0t2RUIybVVNWTBtRV9rQWtTZ0ZxTFNFV09xQ2xMLXRISWhaVG5RZm5Iam9hbUJhNndDVnRNZ20yN0hhVHY0Ni1DYlp1aWxfdGhHdUttQkppMWVOdWNEZ0gxVW1yYmV4dlR4cm1CVVkxVGhIamozRTNGWE11ellSV09aSXplM2RsaHo3ZHQzRTpARW1wYWdsaWZsb3ppbiAoPGI-SmFyZGlhbmNlPC9iPik6IFVzZXMgJmFtcDsgPGI-U2lkZSBFZmZlY3RzPC9iPkK1AVdoYXQgc2lkZSBlZmZlY3RzIG1heSBJIG5vdGljZSBmcm9tIHJlY2VpdmluZyB0aGlzIG1lZGljYXRpb24_ICZtaWRkb3Q7IDxiPkFsbGVyZ2ljIHJlYWN0aW9uc-KAlHNraW4gcmFzaCwgaXRjaGluZywgaGl2ZXMsIHN3ZWxsaW5nIG9mIHRoZSBmYWNlLCBsaXBzLCB0b25ndWUsIG9yIHRocm9hdDwvYj4mbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Cleveland Clinic",
+      "read_more_link": "https://www.google.com/goto?url=CAES0QIBxCJF172SpmjiZI0zg_dVbbtVQ1zsCtsfYRA2ShTAoJBDBK5hBt9WdgdOqR_41PqAVFstHuGQGqDbVfMWRMLjl8m-2kcLgUmLqJtR4D7eIea7O0LQtoVJM7PsXWlnbiNhKhkj0QMyGDiaENqzyPW2pEEq7xAEoxiMmNCku7qnSqiVg2Qf7jp_aKSb2qybYIG_p7x8dqhkuAOsc1TnBebldV21_p0KXbG9D2gVaZWn4tlxq-Nmm_-JyVemzbfw1fUUJRVTu9w7z1xKnZ-q11kzk0R6Rmc-3AQTTqBKSy5iJPnifTwpa4U6eh-6cmXXmIvUpMLR7lhzIQxADZ_LcfBykxUl8qsoXzPVwqGki5xAok-RQ35UyIE1sZ3AQh6pi3TkXvFeK6AYryxoamT6uwJEXpxE-LNm0MG-GLh2kU6DkEp2BMGWGw6bHryNShs6cg1h&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 6,
+      "title": "Jardiance's Side Effects: What to Know",
+      "link": "https://www.google.com/goto?url=CAESegHEIkXX1YmgYd4QKVvkiEmXF1ZFAgK5bR8licYd2ZbCwyKUW0dBnKK99yUdVmvs-39N7dj0MjZz2AYql3OIY-7iLYjcbS4eVKxEjytr_BBRqZ__y-ySnTg8YAHpWmc6Y5gAn1c5rcijFTBIKxkEsf3JvcjF20azwldD",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESegHEIkXX3y2qD9EaZ2gvnqdA4T33TQ7s3wYrYs4Xsr9kFH-lZBUZusEWb70PySHRdP2Oz711-NBn2gtrGJD7WGryh-H9SyiN4LGZbyT01C0UdHMHXJ6NH_ZwfgXs89au_nj_6c6BMLeq8GlEGzpJNnFZh6Lsb3pJq6Ze&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw1-GJSqHLZA8cu2tjlKDbYl",
+      "displayed_link": "https://resources.healthgrades.com \u203a jardiance-side-effects",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEUAAAACAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAup8dkwAAAAAEXRSTlMAUJ-_jzDP_xBAgCDvYN-vcA83FIUAAAC2SURBVHgBvZBHEsMwDMRWle7S_1-bcFZKJa-GuwFeiJsIMaWUi6dLFZIXDNZt52RQf8ikjuIUufQZRTaA87Ogf0IviV8fxfCZ_ljR5LtYN33E4QuQxODDM_C9GXRgpd9XIP_5E0BRr1nGbvitlbAVYBNJev9iw1LHnnSHnfv4oKvXoFxygnwW5Cg6LQdmYXtpsAt67t0qLM_C9ywsbxTB87OIYXqvENez8D0L35NzepeeIv2NPABbGQ4oAvBLLgAAAABJRU5ErkJggg.png",
+      "date": "Apr 12, 2022",
+      "snippet": "Jardiance: Serious side effects \u00b7 headache \u00b7 irritability or confusion \u00b7 dizziness or sleepiness \u00b7 hunger \u00b7 jitteriness or shakiness \u00b7 sweating ...",
+      "snippet_highlighted_words": [
+        "headache"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Jardiance: Serious side effects \u00b7 headache \u00b7 irritability or confusion \u00b7 dizziness or sleepiness \u00b7 hunger \u00b7 jitteriness or shakiness \u00b7 sweating ...",
+          "source_info_link": "https://www.google.com/goto?url=CAESegHEIkXX1YmgYd4QKVvkiEmXF1ZFAgK5bR8licYd2ZbCwyKUW0dBnKK99yUdVmvs-39N7dj0MjZz2AYql3OIY-7iLYjcbS4eVKxEjytr_BBRqZ__y-ySnTg8YAHpWmc6Y5gAn1c5rcijFTBIKxkEsf3JvcjF20azwldD",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAM1BMVEUAAAACAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAuoCAup8dkwAAAAAEXRSTlMAUJ-_jzDP_xBAgCDvYN-vcA83FIUAAAC2SURBVHgBvZBHEsMwDMRWle7S_1-bcFZKJa-GuwFeiJsIMaWUi6dLFZIXDNZt52RQf8ikjuIUufQZRTaA87Ogf0IviV8fxfCZ_ljR5LtYN33E4QuQxODDM_C9GXRgpd9XIP_5E0BRr1nGbvitlbAVYBNJev9iw1LHnnSHnfv4oKvXoFxygnwW5Cg6LQdmYXtpsAt67t0qLM_C9ywsbxTB87OIYXqvENez8D0L35NzepeeIv2NPABbGQ4oAvBLLgAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWDFZbWdZZDRRS1Z2a2lFbVhGMVpGQWdLNWJSOGxpY1lkMlpiQ3d5S1VXMGRCbktLOTl5VWRWbXZzLTM5TjdkajBNalp6MkFZcWwzT0lZLTdpTFlqY2JTNGVWS3hFanl0cl9CQlJxWl9feS15U25UZzhZQUhwV21jNlk1Z0FuMWM1cmNpakZUQklLeGtFc2YzSnZjakYyMGF6d2xkRBIEGgIIABrQBBIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCsBAgAEAAYACAAKiYKCWphcmRpYW5jZRVfz7RAGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFe7AqUAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMV2DKoQBoGZWZmZWN0GgtzaWRlZWZmZWN0czKyAS9nb3RvP3VybD1DQUVTZWdIRUlrWFgxWW1nWWQ0UUtWdmtpRW1YRjFaRkFnSzViUjhsaWNZZDJaYkN3eUtVVzBkQm5LSzk5eVVkVm12cy0zOU43ZGowTWpaejJBWXFsM09JWS03aUxZamNiUzRlVkt4RWp5dHJfQkJScVpfX3kteVNuVGc4WUFIcFdtYzZZNWdBbjFjNXJjaWpGVEJJS3hrRXNmM0p2Y2pGMjBhendsZEQ6MTxiPkphcmRpYW5jZSYjMzk7cyBTaWRlIEVmZmVjdHM8L2I-OiBXaGF0IHRvIEtub3dCyQFKYXJkaWFuY2U6IFNlcmlvdXMgc2lkZSBlZmZlY3RzICZtaWRkb3Q7IDxiPmhlYWRhY2hlPC9iPiAmbWlkZG90OyBpcnJpdGFiaWxpdHkgb3IgY29uZnVzaW9uICZtaWRkb3Q7IGRpenppbmVzcyBvciBzbGVlcGluZXNzICZtaWRkb3Q7IGh1bmdlciAmbWlkZG90OyBqaXR0ZXJpbmVzcyBvciBzaGFraW5lc3MgJm1pZGRvdDsgc3dlYXRpbmcmbmJzcDsuLi4iAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWDFZbWdZZDRRS1Z2a2lFbVhGMVpGQWdLNWJSOGxpY1lkMlpiQ3d5S1VXMGRCbktLOTl5VWRWbXZzLTM5TjdkajBNalp6MkFZcWwzT0lZLTdpTFlqY2JTNGVWS3hFanl0cl9CQlJxWl9feS15U25UZzhZQUhwV21jNlk1Z0FuMWM1cmNpakZUQklLeGtFc2YzSnZjakYyMGF6d2xkRBIEGgIIABrQBBIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCsBAgAEAAYACAAKiYKCWphcmRpYW5jZRVfz7RAGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFe7AqUAaB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMV2DKoQBoGZWZmZWN0GgtzaWRlZWZmZWN0czKyAS9nb3RvP3VybD1DQUVTZWdIRUlrWFgxWW1nWWQ0UUtWdmtpRW1YRjFaRkFnSzViUjhsaWNZZDJaYkN3eUtVVzBkQm5LSzk5eVVkVm12cy0zOU43ZGowTWpaejJBWXFsM09JWS03aUxZamNiUzRlVkt4RWp5dHJfQkJScVpfX3kteVNuVGc4WUFIcFdtYzZZNWdBbjFjNXJjaWpGVEJJS3hrRXNmM0p2Y2pGMjBhendsZEQ6MTxiPkphcmRpYW5jZSYjMzk7cyBTaWRlIEVmZmVjdHM8L2I-OiBXaGF0IHRvIEtub3dCyQFKYXJkaWFuY2U6IFNlcmlvdXMgc2lkZSBlZmZlY3RzICZtaWRkb3Q7IDxiPmhlYWRhY2hlPC9iPiAmbWlkZG90OyBpcnJpdGFiaWxpdHkgb3IgY29uZnVzaW9uICZtaWRkb3Q7IGRpenppbmVzcyBvciBzbGVlcGluZXNzICZtaWRkb3Q7IGh1bmdlciAmbWlkZG90OyBqaXR0ZXJpbmVzcyBvciBzaGFraW5lc3MgJm1pZGRvdDsgc3dlYXRpbmcmbmJzcDsuLi4iAhABSABYAGgA",
+      "source": "Healthgrades Health Library",
+      "read_more_link": "https://www.google.com/goto?url=CAESuQIBxCJF1-UooR1x2HNc-rPD-tGSARUVxdr3HlOvtcwnGKZV9fx-2M1JvacejnJVLy8fp1C4ie91WCv77tNeuyoa0ZggvHuPxIFLbp_w0NQz6UxkbAyYUmc5CEOZIENLvWGUGwtQw03BVbo9k5t9YdKkYPLfiJJGk0nr8lGkXNs8jnUjaHS4vCdAuJ6k12jy5VcGAEJezFyamRaWhuaM8EvyOjHd1t2ek8ji4JTJZQiNq9a-7kq5J0Zyfg6UdbBlVkfdXb6QPLglgSE2aBKB-86ol9azOq4mxbw-8I8ZWA-fX6Jl4UN-qFwIgSPqwm_RMAzDg89hKA-TGj4ysOkk4QJzYvdgkjxGGaR4uuF6YgyFy3B7IQKkn0UhnARLSS6A6IhKmAPJ6ecz2axODKq1FPzyGzmb5rkayFUJ&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 7,
+      "title": "HF | CKD Medication | Jardiance\u00ae (empagliflozin) tablets",
+      "link": "https://www.google.com/goto?url=CAESegHEIkXXPyoOQKFupeMfGm__BBjYDUZ4AEhHCerSFu5WoOt3k-eiZMRNGn4yqaxDzXmfii3a9hLSZtdSx5v-xVQqiOP502JUfun2vw8-KbtcaTlZnju0E_86W2vA4VkoJ5lVVwKWr7pbkwcBYTCxfgPbYl2ljelOmlep",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESegHEIkXXIkMjnOe69s-YIA2yNzmunnlDfCnXHOLWyI_dLvcAVA1jpAlF7TNFWGWXHR5rsnSpuUp_kfSh4ELNvzPhOyaj1eyOzLVJU5Z82f_VWTrCKazWLKPTe3eORzOfpG_JhgRGqZgajuBvoeHfeDTgTQm5ag0QAcCN&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw3nRrZUr9KESlZgq2QED5RM",
+      "displayed_link": "https://patient.boehringer-ingelheim.com \u203a products \u203a j...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png",
+      "snippet": "The most common side effects of JARDIANCE include urinary tract infections and yeast infections in females. These are not all the possible side effects of ...",
+      "snippet_highlighted_words": [
+        "urinary tract infections and yeast infections in females"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects of JARDIANCE include urinary tract infections and yeast infections in females. These are not all the possible side effects of ...",
+          "source_info_link": "https://www.google.com/goto?url=CAESegHEIkXXPyoOQKFupeMfGm__BBjYDUZ4AEhHCerSFu5WoOt3k-eiZMRNGn4yqaxDzXmfii3a9hLSZtdSx5v-xVQqiOP502JUfun2vw8-KbtcaTlZnju0E_86W2vA4VkoJ5lVVwKWr7pbkwcBYTCxfgPbYl2ljelOmlep",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWFB5b09RS0Z1cGVNZkdtX19CQmpZRFVaNEFFaEhDZXJTRnU1V29PdDNrLWVpWk1STkduNHlxYXhEelhtZmlpM2E5aExTWnRkU3g1di14VlFxaU9QNTAySlVmdW4ydnc4LUtidGNhVGxabmp1MEVfODZXMnZBNFZrb0o1bFZWd0tXcjdwYmt3Y0JZVEN4ZmdQYllsMmxqZWxPbWxlcBIEGgIIABrIBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKIECAAQABgAIAAqJgoJamFyZGlhbmNlFbGXDUEaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVs_uBPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxWz-4E_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWFB5b09RS0Z1cGVNZkdtX19CQmpZRFVaNEFFaEhDZXJTRnU1V29PdDNrLWVpWk1STkduNHlxYXhEelhtZmlpM2E5aExTWnRkU3g1di14VlFxaU9QNTAySlVmdW4ydnc4LUtidGNhVGxabmp1MEVfODZXMnZBNFZrb0o1bFZWd0tXcjdwYmt3Y0JZVEN4ZmdQYllsMmxqZWxPbWxlcDpGVDJEIHwgSEYgfCBDS0QgTWVkaWNhdGlvbiB8IDxiPkphcmRpYW5jZTwvYj7CriAoZW1wYWdsaWZsb3ppbikgdGFibGV0c0KqAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgSkFSRElBTkNFIGluY2x1ZGUgPGI-dXJpbmFyeSB0cmFjdCBpbmZlY3Rpb25zIGFuZCB5ZWFzdCBpbmZlY3Rpb25zIGluIGZlbWFsZXM8L2I-LiBUaGVzZSBhcmUgbm90IGFsbCB0aGUgcG9zc2libGUgc2lkZSBlZmZlY3RzIG9mJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWFB5b09RS0Z1cGVNZkdtX19CQmpZRFVaNEFFaEhDZXJTRnU1V29PdDNrLWVpWk1STkduNHlxYXhEelhtZmlpM2E5aExTWnRkU3g1di14VlFxaU9QNTAySlVmdW4ydnc4LUtidGNhVGxabmp1MEVfODZXMnZBNFZrb0o1bFZWd0tXcjdwYmt3Y0JZVEN4ZmdQYllsMmxqZWxPbWxlcBIEGgIIABrIBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQKIECAAQABgAIAAqJgoJamFyZGlhbmNlFbGXDUEaBGFuY2UaDml2O3A7amFyZGlhbmNlKiEKBHNpZGUVs_uBPxoHYWR2ZXJzZRoLc2lkZWVmZmVjdHMqIwoHZWZmZWN0cxWz-4E_GgZlZmZlY3QaC3NpZGVlZmZlY3RzMrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWFB5b09RS0Z1cGVNZkdtX19CQmpZRFVaNEFFaEhDZXJTRnU1V29PdDNrLWVpWk1STkduNHlxYXhEelhtZmlpM2E5aExTWnRkU3g1di14VlFxaU9QNTAySlVmdW4ydnc4LUtidGNhVGxabmp1MEVfODZXMnZBNFZrb0o1bFZWd0tXcjdwYmt3Y0JZVEN4ZmdQYllsMmxqZWxPbWxlcDpGVDJEIHwgSEYgfCBDS0QgTWVkaWNhdGlvbiB8IDxiPkphcmRpYW5jZTwvYj7CriAoZW1wYWdsaWZsb3ppbikgdGFibGV0c0KqAVRoZSBtb3N0IGNvbW1vbiBzaWRlIGVmZmVjdHMgb2YgSkFSRElBTkNFIGluY2x1ZGUgPGI-dXJpbmFyeSB0cmFjdCBpbmZlY3Rpb25zIGFuZCB5ZWFzdCBpbmZlY3Rpb25zIGluIGZlbWFsZXM8L2I-LiBUaGVzZSBhcmUgbm90IGFsbCB0aGUgcG9zc2libGUgc2lkZSBlZmZlY3RzIG9mJm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Boehringer Ingelheim",
+      "read_more_link": "https://www.google.com/goto?url=CAES1AEBxCJF10hKVRYS6Sbu2NQIe-vNuC_IfCQw0eZBgcMdT8J8Mp9-Xkh6VScZ3aZ1_fbiTRkzgpt3MJ6cMvFVw2iBV-K8I-Hq-2w8xCcGmMef-aYKVgHcAqm-htC1EUwtOJrNpeluk9HC26KwzRLJSjNEikFzk49BWKP0s6uHRdTngaSj-0ln_I_JMMSoG2m1WCuDSWsTWcVbrK3Fulju-VBcf2BFArrOQ9UwEFP54DPPjciL7BTF9TD4EMEdLC08zur1jyKmvBNMx3VLN24EWe9peS84mw&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    },
+    {
+      "position": 8,
+      "title": "Jardiance\u00ae (empagliflozin) analysis reinforces established ...",
+      "link": "https://www.google.com/goto?url=CAESvwEBxCJF1yxPH4RyWv4fzt_kGAQEwJO3M3CBWsSAbrS6-Xr-EWtOzbjRKajfx-7u74g7FQ22w9aAmBdZUSFHz44xLYGap235Tm6FnrqdEqPKbxHMysN72TsCgF5YPy-3Ft7-NnD7kvBmpOBKXNF6u2oV-dFx-OxbrT6st5f2PIcemuGF8-UV0rYs4c2wFlRD1-CittD3L3_x97sMe2Ft2WkD1DOgmo_iskx0L17gt96hEhb85nQ4jjQs7Fvu132uNw",
+      "redirect_link": "https://www.google.com/url?sa=t&url=https://www.google.com/goto?url=CAESvwEBxCJF10t4b2kZ08AFPuVCBTvX8r_qGBgXZe2hpCtQhLxM-tbL7HdJ2c7HbBisowbLcDsphudjqU7oFkCvC1SYLUAr-W3ycV6fpGjTrh8ySTzIz6gyHfNkAOBhcD1U_vjEAjU7ZjXnP6B_qt-l2TYwA5z0pFkMFKAa5HHgiDfKDSMBCPk3EBGUZawpWMsMHTCUXVjY9fZTU78KiNiML11bKU8jh6e49wzu5deGAwYHb39bqXyXiBbWnQxlYb7F-A&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ&usg=AOvVaw1EF-TqSri5Z4mH8-J3nddw",
+      "displayed_link": "https://www.boehringer-ingelheim.com \u203a press-releases",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png",
+      "date": "Jun 13, 2017",
+      "snippet": "The most common side effects of JARDIANCE include urinary tract infections, and yeast infections in females. You are encouraged to report ...",
+      "snippet_highlighted_words": [
+        "urinary tract infections, and yeast infections in females"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "The most common side effects of JARDIANCE include urinary tract infections, and yeast infections in females. You are encouraged to report ...",
+          "source_info_link": "https://www.google.com/goto?url=CAESvwEBxCJF1yxPH4RyWv4fzt_kGAQEwJO3M3CBWsSAbrS6-Xr-EWtOzbjRKajfx-7u74g7FQ22w9aAmBdZUSFHz44xLYGap235Tm6FnrqdEqPKbxHMysN72TsCgF5YPy-3Ft7-NnD7kvBmpOBKXNF6u2oV-dFx-OxbrT6st5f2PIcemuGF8-UV0rYs4c2wFlRD1-CittD3L3_x97sMe2Ft2WkD1DOgmo_iskx0L17gt96hEhb85nQ4jjQs7Fvu132uNw",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEUA5HwA5X0A5n0A6n8A2ncBy3AA7IADv2oGckUHICQHMioHUjcCx24GVzoHOy4EqF8A33oIABsGfEoHNiwA64AHQzEGYz8GaEEFkFQA5XwEnVkIFSEB0nMDuGcDrGEFiFAFjFIHTDUHSjQHPS8IHCMIABAICx8ILikIKCcGXDwDsmOq9A7-AAABLklEQVR4AY3SA6LEQAwA0GhSe1X9Ne9_wF-tmTqv44GfA4nwtRCzGCPM9Exq2Y7rea5j-_rALEEYxdpEHIWB8J1ZSaSMGkWKrFFi8Z0ZBtQ0y9IRgpobRUn8xmQ8IZqMBYH9JMYBdTpTgFwKZdZC8iYzm2pvZErO28qjqraqv7bCnMuK-hbnizYBOrbmi3o56nKLed-qhj51z5U1n9VBh-SvtX3mkED-iE0S2yTKRuERgUvBDp1XuBHsa6A8J6ABtXltk3nfVmYoNmR02SE3rzH5ofY1pDP1S91Cj_FWd77OhqGQcdTfa3LGRA9GHUPD9B0Lc49VcVTog2R3cm9xX--ELktW79a3GO7uF_SupHtrjQpee0vCj7uyxmYSFqcArBf7k3KCquoerwMRfo5_PA4X5TkvrtsAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpACL2dvdG8_dXJsPUNBRVN2d0VCeENKRjF5eFBINFJ5V3Y0Znp0X2tHQVFFd0pPM00zQ0JXc1NBYnJTNi1Yci1FV3RPemJqUkthamZ4LTd1NzRnN0ZRMjJ3OWFBbUJkWlVTRkh6NDR4TFlHYXAyMzVUbTZGbnJxZEVxUEtieEhNeXNONzJUc0NnRjVZUHktM0Z0Ny1ObkQ3a3ZCbXBPQktYTkY2dTJvVi1kRngtT3hiclQ2c3Q1ZjJQSWNlbXVHRjgtVVYwcllzNGMyd0ZsUkQxLUNpdHREM0wzX3g5N3NNZTJGdDJXa0QxRE9nbW9faXNreDBMMTdndDk2aEVoYjg1blE0ampRczdGdnUxMzJ1TncSBBoCCAAalQUSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDvBAgAEAAYACAAKiYKCWphcmRpYW5jZRWLZeBAGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFcCeQT8aB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVwJ5BPxoGZWZmZWN0GgtzaWRlZWZmZWN0czKQAi9nb3RvP3VybD1DQUVTdndFQnhDSkYxeXhQSDRSeVd2NGZ6dF9rR0FRRXdKTzNNM0NCV3NTQWJyUzYtWHItRVd0T3pialJLYWpmeC03dTc0ZzdGUTIydzlhQW1CZFpVU0ZIejQ0eExZR2FwMjM1VG02Rm5ycWRFcVBLYnhITXlzTjcyVHNDZ0Y1WVB5LTNGdDctTm5EN2t2Qm1wT0JLWE5GNnUyb1YtZEZ4LU94YnJUNnN0NWYyUEljZW11R0Y4LVVWMHJZczRjMndGbFJEMS1DaXR0RDNMM194OTdzTWUyRnQyV2tEMURPZ21vX2lza3gwTDE3Z3Q5NmhFaGI4NW5RNGpqUXM3RnZ1MTMydU53OkY8Yj5KYXJkaWFuY2U8L2I-wq4gKGVtcGFnbGlmbG96aW4pIGFuYWx5c2lzIHJlaW5mb3JjZXMgZXN0YWJsaXNoZWQgLi4uQpkBVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBvZiBKQVJESUFOQ0UgaW5jbHVkZSA8Yj51cmluYXJ5IHRyYWN0IGluZmVjdGlvbnMsIGFuZCB5ZWFzdCBpbmZlY3Rpb25zIGluIGZlbWFsZXM8L2I-LiBZb3UgYXJlIGVuY291cmFnZWQgdG8gcmVwb3J0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpACL2dvdG8_dXJsPUNBRVN2d0VCeENKRjF5eFBINFJ5V3Y0Znp0X2tHQVFFd0pPM00zQ0JXc1NBYnJTNi1Yci1FV3RPemJqUkthamZ4LTd1NzRnN0ZRMjJ3OWFBbUJkWlVTRkh6NDR4TFlHYXAyMzVUbTZGbnJxZEVxUEtieEhNeXNONzJUc0NnRjVZUHktM0Z0Ny1ObkQ3a3ZCbXBPQktYTkY2dTJvVi1kRngtT3hiclQ2c3Q1ZjJQSWNlbXVHRjgtVVYwcllzNGMyd0ZsUkQxLUNpdHREM0wzX3g5N3NNZTJGdDJXa0QxRE9nbW9faXNreDBMMTdndDk2aEVoYjg1blE0ampRczdGdnUxMzJ1TncSBBoCCAAalQUSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDvBAgAEAAYACAAKiYKCWphcmRpYW5jZRWLZeBAGgRhbmNlGg5pdjtwO2phcmRpYW5jZSohCgRzaWRlFcCeQT8aB2FkdmVyc2UaC3NpZGVlZmZlY3RzKiMKB2VmZmVjdHMVwJ5BPxoGZWZmZWN0GgtzaWRlZWZmZWN0czKQAi9nb3RvP3VybD1DQUVTdndFQnhDSkYxeXhQSDRSeVd2NGZ6dF9rR0FRRXdKTzNNM0NCV3NTQWJyUzYtWHItRVd0T3pialJLYWpmeC03dTc0ZzdGUTIydzlhQW1CZFpVU0ZIejQ0eExZR2FwMjM1VG02Rm5ycWRFcVBLYnhITXlzTjcyVHNDZ0Y1WVB5LTNGdDctTm5EN2t2Qm1wT0JLWE5GNnUyb1YtZEZ4LU94YnJUNnN0NWYyUEljZW11R0Y4LVVWMHJZczRjMndGbFJEMS1DaXR0RDNMM194OTdzTWUyRnQyV2tEMURPZ21vX2lza3gwTDE3Z3Q5NmhFaGI4NW5RNGpqUXM3RnZ1MTMydU53OkY8Yj5KYXJkaWFuY2U8L2I-wq4gKGVtcGFnbGlmbG96aW4pIGFuYWx5c2lzIHJlaW5mb3JjZXMgZXN0YWJsaXNoZWQgLi4uQpkBVGhlIG1vc3QgY29tbW9uIHNpZGUgZWZmZWN0cyBvZiBKQVJESUFOQ0UgaW5jbHVkZSA8Yj51cmluYXJ5IHRyYWN0IGluZmVjdGlvbnMsIGFuZCB5ZWFzdCBpbmZlY3Rpb25zIGluIGZlbWFsZXM8L2I-LiBZb3UgYXJlIGVuY291cmFnZWQgdG8gcmVwb3J0Jm5ic3A7Li4uIgIQAUgAWABoAA",
+      "source": "Boehringer Ingelheim",
+      "read_more_link": "https://www.google.com/goto?url=CAESkwIBxCJF1273231DhkfK_OefjmNgvhYcaymFsC-ku-j_iE96scq5kwfuFf4donZNQGC2rXAV-Ux0z5pDECCfmzcWH4VPt8fxu_Pk5yXpf4oM3-uPU_dIl-Jxo4J4De0hZII8BfHtwbD3f7I6oObqQyhB8qNaYdNLZP2iGw2APDMobwb_AMs2TZSy3lAQAT5ykxo1xQBk2C4E2Qu9f0BFR-N-_6Vry2YczUT178_c591tKi7x43c5XeC3HROPb-KwzjW-pBr6iqArF18WDEE1FeurAfqWOPB8rFuOiBgtvSGbnSoDumqxsogUWeznbTWjJ6y4TuenkRUH-xAyaIGecPOZGlAKL4Wxu7FT2fRzJYDLQ19j1Q&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "Jardiance medication",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+medication&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAgwEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+medication"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance side effects in females",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+side+effects+in+females&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAg-EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+side+effects+in+females"
+    },
+    {
+      "block_position": 1,
+      "query": "Worst side effects of Jardiance",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Worst+side+effects+of+Jardiance&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAg6EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Worst+side+effects+of+Jardiance"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance side effects in elderly",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+side+effects+in+elderly&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAg3EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+side+effects+in+elderly"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance side effects on eyes",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+side+effects+on+eyes&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAg0EAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+side+effects+on+eyes"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance side effects in males",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+side+effects+in+males&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAgzEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+side+effects+in+males"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance benefits",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+benefits&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAgyEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+benefits"
+    },
+    {
+      "block_position": 1,
+      "query": "Jardiance side effects in elderly woman",
+      "link": "https://www.google.com/search?sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&q=Jardiance+side+effects+in+elderly+woman&sa=X&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q1QJ6BAgxEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Jardiance+side+effects+in+elderly+woman"
+    }
+  ],
+  "discussions_and_forums": [
+    {
+      "title": "Results when taking Jardiance?",
+      "link": "https://www.google.com/goto?url=CAESgwEBxCJF12Rwrh-43E86rFkv-DhZKEbXS2TJZt3R6aNMBeoA8KbFeKxFYUfCU5-II-QDO7GFEQTvTZO61UKi7ywUZG5aD_Wv_f-zIcobHIzx9ZmuLeCbc8QR2k0qxhV1PiIEDbr2VcGiaDTo3xqpqvckTivc1TuXfNjfDwj9LD9n4GX2Cg&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+      "date": "1 year ago",
+      "source": "Mayo Clinic Connect",
+      "answers": [
+        {
+          "snippet": "It does cause some low blood pressure with dizziness. The pharmacist warns of this (at least ours do), encouraging it to take with food, should ...",
+          "link": "https://www.google.com/goto?url=CAESgwEBxCJF12Rwrh-43E86rFkv-DhZKEbXS2TJZt3R6aNMBeoA8KbFeKxFYUfCU5-II-QDO7GFEQTvTZO61UKi7ywUZG5aD_Wv_f-zIcobHIzx9ZmuLeCbc8QR2k0qxhV1PiIEDbr2VcGiaDTo3xqpqvckTivc1TuXfNjfDwj9LD9n4GX2Cg&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+        }
+      ]
+    },
+    {
+      "title": "SIBO and Jardiance",
+      "link": "https://www.google.com/goto?url=CAESeAHEIkXXGKG2fSbcysEMy2cV6cmFW3PT-LVsbqjV42xbxrrlcH_jLFzUdCgUx5cruoaTW3XFQwXhlWHdv8gN25N9hhsdvTMo7d1Lk34cXa2kVvj_Pzpb4XWbfkKgvYbqXKdZmKCVCsxSKYzpm9ifKcrT8ETlnUJifQ&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+      "date": "1 year ago",
+      "source": "Mayo Clinic Connect",
+      "answers": [
+        {
+          "snippet": "Apparently not a side effect but it stopped happening when I stopped taking the drug! I did notice an increase in the amount of urine I was ...",
+          "link": "https://www.google.com/goto?url=CAESeAHEIkXXGKG2fSbcysEMy2cV6cmFW3PT-LVsbqjV42xbxrrlcH_jLFzUdCgUx5cruoaTW3XFQwXhlWHdv8gN25N9hhsdvTMo7d1Lk34cXa2kVvj_Pzpb4XWbfkKgvYbqXKdZmKCVCsxSKYzpm9ifKcrT8ETlnUJifQ&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ"
+        }
+      ]
+    },
+    {
+      "title": "Weird Jardiance Side Effects",
+      "link": "https://www.google.com/goto?url=CAESlQEBxCJF18ta0NNwOe7emHW-XKJIulwguQbGaHreWpqeuIOITsFwbN0YYBaPb4YC5UMfWaJ7HkTPfdO7H29IjGrWTnnaaKqH1H9LJKJ_cd6kc6zOyqqz5GNqMx2d4vZ_gbvkscccbXI_Mb_tWqrsfNaWjOarYss9DCmf_dnuydXWG8e5aS8QmBDnq1YC0H7ylhD_BBUhHg&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+      "date": "1 month ago",
+      "extensions": [
+        "r/AskOldPeopleAdvice",
+        "20+ comments"
+      ],
+      "source": "Reddit",
+      "answers": [
+        {
+          "snippet": "Where is this question going? Are you thinking about starting this medication for a heart condition? ...",
+          "link": "https://www.google.com/goto?url=CAESnQEBxCJF1-bIH3RnCU5_9ClG2FOSAM_yQBZZvVcmiJg8zA8VAEWXkhRseEoZI0-7XzoyoDEF_fD6Hbu_GwH4hOVCh9QhOvUZWh2T74M2RS3KIWoUsyeAKtm65JHTsUbni3Xgt9LIJdF9sUVaYCD_cLkrvayWmtO7hCU3RghfIG50DUsmdl5KnEckYg_tUMSZ0U6xRy19O5sNoWfe9tpd&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+          "extensions": [
+            "Top answer",
+            "3 votes",
+            "a month ago"
+          ]
+        },
+        {
+          "snippet": "One possible side effect is perineal gangrene.",
+          "link": "https://www.google.com/goto?url=CAESnQEBxCJF1yyEu-rMoZ_xIwafkVginwAoDiOYRoY7YZMU-BIjw4gyqzKw16EhUsw5PfPJOSDEGEbh0UPLcaNLZSXiBo-3fBHlMU0OqpnLGHRZe37o-YsPtxV3Uf2mQPiJ2qF-7ABUG4iemKnq0CU-6fN5YTSfHbbl3IN_DjNcUiEuhmThJBrmKuzvcv2mfz-HNDkRtSt7g36kb7yYEArX&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+          "extensions": [
+            "2 votes",
+            "a month ago"
+          ]
+        },
+        {
+          "snippet": "I wonder why our names are being deleted from the posts. One of the things to be aware ...",
+          "link": "https://www.google.com/goto?url=CAESnQEBxCJF14WHfXDUxwS76ZPwpYHJBiFD46q2BuUO_RXDDxM-l6GL5TaLW2g6uDRxHJcc3bZup8-4h0n4IrI_2tZxVcYhP1uQ8bgRWwW54K7V2p9DFDjjociQhp6Ug1RqxEWH_KfA4uKWqnGbBfCtBhk0Z2JoW8sAubwCSBtT9Xjrzu4hZE-KdiCxQlmEb6FvP6Ti-77M-_GkrdQEVhf0&gsessionid=vcrdOx4BcZkMrrNgC1i1zBkjV5NU3ZdmoQtSdRQs2rjlE3C1d-uPgQ",
+          "extensions": [
+            "2 votes",
+            "a month ago"
+          ]
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=jardiance+side+effects&sca_esv=9970f82b0e50adf3&hl=en&gl=us&sxsrf=AKL5yDgMlDMbYpiR4YNWjizlfBqRb9jWAQ:1796878166635&ei=Vi8aa5miJovn5NoPr7Wx8Q8&start=10&sa=N&sstk=AYl2yk_nfpUTROKqAOggSeB_N7_e4zk7ozQNlmU7HO4Wxrojb8mUECe2Iu4-dT8TiMmhFFWCpsMk0Hiii6SA9LYSgJ2LL5wqO7eiqg&ved=2ahUKEwiZpc7mhMiYAxWLM1kFHa9aLP4Q8NMDegQIVhAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=jardiance+side+effects&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=jardiance+side+effects&start=10"
+  }
+}
