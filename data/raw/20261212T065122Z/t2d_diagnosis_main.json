@@ -1,0 +1,622 @@
+{
+  "search_metadata": {
+    "id": "6b1ceeeb9d99f4aec2f0c95f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/V0EFmxBZdg8yFVqWRXdIg7KpAHYUNRF_MJtg0lfjRcg/6b1ceeeb9d99f4aec2f0c95f.json",
+    "markdown_endpoint": "https://serpapi.com/searches/V0EFmxBZdg8yFVqWRXdIg7KpAHYUNRF_MJtg0lfjRcg/6b1ceeeb9d99f4aec2f0c95f.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/V0EFmxBZdg8yFVqWRXdIg7KpAHYUNRF_MJtg0lfjRcg/6b1ceeeb9d99f4aec2f0c95f.json_with_pixel_position",
+    "created_at": "2026-12-12 06:51:23 UTC",
+    "processed_at": "2026-12-12 06:51:23 UTC",
+    "google_url": "https://www.google.com/search?q=how+is+type+2+diabetes+diagnosed&oq=how+is+type+2+diabetes+diagnosed&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM",
+    "raw_html_file": "https://serpapi.com/searches/V0EFmxBZdg8yFVqWRXdIg7KpAHYUNRF_MJtg0lfjRcg/6b1ceeeb9d99f4aec2f0c95f.html",
+    "total_time_taken": 1.27
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "how is type 2 diabetes diagnosed",
+    "location_requested": "Austin, Texas, United States",
+    "location_used": "Austin,Texas,United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "how is type 2 diabetes diagnosed",
+    "total_results": 126,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+    {
+      "question": "What are the first warning signs of type 2 diabetes?",
+      "type": "ai_overview",
+      "page_token": "62nYu3icHdBdjpQwAADgeA-f93GHFlllkokJS2HEpYTSlqEvG2gHOlB-MosDy6NH8Aw-eRgP4BVMPIPGG3z5vn43l6H79eabnufpZb_bLcty34xjY873cux35cvrIHeyNKYqZbd_eP8APtbygG7Se7xKL2UEFUaZgpFBorXgG9Zs0xGBa8SooNioY3Y0Gw2Nrfi4ZQzAGE6vmDZ2wUSHj2oQR2-OA9fHeZAqNjoVdFDuR6ZC0uEsupTWO1iGk8lyjLjF8zxUPWkJSEKeYDtKZI9PMXSdympWbApwAhxlPPgUU44EiL5IiLas1f-E6nMFP2xpr-MUeKXIA5i2wnuieiFh5DE_ns9-ABSfWNEHtTqppXwEOAnIQC2xEovkHAQCaQmfKGmLDBjWuVZlOkB7N41bouNeeYyMl5TpJEbMzgIx895y4i4aS6inE1C3vHdr3OK1yKeOBtoXy10tbwf77v_14bnu5_10HZsf8nou57N6Luef3ds_v_8CBnqS4A",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=62nYu3icHdBdjpQwAADgeA-f93GHFlllkokJS2HEpYTSlqEvG2gHOlB-MosDy6NH8Aw-eRgP4BVMPIPGG3z5vn43l6H79eabnufpZb_bLcty34xjY873cux35cvrIHeyNKYqZbd_eP8APtbygG7Se7xKL2UEFUaZgpFBorXgG9Zs0xGBa8SooNioY3Y0Gw2Nrfi4ZQzAGE6vmDZ2wUSHj2oQR2-OA9fHeZAqNjoVdFDuR6ZC0uEsupTWO1iGk8lyjLjF8zxUPWkJSEKeYDtKZI9PMXSdympWbApwAhxlPPgUU44EiL5IiLas1f-E6nMFP2xpr-MUeKXIA5i2wnuieiFh5DE_ns9-ABSfWNEHtTqppXwEOAnIQC2xEovkHAQCaQmfKGmLDBjWuVZlOkB7N41bouNeeYyMl5TpJEbMzgIx895y4i4aS6inE1C3vHdr3OK1yKeOBtoXy10tbwf77v_14bnu5_10HZsf8nou57N6Luef3ds_v_8CBnqS4A",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBmaXJzdCB3YXJuaW5nIHNpZ25zIG9mIHR5cGUgMiBkaWFiZXRlcz8iLCJsayI6IkdqTjNhR0YwSUdGeVpTQjBhR1VnWm1seWMzUWdkMkZ5Ym1sdVp5QnphV2R1Y3lCdlppQjBlWEJsSURJZ1pHbGhZbVYwWlhNIiwiYnMiOiJjNVZRdXdyQ01CVEZOWk56cG9OTEJ4VzE2aVk0dVBnSFRnNXBrN1NCTnBIa2F1amZHenNJMGc0VzduQWY1OEU5ckdXSFd5MEl3aXRRcmFDTkQ0UW92RFcyUWpDVkRYQWExRDBVY2tnakNrVXFuUE1qMzhmcFBIWm5xNnVMa0M1VlNjNEhwQzJoYzA5bzU0YzJhNzZzXzhjenhiWVhZZnR6WTE0S0F0YjVWalJwMGdyUlVEMjAyUEZOT1kzRENuYjZDVTI2TEVCWW1ScWJVZjk0a3ZvRU1XNjU0QW41WmRCWVV2UFpHdyIsImlkIjoiZmNfNi00Y2EtZVJPdG5ZNU5vUDI0YTJnQVFfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBmaXJzdCB3YXJuaW5nIHNpZ25zIG9mIHR5cGUgMiBkaWFiZXRlcz8iLCJsayI6IkdqTjNhR0YwSUdGeVpTQjBhR1VnWm1seWMzUWdkMkZ5Ym1sdVp5QnphV2R1Y3lCdlppQjBlWEJsSURJZ1pHbGhZbVYwWlhNIiwiYnMiOiJjNVZRdXdyQ01CVEZOWk56cG9OTEJ4VzE2aVk0dVBnSFRnNXBrN1NCTnBIa2F1amZHenNJMGc0VzduQWY1OEU5ckdXSFd5MEl3aXRRcmFDTkQ0UW92RFcyUWpDVkRYQWExRDBVY2tnakNrVXFuUE1qMzhmcFBIWm5xNnVMa0M1VlNjNEhwQzJoYzA5bzU0YzJhNzZzXzhjenhiWVhZZnR6WTE0S0F0YjVWalJwMGdyUlVEMjAyUEZOT1kzRENuYjZDVTI2TEVCWW1ScWJVZjk0a3ZvRU1XNjU0QW41WmRCWVV2UFpHdyIsImlkIjoiZmNfNi00Y2EtZVJPdG5ZNU5vUDI0YTJnQVFfNSJ9"
+    },
+    {
+      "question": "How do doctors test you for type 2 diabetes?",
+      "type": "ai_overview",
+      "page_token": "4hiNjXicHdBLTuMwAABQzT1Ys2zzUWGoVCGlddLAxEOc2G6yqVw7rYk_CcUlJcs5y6w4DAfgCiPNGUBc4C3en7_60aqPHy_Suf55Pp0OwzA5dN1BNxPemSl7frV8ypnWO8bV_Or6yr_d8wU4pdHyKY1yjEClha60PtdU-pj0BQL6YRNUI_aQ44k38LVcYRpbmvRLBGBZkvRMYh0Uti9ydQaFckfWyhobfxTBXVSM9RoF9ZpaRDaBS_kYP4mVYIXpTxn56ZXeMDKKbBOjJQOzlq2EDxMhK0PuRSLGHcUO2igURnQQaJAH2ufraGgStyeKfDmkYja2G-9836w0zXVdQYw9aGYOG3jKFAyB5MGvErVV4WusbrydVn5pbvKsRTIzIsKoe8yx_J0BHCJ1GHYJSXmLXgmowtKTLSyRQi2fZWFEEZVpPVzu-csivPz-XGz3xs37Y3d448eGuUZsmXtXF___fQJpE4zU",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=4hiNjXicHdBLTuMwAABQzT1Ys2zzUWGoVCGlddLAxEOc2G6yqVw7rYk_CcUlJcs5y6w4DAfgCiPNGUBc4C3en7_60aqPHy_Suf55Pp0OwzA5dN1BNxPemSl7frV8ypnWO8bV_Or6yr_d8wU4pdHyKY1yjEClha60PtdU-pj0BQL6YRNUI_aQ44k38LVcYRpbmvRLBGBZkvRMYh0Uti9ydQaFckfWyhobfxTBXVSM9RoF9ZpaRDaBS_kYP4mVYIXpTxn56ZXeMDKKbBOjJQOzlq2EDxMhK0PuRSLGHcUO2igURnQQaJAH2ufraGgStyeKfDmkYja2G-9836w0zXVdQYw9aGYOG3jKFAyB5MGvErVV4WusbrydVn5pbvKsRTIzIsKoe8yx_J0BHCJ1GHYJSXmLXgmowtKTLSyRQi2fZWFEEZVpPVzu-csivPz-XGz3xs37Y3d448eGuUZsmXtXF___fQJpE4zU",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBkb2N0b3JzIHRlc3QgeW91IGZvciB0eXBlIDIgZGlhYmV0ZXM/IiwibGsiOiJjNVBTenNndlYwakpCNkxra3Z5aVlvV1MxT0lTaGNyOFVvVzBfQ0tGa3NxQ1ZBVWpoWlRNeEtSVW9BUUEiLCJicyI6ImM1VlF1d3JDTUJURk5aTnpwb05MQnhXMTZpWTR1UGdIVGc1cGs3U0JOcEhrYXVqZkd6c0kwZzRXN25BZjU4RTlyR1dIV3kwSXdpdFFyYUNORDRRb3ZEVzJRakNWRFhBYTFEMFVja2dqQ2tVcW5QTWozOGZwUEhabnE2dUxrQzVWU2M0SHBDMmhjMDlvNTRjMmE3NnNfOGN6eGJZWFlmdHpZMTRLQXRiNVZqUnAwZ3JSVUQyMDJQRk5PWTNEQ25iNkNVMjZMRUJZbVJxYlVmOTRrdm9FTVc2NTRBbjVaZEJZVXZQWkd3IiwiaWQiOiJmY182LTRjYS1lUk90blk1Tm9QMjRhMmdBUV81In0=",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBkb2N0b3JzIHRlc3QgeW91IGZvciB0eXBlIDIgZGlhYmV0ZXM%2FIiwibGsiOiJjNVBTenNndlYwakpCNkxra3Z5aVlvV1MxT0lTaGNyOFVvVzBfQ0tGa3NxQ1ZBVWpoWlRNeEtSVW9BUUEiLCJicyI6ImM1VlF1d3JDTUJURk5aTnpwb05MQnhXMTZpWTR1UGdIVGc1cGs3U0JOcEhrYXVqZkd6c0kwZzRXN25BZjU4RTlyR1dIV3kwSXdpdFFyYUNORDRRb3ZEVzJRakNWRFhBYTFEMFVja2dqQ2tVcW5QTWozOGZwUEhabnE2dUxrQzVWU2M0SHBDMmhjMDlvNTRjMmE3NnNfOGN6eGJZWFlmdHpZMTRLQXRiNVZqUnAwZ3JSVUQyMDJQRk5PWTNEQ25iNkNVMjZMRUJZbVJxYlVmOTRrdm9FTVc2NTRBbjVaZEJZVXZQWkd3IiwiaWQiOiJmY182LTRjYS1lUk90blk1Tm9QMjRhMmdBUV81In0%3D"
+    },
+    {
+      "question": "Can you live a normal life with type 2 diabetes?",
+      "type": "ai_overview",
+      "page_token": "Nr41HXicHdDLbdswAIBhdI-ec4z1gFzIgBFAKelUseiQEkWJl4AibTMi9YjCWHaPHaEz9NRhOkBWCNAZGvTw47v_P37Zp968ffqpnRtfVovFPM_Xx2E42v21HLqFeLn0ciGFtY2QZrX8svRvDnINTjK5nWSCKQG1VbYuyhM255qUepNT1GZUPUsDCe0R4yx6Zozvmn4I90BDbMmmCtPvjYGuAdEyY_GuClUoARS0tVpR36GAZKoiHNO0JqyOikLd5pVy9MPS81wO4NTQOBEBn3DHUxXAmRp5xjbdEWAtBWdYAjSzHkWiTWtsxnvSwlD440Xe8ZlS-9pA9MBBnKBuPvO2rEoI7zOmI2Hirej8beNFD2LjXwiLIfFcVrKIFP2IgJbBtiBtnfuWmthrrPGLLsZZS3TWqYSS4QlTvcsADfOPpNEadQSLr-WBdPybalUkA59nIXnN7lDB56uDPK3Dq_-v14-Hzq3GaTj-ltNeuL16FO6P-fz3_R_NNpRe",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Nr41HXicHdDLbdswAIBhdI-ec4z1gFzIgBFAKelUseiQEkWJl4AibTMi9YjCWHaPHaEz9NRhOkBWCNAZGvTw47v_P37Zp968ffqpnRtfVovFPM_Xx2E42v21HLqFeLn0ciGFtY2QZrX8svRvDnINTjK5nWSCKQG1VbYuyhM255qUepNT1GZUPUsDCe0R4yx6Zozvmn4I90BDbMmmCtPvjYGuAdEyY_GuClUoARS0tVpR36GAZKoiHNO0JqyOikLd5pVy9MPS81wO4NTQOBEBn3DHUxXAmRp5xjbdEWAtBWdYAjSzHkWiTWtsxnvSwlD440Xe8ZlS-9pA9MBBnKBuPvO2rEoI7zOmI2Hirej8beNFD2LjXwiLIfFcVrKIFP2IgJbBtiBtnfuWmthrrPGLLsZZS3TWqYSS4QlTvcsADfOPpNEadQSLr-WBdPybalUkA59nIXnN7lDB56uDPK3Dq_-v14-Hzq3GaTj-ltNeuL16FO6P-fz3_R_NNpRe",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IkNhbiB5b3UgbGl2ZSBhIG5vcm1hbCBsaWZlIHdpdGggdHlwZSAyIGRpYWJldGVzPyIsImxrIjoiR2k5allXNGdlVzkxSUd4cGRtVWdZU0J1YjNKdFlXd2diR2xtWlNCM2FYUm9JSFI1Y0dVZ01pQmthV0ZpWlhSbGN3IiwiYnMiOiJjNVZRdXdyQ01CVEZOWk56cG9OTEJ4VzE2aVk0dVBnSFRnNXBrN1NCTnBIa2F1amZHenNJMGc0VzduQWY1OEU5ckdXSFd5MEl3aXRRcmFDTkQ0UW92RFcyUWpDVkRYQWExRDBVY2tnakNrVXFuUE1qMzhmcFBIWm5xNnVMa0M1VlNjNEhwQzJoYzA5bzU0YzJhNzZzXzhjenhiWVhZZnR6WTE0S0F0YjVWalJwMGdyUlVEMjAyUEZOT1kzRENuYjZDVTI2TEVCWW1ScWJVZjk0a3ZvRU1XNjU0QW41WmRCWVV2UFpHdyIsImlkIjoiZmNfNi00Y2EtZVJPdG5ZNU5vUDI0YTJnQVFfNSJ9",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IkNhbiB5b3UgbGl2ZSBhIG5vcm1hbCBsaWZlIHdpdGggdHlwZSAyIGRpYWJldGVzPyIsImxrIjoiR2k5allXNGdlVzkxSUd4cGRtVWdZU0J1YjNKdFlXd2diR2xtWlNCM2FYUm9JSFI1Y0dVZ01pQmthV0ZpWlhSbGN3IiwiYnMiOiJjNVZRdXdyQ01CVEZOWk56cG9OTEJ4VzE2aVk0dVBnSFRnNXBrN1NCTnBIa2F1amZHenNJMGc0VzduQWY1OEU5ckdXSFd5MEl3aXRRcmFDTkQ0UW92RFcyUWpDVkRYQWExRDBVY2tnakNrVXFuUE1qMzhmcFBIWm5xNnVMa0M1VlNjNEhwQzJoYzA5bzU0YzJhNzZzXzhjenhiWVhZZnR6WTE0S0F0YjVWalJwMGdyUlVEMjAyUEZOT1kzRENuYjZDVTI2TEVCWW1ScWJVZjk0a3ZvRU1XNjU0QW41WmRCWVV2UFpHdyIsImlkIjoiZmNfNi00Y2EtZVJPdG5ZNU5vUDI0YTJnQVFfNSJ9"
+    },
+    {
+      "question": "What are the do's and don'ts of living with type 2 diabetes?",
+      "type": "ai_overview",
+      "page_token": "JneDcXicHdBLcpswGADg6T26zjIWonYHz3g6QyxTUx6WjH4emwySwBgJQ2Ia2yx7lq56mB6gV-hMzpBMtt_y-_XbHE_636eXZhyH83I2u1wu94e-P5jqXvbdrDzfTnImS2NEKfVy8XVhfavlivzcug9PW5dyRnKjTA6Gxl543Wc9SjRYAkek1H6cZq4JPXIRaOBRpieODARgatBXX7ZRGGSFG3tOn6QDSdfapt18Ia3oCVK4Cj3flhiOojtjQRgtMncHGka5YT_yPcJFR6cg3VyVNxzlzdoLxKc8ZetyvZlHWD1wRJHgECSkGdITyzMcjcnNKiMTIsqVr4zfVt8hSUyheasWgIEwpHZiAps0EgcJa_O9Zbh2kDDaSjqHhi1rwk65nPVHyps4JNxmqbOroGgrz_kCXo_fHSvDbOlBDCd_yhHUnN7V8mVl3318rh7rblwOz_3hj3yuyrFSj-X4V39-_f8GMDeJ0w",
+      "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=JneDcXicHdBLcpswGADg6T26zjIWonYHz3g6QyxTUx6WjH4emwySwBgJQ2Ia2yx7lq56mB6gV-hMzpBMtt_y-_XbHE_636eXZhyH83I2u1wu94e-P5jqXvbdrDzfTnImS2NEKfVy8XVhfavlivzcug9PW5dyRnKjTA6Gxl543Wc9SjRYAkek1H6cZq4JPXIRaOBRpieODARgatBXX7ZRGGSFG3tOn6QDSdfapt18Ia3oCVK4Cj3flhiOojtjQRgtMncHGka5YT_yPcJFR6cg3VyVNxzlzdoLxKc8ZetyvZlHWD1wRJHgECSkGdITyzMcjcnNKiMTIsqVr4zfVt8hSUyheasWgIEwpHZiAps0EgcJa_O9Zbh2kDDaSjqHhi1rwk65nPVHyps4JNxmqbOroGgrz_kCXo_fHSvDbOlBDCd_yhHUnN7V8mVl3318rh7rblwOz_3hj3yuyrFSj-X4V39-_f8GMDeJ0w",
+      "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBkbydzIGFuZCBkb24ndHMgb2YgbGl2aW5nIHdpdGggdHlwZSAyIGRpYWJldGVzPyIsImxrIjoiR2lCa2IzTWdZVzVrSUdSdmJuUnpJRzltSUhSNWNHVWdNaUJrYVdGaVpYUmxjdyIsImJzIjoiYzVWUXV3ckNNQlRGTlpOenBvTkxCeFcxNmlZNHVQZ0hUZzVwazdTQk5wSGthdWpmR3pzSTBnNFc3bkFmNThFOXJHV0hXeTBJd2l0UXJhQ05ENFFvdkRXMlFqQ1ZEWEFhMUQwVWNrZ2pDa1VxblBNajM4ZnBQSFpucTZ1TGtDNVZTYzRIcEMyaGMwOW81NGMyYTc2c184Y3p4YllYWWZ0elkxNEtBdGI1VmpScDBnclJVRDIwMlBGTk9ZM0RDbmI2Q1UyNkxFQlltUnFiVWY5NGt2b0VNVzY1NEFuNVpkQllVdlBaR3ciLCJpZCI6ImZjXzYtNGNhLWVST3RuWTVOb1AyNGEyZ0FRXzUifQ==",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVRHZHJZM2szT0dSMFZUVlVaWFZQVldKeVVXTlZSM3B2UVZBeWRtbFlOVTFDU0hKUk0zWkZjVE51V0RSa1pXaFRPRXBEUlVkTWQxSnRaWEZIU1hVNGFpMUhaV3BVZEhSWVUyTkxlbTlQUkZOb05WUTBPVkZyUldKU1FSSVhOaTAwWTJFdFpWSlBkRzVaTlU1dlVESTBZVEpuUVZFYUlrRklUakJGTjBoQk5HaEZXa1ZLVERaSlgyWk1SM0V5UTIxRFVqTlBNazFHVW5jIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpQm9iM2NnYVhNZ2RIbHdaU0F5SUdScFlXSmxkR1Z6SUdScFlXZHViM05sWkJBQUdBRjl3a2hpUHciLCJxdWVzdGlvbiI6IldoYXQgYXJlIHRoZSBkbydzIGFuZCBkb24ndHMgb2YgbGl2aW5nIHdpdGggdHlwZSAyIGRpYWJldGVzPyIsImxrIjoiR2lCa2IzTWdZVzVrSUdSdmJuUnpJRzltSUhSNWNHVWdNaUJrYVdGaVpYUmxjdyIsImJzIjoiYzVWUXV3ckNNQlRGTlpOenBvTkxCeFcxNmlZNHVQZ0hUZzVwazdTQk5wSGthdWpmR3pzSTBnNFc3bkFmNThFOXJHV0hXeTBJd2l0UXJhQ05ENFFvdkRXMlFqQ1ZEWEFhMUQwVWNrZ2pDa1VxblBNajM4ZnBQSFpucTZ1TGtDNVZTYzRIcEMyaGMwOW81NGMyYTc2c184Y3p4YllYWWZ0elkxNEtBdGI1VmpScDBnclJVRDIwMlBGTk9ZM0RDbmI2Q1UyNkxFQlltUnFiVWY5NGt2b0VNVzY1NEFuNVpkQllVdlBaR3ciLCJpZCI6ImZjXzYtNGNhLWVST3RuWTVOb1AyNGEyZ0FRXzUifQ%3D%3D"
+    }
+  ],
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Doctors diagnose type 2 diabetes [Highlight start] using blood tests that measure your blood sugar levels [Highlight end] , usually confirmed with a second test unless you have clear symptoms and very high blood sugar.",
+        "snippet_highlighted_words": [
+          "[Highlight start] using blood tests that measure your blood sugar levels [Highlight end]"
+        ],
+        "reference_indexes": [
+          0,
+          1
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Main Diagnostic Tests"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "A1C Test: Shows your average blood sugar over the past 2 to 3 months without needing to fast. 6.5% or higher indicates diabetes (5.7%\u20136.4% is prediabetes).",
+            "reference_indexes": [
+              1,
+              5,
+              6
+            ]
+          },
+          {
+            "snippet": "Fasting Plasma Glucose (FPG) Test: Measures blood sugar after you go at least 8 hours without food or drinks other than water. 126 mg/dL or higher indicates diabetes (100\u2013125 mg/dL is prediabetes).",
+            "reference_indexes": [
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "snippet": "Oral Glucose Tolerance Test (OGTT): Checks blood sugar before\u2014and usually 2 hours after\u2014drinking a sugary glucose liquid. 200 mg/dL or higher at the 2-hour mark indicates diabetes (140\u2013199 mg/dL is prediabetes).",
+            "reference_indexes": [
+              0,
+              1
+            ]
+          },
+          {
+            "snippet": "Random Plasma Glucose Test: Can be taken anytime regardless of when you last ate. 200 mg/dL or higher along with classic symptoms (like frequent urination, extreme thirst, or unexplained weight loss) points to diabetes.",
+            "reference_indexes": [
+              1,
+              3,
+              5,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Confirming & Ruling Out Other Types"
+      },
+      {
+        "type": "paragraph",
+        "snippet": "If you don't have symptoms, your healthcare provider will typically repeat a test on another day\u2014or use two different tests\u2014to confirm the diagnosis. Sometimes a doctor will also order extra tests (like autoantibody or C-peptide checks) to make sure it isn't type 1 diabetes or another form.",
+        "reference_indexes": [
+          1,
+          4,
+          7,
+          8
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "You can read more about diagnostic cutoffs and testing guidelines on the American Diabetes Association Diabetes Diagnosis page.",
+        "snippet_links": [
+          {
+            "text": "American Diabetes Association Diabetes Diagnosis page",
+            "link": "https://diabetes.org/about-diabetes/diagnosis"
+          }
+        ],
+        "reference_indexes": [
+          1,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "Are you looking into this for yourself or someone else? Sharing any recent test results, symptoms, or risk factors can help me explain what those numbers might mean or how to prepare for a doctor's visit."
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Diagnosing Type 2 Diabetes | NYU Langone Health",
+        "link": "https://nyulangone.org/conditions/type-2-diabetes/diagnosis",
+        "snippet": "# Long-Term Effects Diagnostic Tests NYU Langone doctors diagnose type 2 diabetes based on the results of blood tests that measure blood sugar levels. Often, these...",
+        "source": "NYU Langone Health",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://nyulangone.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 1,
+        "title": "Diabetes Diagnosis & Tests | ADA",
+        "link": "https://diabetes.org/about-diabetes/diagnosis",
+        "snippet": "# Diabetes Diagnosis & Tests | ADA * Prediabetes * Managing Healthcare Costs * Call to Congress 2027 # Diabetes Diagnosis There are several ways to diagnose diabet...",
+        "source": "American Diabetes Association",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://diabetes.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTHc6MX7BPDol44xO8vA_gjEj3bdj1-AWfFkQvIe7kSGNjQ5_h9llYIM41oso1rKngmKroqBmis6DAM17BRAUybY78HrGh9gg6LwnL"
+      },
+      {
+        "index": 2,
+        "title": "Diabetes Type 2 - MedlinePlus",
+        "link": "https://medlineplus.gov/diabetestype2.html",
+        "snippet": "# Summary * How is type 2 diabetes diagnosed? Your provider will use blood tests to diagnose type 2 diabetes. The blood tests include: A1C test, which measures you...",
+        "source": "MedlinePlus (.gov)",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://medlineplus.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTS6FjnO9QZVMNNgcBaPTtCfaRZi161EpepOb3Sdz-aeseUFZmYL1yOXttDm5zKa7QwWSQqQgbxGq__sKPby-TosK12kWQbC0MX8zCr"
+      },
+      {
+        "index": 3,
+        "title": "Type 2 diabetes - Diagnosis and treatment - Mayo Clinic",
+        "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199",
+        "snippet": "# Advertisement * Random blood sugar test. Blood sugar values show in milligrams of sugar per deciliter (mg/dL) or millimoles of sugar per liter (mmol/L) of blood.",
+        "source": "Mayo Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.mayoclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnfVzz7VSS_TvphjHqH4_84Ti-gp5VpLM0E9Z1xUNeyOxzhsFQ2y-0OhinKn1BpZOgLI8Xf7wdFPOv3YYK2LoH2m1jG5QpAMSrNS73"
+      },
+      {
+        "index": 4,
+        "title": "2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes\u20142026 | Diabetes Care | American Diabetes Association",
+        "link": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes",
+        "snippet": "# Screening and Diagnosis of Diabetes FPG, 2-h PG during 75-g OGTT, and A1C are appropriate for screening and diagnosis. It should be noted that detection rates of...",
+        "source": "diabetesjournals.org",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://diabetesjournals.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZIfjrqwBZQrgO4FdjV9PKTCUnsKmfNJ4mQx40w-JgtdkGxflSuLVpInc5mra3WsGF3OB0eyqlYIYQOImBDpKA5oJkBd3VYGW74zI"
+      },
+      {
+        "index": 5,
+        "title": "Type 2 Diabetes: What It Is, Causes, Symptoms & Treatment",
+        "link": "https://my.clevelandclinic.org/health/diseases/21501-type-2-diabetes",
+        "snippet": "# What Is Type 2 Diabetes? Type 2 diabetes (T2D) happens when your body can't use insulin properly and/or doesn't make enough of it. This leads to high blood sugar...",
+        "source": "Cleveland Clinic",
+        "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://my.clevelandclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8-xN-UORrPh6j7g1JWjIAEwDl-EtctYfrqjn74E2QW5JbKs-QLPNaY-T-tcTiR7Q2DN9uEnztbN3B6WwocTuOe5L2glKO2uzugUBJ"
+      },
+      {
+        "index": 6,
+        "title": "Type 2 diabetes - Symptoms and diagnosis (Part 1)",
+        "link": "https://www.youtube.com/watch?t=123&v=FdLn9IDOfMU",
+        "snippet": "Diabetes can be diagnosed through point-of-care testing, such as a glucometer using a finger prick at a GP clinic. For younger patients, a urine sample with a dips...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+        "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREJ-6La49s1EZnHVNytK40LtUXW9ffxDRMtdusGVkvXrHXNHWDaTd3Yw0UELgDWPfbreu-Tg_l6n8ZNkdlbNFxJ0HAqwsy2J85bxow"
+      },
+      {
+        "index": 7,
+        "title": "Criteria for Diagnosing Diabetes",
+        "link": "https://www.cigna.com/knowledge-center/hw/criteria-for-diagnosing-diabetes-tj4293",
+        "snippet": "You will be diagnosed with diabetes if you meet one of the following criteria: * You have symptoms of diabetes and a blood sugar level equal to or greater than 200...",
+        "source": "Cigna",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.cigna.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 8,
+        "title": "Diabetes Testing | Diabetes | CDC",
+        "link": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+        "snippet": "# Why get tested Prediabetes and type 2 diabetes often don't have any symptoms. (Type 1 diabetes is different\u2014symptoms can develop quickly and can be severe.) That...",
+        "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.cdc.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4nHnkgJyjV9sku2jytchQ9TEoeosjCxPuhQXcOiGhAEm2Sf-2XRn5e1y9gFYGtr-eV8-O_DaxTGgl2Anz0brHjGho-V_8nU0fwZ26"
+      }
+    ]
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Type 2 diabetes - Diagnosis and treatment",
+      "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECDEQAQ&usg=AOvVaw3kwE8Yl1zB0FvIUzJeKwwW",
+      "displayed_link": "https://www.mayoclinic.org \u203a ... \u203a Type 2 diabetes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png",
+      "date": "Feb 27, 2025",
+      "snippet": "The glycated hemoglobin test most often diagnoses type 2 diabetes. Also called the A1C test, it reflects the average blood sugar level for the ...",
+      "snippet_highlighted_words": [
+        "The glycated hemoglobin test most often diagnoses type 2 diabetes"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Diagnosis",
+            "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199#diagnosis"
+          },
+          {
+            "title": "Treatment",
+            "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199#treatment"
+          },
+          {
+            "title": "Alternative medicine",
+            "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199#alternative-medicine"
+          },
+          {
+            "title": "Self-care",
+            "link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199#self-care"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "The glycated hemoglobin test most often diagnoses type 2 diabetes. Also called the A1C test, it reflects the average blood sugar level for the ...",
+          "source_info_link": "https://www.mayoclinic.org/diseases-conditions/type-2-diabetes/diagnosis-treatment/drc-20351199",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAA4UlEQVR4AbTQEZDEMBjF8TifrutZ3dbqUwrE6lj4oF4LF0ulSDBQh1AlECtUOlPpzP_mcNPZo9s38-g38-Ap_siHcV-J55YdYbehxKRQp7RROpO7WKJRJj2-9-p6MoYCt4B3afMTm7EUmK8LfnuckF9x7PU80y-Kpot1716wguAYFqPbfliK2dDU7il2kdx2uW78fz2UHlprdRxKa_1IBa4zYM_TAvNa4gSq0rr6gumGI4i9LiswlkgDokELNJTo5FARojrE3ZB1MABmWLkjSIIk706ova95h3j_M_okTTwAAGkFykLTe7HBAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cl9odHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kaXNlYXNlcy1jb25kaXRpb25zL3R5cGUtMi1kaWFiZXRlcy9kaWFnbm9zaXMtdHJlYXRtZW50L2RyYy0yMDM1MTE5ORIEGgIIABr6BBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQECAAQABgAIAAqCgoDaG93FYKVlT8qCQoCaXMVAAAAACooCgR0eXBlFWNAr0AaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFViArUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMViizMQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBXOwF0_GghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyX2h0dHBzOi8vd3d3Lm1heW9jbGluaWMub3JnL2Rpc2Vhc2VzLWNvbmRpdGlvbnMvdHlwZS0yLWRpYWJldGVzL2RpYWdub3Npcy10cmVhdG1lbnQvZHJjLTIwMzUxMTk5OkU8Yj5UeXBlIDIgZGlhYmV0ZXM8L2I-IC0gPGI-RGlhZ25vc2lzPC9iPiBhbmQgdHJlYXRtZW50IC0gTWF5byBDbGluaWNCngE8Yj5UaGUgZ2x5Y2F0ZWQgaGVtb2dsb2JpbiB0ZXN0IG1vc3Qgb2Z0ZW4gZGlhZ25vc2VzIHR5cGUgMiBkaWFiZXRlczwvYj4uIEFsc28gY2FsbGVkIHRoZSBBMUMgdGVzdCwgaXQgcmVmbGVjdHMgdGhlIGF2ZXJhZ2UgYmxvb2Qgc3VnYXIgbGV2ZWwgZm9yIHRoZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cl9odHRwczovL3d3dy5tYXlvY2xpbmljLm9yZy9kaXNlYXNlcy1jb25kaXRpb25zL3R5cGUtMi1kaWFiZXRlcy9kaWFnbm9zaXMtdHJlYXRtZW50L2RyYy0yMDM1MTE5ORIEGgIIABr6BBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQNQECAAQABgAIAAqCgoDaG93FYKVlT8qCQoCaXMVAAAAACooCgR0eXBlFWNAr0AaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFViArUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMViizMQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBXOwF0_GghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyX2h0dHBzOi8vd3d3Lm1heW9jbGluaWMub3JnL2Rpc2Vhc2VzLWNvbmRpdGlvbnMvdHlwZS0yLWRpYWJldGVzL2RpYWdub3Npcy10cmVhdG1lbnQvZHJjLTIwMzUxMTk5OkU8Yj5UeXBlIDIgZGlhYmV0ZXM8L2I-IC0gPGI-RGlhZ25vc2lzPC9iPiBhbmQgdHJlYXRtZW50IC0gTWF5byBDbGluaWNCngE8Yj5UaGUgZ2x5Y2F0ZWQgaGVtb2dsb2JpbiB0ZXN0IG1vc3Qgb2Z0ZW4gZGlhZ25vc2VzIHR5cGUgMiBkaWFiZXRlczwvYj4uIEFsc28gY2FsbGVkIHRoZSBBMUMgdGVzdCwgaXQgcmVmbGVjdHMgdGhlIGF2ZXJhZ2UgYmxvb2Qgc3VnYXIgbGV2ZWwgZm9yIHRoZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "Mayo Clinic"
+    },
+    {
+      "position": 2,
+      "title": "Diabetes Type 2",
+      "link": "https://medlineplus.gov/diabetestype2.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://medlineplus.gov/diabetestype2.html&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECDIQAQ&usg=AOvVaw3zOXClxI_cP7bCY0RuWB1D",
+      "displayed_link": "https://medlineplus.gov \u203a Health Topics",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEX____d8N_U7NaS0ZkQrS0jsDmKz5Iys0Q4tEkqsT5pw3RhwG3L6M5HuFY_tk96sdsAfscAgcgAgsgAfMaWweO137mu3LMAesVxrdnP4vEAdcP4_P4Ad8TJ3e_l8Pjc6vWO0JaIuN7w-fFLmdF1xn6y0OmlyOUpjMxfotVnqNcAccIzj82W0lcTAAABBUlEQVR4AZSPhaLCMAwAD3fWJkDnw_X_vw-ZPEWv3qskvEmtnlPjDo1mK6fZviM73ZLWM9n79Ga_tJ3BHVlvlReH3GFUXB3zE89Y0QlMe3k4M5g4scYHCEJrbRgBva9w4ttWACROxHikGY2r7c3JUjwj4pJSxikLn2Wz220u8Rak8bc0KzAuYt3p9EEVVqaSt3Hj3JZ6q1Vnq7ohiStpBXZWdjAawU5us10ldUtQfDKd3e5IHLDVXAahwt5I_nP-m5g9aJ4KB4_0qGolTCENxaoeMxZ7fiDWeOAZMfzHWnERKo-kbjfuobSnk30o5dbuSmMlx-od6YcuJzxwhyDJCS4jMg8AADMnGX0WJNKKAAAAAElFTkSuQmCC.png",
+      "date": "Jan 21, 2026",
+      "snippet": "How is type 2 diabetes diagnosed? \u00b7 A1C test, which measures your average blood glucose level over the past 3 months. \u00b7 Fasting plasma glucose ( ...",
+      "snippet_highlighted_words": [
+        "A1C test, which measures your average blood glucose level over the past 3 months"
+      ],
+      "sitelinks": {
+        "inline": [
+          {
+            "title": "Summary",
+            "link": "https://medlineplus.gov/diabetestype2.html#summary"
+          },
+          {
+            "title": "Diagnosis and Tests",
+            "link": "https://medlineplus.gov/diabetestype2.html#cat_92"
+          },
+          {
+            "title": "Living With",
+            "link": "https://medlineplus.gov/diabetestype2.html#cat_77"
+          },
+          {
+            "title": "Related Issues",
+            "link": "https://medlineplus.gov/diabetestype2.html#cat_47"
+          }
+        ]
+      },
+      "about_this_result": {
+        "source": {
+          "description": "How is type 2 diabetes diagnosed? \u00b7 A1C test, which measures your average blood glucose level over the past 3 months. \u00b7 Fasting plasma glucose ( ...",
+          "source_info_link": "https://medlineplus.gov/diabetestype2.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAhFBMVEX____d8N_U7NaS0ZkQrS0jsDmKz5Iys0Q4tEkqsT5pw3RhwG3L6M5HuFY_tk96sdsAfscAgcgAgsgAfMaWweO137mu3LMAesVxrdnP4vEAdcP4_P4Ad8TJ3e_l8Pjc6vWO0JaIuN7w-fFLmdF1xn6y0OmlyOUpjMxfotVnqNcAccIzj82W0lcTAAABBUlEQVR4AZSPhaLCMAwAD3fWJkDnw_X_vw-ZPEWv3qskvEmtnlPjDo1mK6fZviM73ZLWM9n79Ga_tJ3BHVlvlReH3GFUXB3zE89Y0QlMe3k4M5g4scYHCEJrbRgBva9w4ttWACROxHikGY2r7c3JUjwj4pJSxikLn2Wz220u8Rak8bc0KzAuYt3p9EEVVqaSt3Hj3JZ6q1Vnq7ohiStpBXZWdjAawU5us10ldUtQfDKd3e5IHLDVXAahwt5I_nP-m5g9aJ4KB4_0qGolTCENxaoeMxZ7fiDWeOAZMfzHWnERKo-kbjfuobSnk30o5dbuSmMlx-od6YcuJzxwhyDJCS4jMg8AADMnGX0WJNKKAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CipodHRwczovL21lZGxpbmVwbHVzLmdvdi9kaWFiZXRlc3R5cGUyLmh0bWwSBBoCCAAatAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCOBAgAEAAYACAAKgoKA2hvdxWhw-w_KgkKAmlzFQAAAAAqKAoEdHlwZRUJN8NAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhVunsJAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFWMg0kAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVax07PhoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMipodHRwczovL21lZGxpbmVwbHVzLmdvdi9kaWFiZXRlc3R5cGUyLmh0bWw6JDxiPkRpYWJldGVzIFR5cGUgMjwvYj4gLSBNZWRsaW5lUGx1c0KuAUhvdyBpcyB0eXBlIDIgZGlhYmV0ZXMgZGlhZ25vc2VkPyAmbWlkZG90OyA8Yj5BMUMgdGVzdCwgd2hpY2ggbWVhc3VyZXMgeW91ciBhdmVyYWdlIGJsb29kIGdsdWNvc2UgbGV2ZWwgb3ZlciB0aGUgcGFzdCAzIG1vbnRoczwvYj4uICZtaWRkb3Q7IEZhc3RpbmcgcGxhc21hIGdsdWNvc2UgKCZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CipodHRwczovL21lZGxpbmVwbHVzLmdvdi9kaWFiZXRlc3R5cGUyLmh0bWwSBBoCCAAatAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCOBAgAEAAYACAAKgoKA2hvdxWhw-w_KgkKAmlzFQAAAAAqKAoEdHlwZRUJN8NAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhVunsJAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFWMg0kAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVax07PhoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMipodHRwczovL21lZGxpbmVwbHVzLmdvdi9kaWFiZXRlc3R5cGUyLmh0bWw6JDxiPkRpYWJldGVzIFR5cGUgMjwvYj4gLSBNZWRsaW5lUGx1c0KuAUhvdyBpcyB0eXBlIDIgZGlhYmV0ZXMgZGlhZ25vc2VkPyAmbWlkZG90OyA8Yj5BMUMgdGVzdCwgd2hpY2ggbWVhc3VyZXMgeW91ciBhdmVyYWdlIGJsb29kIGdsdWNvc2UgbGV2ZWwgb3ZlciB0aGUgcGFzdCAzIG1vbnRoczwvYj4uICZtaWRkb3Q7IEZhc3RpbmcgcGxhc21hIGdsdWNvc2UgKCZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "MedlinePlus (.gov)",
+      "read_more_link": "https://medlineplus.gov/diabetestype2.html#:~:text=How%20is%20type%202%20diabetes,diagnosed%3F&text=A1C%20test%2C%20which%20measures%20your,over%20the%20past%203%20months.&text=Fasting%20plasma%20glucose%20(FPG)%20test%2C,your%20current%20blood%20glucose%20level."
+    },
+    {
+      "position": 3,
+      "title": "Diagnosing Type 2 Diabetes",
+      "link": "https://nyulangone.org/conditions/type-2-diabetes/diagnosis",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://nyulangone.org/conditions/type-2-diabetes/diagnosis&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECC4QAQ&usg=AOvVaw3-uz43yyE1jWEo4GfwaMei",
+      "displayed_link": "https://nyulangone.org \u203a type-2-diabetes \u203a diagnosis",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEyhAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-dAP-hAP_____46v_14v_BWv-6Rf-gAP-3Pv--Uf_67__uz_-qGf_-_f_Uif_qxP-nEv_Mdv8eCkQhAAAADnRSTlMAG8gpoeLEOfhlCiQXwksRQ0cAAAEGSURBVCiRfZPpsoMgDIXZZNMaseLW5b7_W94EbN06nl9hviFwyIGxr3wljZGVZ2eVTukCdVOuPCDutIVYoyJY7fiWGWUB4rvvun6OAFaZDdOAqvtX205DTbU2ewZ11zbNeE_wS7mCFYYFgkrnemd_QeuSh9z0CEGTo8_GI6StXmV_qD7DrAjKs0onf6j-L-Btn8tijreKySL5I4VH0zxCrtFvIZkp0llHYfvCXENqO42BNFLbXIbcFi80D3fS8EwXWhZz1NXJyrC1cvkIrBQXz8euHp6VFyPDYYszFGsURI7JlPzt2Sdg5Hc4BYxSK9Zoin00cazSKUGhFsrJH5n3nL4D33yHf_vzIwoFhoawAAAAAElFTkSuQmCC.png",
+      "snippet": "In an oral glucose tolerance test, you fast overnight, then a doctor or nurse draws blood and measures your blood sugar level. Next, you drink a liquid that ...",
+      "snippet_highlighted_words": [
+        "you fast overnight, then a doctor or nurse draws blood and measures your blood sugar level"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "In an oral glucose tolerance test, you fast overnight, then a doctor or nurse draws blood and measures your blood sugar level. Next, you drink a liquid that ...",
+          "source_info_link": "https://nyulangone.org/conditions/type-2-diabetes/diagnosis",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEVHcEyhAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-hAP-dAP-hAP_____46v_14v_BWv-6Rf-gAP-3Pv--Uf_67__uz_-qGf_-_f_Uif_qxP-nEv_Mdv8eCkQhAAAADnRSTlMAG8gpoeLEOfhlCiQXwksRQ0cAAAEGSURBVCiRfZPpsoMgDIXZZNMaseLW5b7_W94EbN06nl9hviFwyIGxr3wljZGVZ2eVTukCdVOuPCDutIVYoyJY7fiWGWUB4rvvun6OAFaZDdOAqvtX205DTbU2ewZ11zbNeE_wS7mCFYYFgkrnemd_QeuSh9z0CEGTo8_GI6StXmV_qD7DrAjKs0onf6j-L-Btn8tijreKySL5I4VH0zxCrtFvIZkp0llHYfvCXENqO42BNFLbXIbcFi80D3fS8EwXWhZz1NXJyrC1cvkIrBQXz8euHp6VFyPDYYszFGsURI7JlPzt2Sdg5Hc4BYxSK9Zoin00cazSKUGhFsrJH5n3nL4D33yHf_vzIwoFhoawAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjtodHRwczovL255dWxhbmdvbmUub3JnL2NvbmRpdGlvbnMvdHlwZS0yLWRpYWJldGVzL2RpYWdub3NpcxIEGgIIABrVBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQK8ECAAQABgAIAAqCgoDaG93FZHSQj8qCQoCaXMVAAAAACooCgR0eXBlFYYFtkAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFQM1tUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOS64QBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBUAAAAAGghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyO2h0dHBzOi8vbnl1bGFuZ29uZS5vcmcvY29uZGl0aW9ucy90eXBlLTItZGlhYmV0ZXMvZGlhZ25vc2lzOjY8Yj5EaWFnbm9zaW5nIFR5cGUgMiBEaWFiZXRlczwvYj4gfCBOWVUgTGFuZ29uZSBIZWFsdGhCrAFJbiBhbiBvcmFsIGdsdWNvc2UgdG9sZXJhbmNlIHRlc3QsIDxiPnlvdSBmYXN0IG92ZXJuaWdodCwgdGhlbiBhIGRvY3RvciBvciBudXJzZSBkcmF3cyBibG9vZCBhbmQgbWVhc3VyZXMgeW91ciBibG9vZCBzdWdhciBsZXZlbDwvYj4uIE5leHQsIHlvdSBkcmluayBhIGxpcXVpZCB0aGF0Jm5ic3A7Li4uSgJpcyICEAFIAFgAaAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjtodHRwczovL255dWxhbmdvbmUub3JnL2NvbmRpdGlvbnMvdHlwZS0yLWRpYWJldGVzL2RpYWdub3NpcxIEGgIIABrVBBICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQK8ECAAQABgAIAAqCgoDaG93FZHSQj8qCQoCaXMVAAAAACooCgR0eXBlFYYFtkAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFQM1tUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOS64QBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBUAAAAAGghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyO2h0dHBzOi8vbnl1bGFuZ29uZS5vcmcvY29uZGl0aW9ucy90eXBlLTItZGlhYmV0ZXMvZGlhZ25vc2lzOjY8Yj5EaWFnbm9zaW5nIFR5cGUgMiBEaWFiZXRlczwvYj4gfCBOWVUgTGFuZ29uZSBIZWFsdGhCrAFJbiBhbiBvcmFsIGdsdWNvc2UgdG9sZXJhbmNlIHRlc3QsIDxiPnlvdSBmYXN0IG92ZXJuaWdodCwgdGhlbiBhIGRvY3RvciBvciBudXJzZSBkcmF3cyBibG9vZCBhbmQgbWVhc3VyZXMgeW91ciBibG9vZCBzdWdhciBsZXZlbDwvYj4uIE5leHQsIHlvdSBkcmluayBhIGxpcXVpZCB0aGF0Jm5ic3A7Li4uSgJpcyICEAFIAFgAaAA",
+      "source": "NYU Langone Health",
+      "read_more_link": "https://nyulangone.org/conditions/type-2-diabetes/diagnosis#:~:text=In%20an%20oral%20glucose%20tolerance,tastes%20like%20a%20noncarbonated%20soda."
+    },
+    {
+      "position": 4,
+      "title": "Diabetes Diagnosis & Tests | ADA",
+      "link": "https://diabetes.org/about-diabetes/diagnosis",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://diabetes.org/about-diabetes/diagnosis&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECCkQAQ&usg=AOvVaw3lxHvh6zDI_aHcZl9bfZbZ",
+      "displayed_link": "https://diabetes.org \u203a About Diabetes",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEWqGCuoFymoEyepDiS0Q1GtLkCjABXjwcXYpaylAB2-YW779_f68vOqIjju2tz____-___nysy1U2H05ujIfojarLHq0NOwPkvPlpyqFSmgABycAATFho63WGLTmKKqIDK_bHbes7uzTlmsMUTPj5b___3fur7Ec3-1T18Tqot3AAAA70lEQVR4AbyPRQLDMAwEYzlMUpgZ___CKmW8ds0eofIHCQDxE0pV-011w9R_BbVsx1Xld1fwfKRAwPeMYUToxl9cBU-ZEFGawQcTgmEWETm5KD4zlmVZ1UjkN_Kjfc1M07T1mZpd8ZZW9sgKbYZu81YTaOyDplAGNjE8eKF6zp_RCLLhdjC2niFMLqEzKwCduSBFHTxYYXE0SlULwGp8dm2tB7Rsl2FkHEoGB8kd7-2AEiyHOC3hqqa40CrFNa0-O4SHloWiUY85v7tdawI1dW5yZx0sgy-BBtdSw7t2zgHazpcrVAr5UHF98-W0gQEA7ccQVvMz_KwAAAAASUVORK5CYII.png",
+      "snippet": "Learn how diabetes is diagnosed using the A1C test, Fasting Plasma Glucose, OGTT, and Random Plasma Glucose Test, There are several ways to diagnose diabetes. ...",
+      "snippet_highlighted_words": [
+        "diabetes",
+        "diagnosed",
+        "diagnose diabetes"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Learn how diabetes is diagnosed using the A1C test, Fasting Plasma Glucose, OGTT, and Random Plasma Glucose Test, There are several ways to diagnose diabetes. ...",
+          "source_info_link": "https://diabetes.org/about-diabetes/diagnosis",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEWqGCuoFymoEyepDiS0Q1GtLkCjABXjwcXYpaylAB2-YW779_f68vOqIjju2tz____-___nysy1U2H05ujIfojarLHq0NOwPkvPlpyqFSmgABycAATFho63WGLTmKKqIDK_bHbes7uzTlmsMUTPj5b___3fur7Ec3-1T18Tqot3AAAA70lEQVR4AbyPRQLDMAwEYzlMUpgZ___CKmW8ds0eofIHCQDxE0pV-011w9R_BbVsx1Xld1fwfKRAwPeMYUToxl9cBU-ZEFGawQcTgmEWETm5KD4zlmVZ1UjkN_Kjfc1M07T1mZpd8ZZW9sgKbYZu81YTaOyDplAGNjE8eKF6zp_RCLLhdjC2niFMLqEzKwCduSBFHTxYYXE0SlULwGp8dm2tB7Rsl2FkHEoGB8kd7-2AEiyHOC3hqqa40CrFNa0-O4SHloWiUY85v7tdawI1dW5yZx0sgy-BBtdSw7t2zgHazpcrVAr5UHF98-W0gQEA7ccQVvMz_KwAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL2RpYWJldGVzLm9yZy9hYm91dC1kaWFiZXRlcy9kaWFnbm9zaXMSBBoCCAAazAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCmBAgAEAAYACAAKgoKA2hvdxXWJq0-KgkKAmlzFQAAAAAqKAoEdHlwZRU1WU1AGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhUI5DVAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFf4evEAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVClrJPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMi1odHRwczovL2RpYWJldGVzLm9yZy9hYm91dC1kaWFiZXRlcy9kaWFnbm9zaXM6KzxiPkRpYWJldGVzIERpYWdub3NpczwvYj4gJmFtcDsgVGVzdHMgfCBBREFCvAFMZWFybiBob3cgPGI-ZGlhYmV0ZXM8L2I-IGlzIDxiPmRpYWdub3NlZDwvYj4gdXNpbmcgdGhlIEExQyB0ZXN0LCBGYXN0aW5nIFBsYXNtYSBHbHVjb3NlLCBPR1RULCBhbmQgUmFuZG9tIFBsYXNtYSBHbHVjb3NlIFRlc3QsIFRoZXJlIGFyZSBzZXZlcmFsIHdheXMgdG8gPGI-ZGlhZ25vc2UgZGlhYmV0ZXM8L2I-LiZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ci1odHRwczovL2RpYWJldGVzLm9yZy9hYm91dC1kaWFiZXRlcy9kaWFnbm9zaXMSBBoCCAAazAQSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCmBAgAEAAYACAAKgoKA2hvdxXWJq0-KgkKAmlzFQAAAAAqKAoEdHlwZRU1WU1AGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhUI5DVAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFf4evEAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVClrJPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMi1odHRwczovL2RpYWJldGVzLm9yZy9hYm91dC1kaWFiZXRlcy9kaWFnbm9zaXM6KzxiPkRpYWJldGVzIERpYWdub3NpczwvYj4gJmFtcDsgVGVzdHMgfCBBREFCvAFMZWFybiBob3cgPGI-ZGlhYmV0ZXM8L2I-IGlzIDxiPmRpYWdub3NlZDwvYj4gdXNpbmcgdGhlIEExQyB0ZXN0LCBGYXN0aW5nIFBsYXNtYSBHbHVjb3NlLCBPR1RULCBhbmQgUmFuZG9tIFBsYXNtYSBHbHVjb3NlIFRlc3QsIFRoZXJlIGFyZSBzZXZlcmFsIHdheXMgdG8gPGI-ZGlhZ25vc2UgZGlhYmV0ZXM8L2I-LiZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "American Diabetes Association"
+    },
+    {
+      "position": 5,
+      "title": "Diabetes Testing",
+      "link": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.cdc.gov/diabetes/diabetes-testing/index.html&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECCwQAQ&usg=AOvVaw2SzS9nkvz-itkjIMd5Be2t",
+      "displayed_link": "https://www.cdc.gov \u203a diabetes \u203a diabetes-testing",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwGWbgAV7cAWLcCV7cAV7cAV7cAT7UASLMfYLsCV7eNptb________g5_Tx9Pq2xuSlud7O2OwAPrBvkM1Oe8QAV7d3XXwyAAAAF3RSTlMAZZkbv_84__78-fn7__f49_X2__j17LsicwUAAACsSURBVHgB3Y8FcgMwDAQdUE-GMyr9_1OrMjNnjTdrDL_DZvsMuxD28hwnIcgLcicONCYVdXCTrqXmQtZYCluH6PA0cSWRWXMfwtor6xqs1vO11NIUQORYq_NQ2vIkVzKxq89dAsbhgzg3O-sSgUtVY-ZcAtzIybwO5jJZKVppnnDzlUqyRDrFEBt9vJVqI0fJORtwmZLcSAHgnXOTbuQzfFyGsEunT7PfhSPiDJ1fD1WvIDgAAAAAAElFTkSuQmCC.png",
+      "date": "May 15, 2024",
+      "snippet": "You'll fast (not eat) overnight before the test and have your blood drawn to measure your fasting blood sugar level. Then you'll drink the ...",
+      "snippet_highlighted_words": [
+        "have your blood drawn to measure your fasting blood sugar level"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "You'll fast (not eat) overnight before the test and have your blood drawn to measure your fasting blood sugar level. Then you'll drink the ...",
+          "source_info_link": "https://www.cdc.gov/diabetes/diabetes-testing/index.html",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwGWbgAV7cAWLcCV7cAV7cAV7cAT7UASLMfYLsCV7eNptb________g5_Tx9Pq2xuSlud7O2OwAPrBvkM1Oe8QAV7d3XXwyAAAAF3RSTlMAZZkbv_84__78-fn7__f49_X2__j17LsicwUAAACsSURBVHgB3Y8FcgMwDAQdUE-GMyr9_1OrMjNnjTdrDL_DZvsMuxD28hwnIcgLcicONCYVdXCTrqXmQtZYCluH6PA0cSWRWXMfwtor6xqs1vO11NIUQORYq_NQ2vIkVzKxq89dAsbhgzg3O-sSgUtVY-ZcAtzIybwO5jJZKVppnnDzlUqyRDrFEBt9vJVqI0fJORtwmZLcSAHgnXOTbuQzfFyGsEunT7PfhSPiDJ1fD1WvIDgAAAAAAElFTkSuQmCC.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5jZGMuZ292L2RpYWJldGVzL2RpYWJldGVzLXRlc3RpbmcvaW5kZXguaHRtbBIEGgIIABqvBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIkECAAQABgAIAAqCgoDaG93FSKwaT8qCQoCaXMVAAAAACooCgR0eXBlFZZIUkAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFSI4NUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOg_EQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBUAAAAAGghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyOGh0dHBzOi8vd3d3LmNkYy5nb3YvZGlhYmV0ZXMvZGlhYmV0ZXMtdGVzdGluZy9pbmRleC5odG1sOh08Yj5EaWFiZXRlczwvYj4gVGVzdGluZyAtIENEQ0KiAVlvdSYjMzk7bGwgZmFzdCAobm90IGVhdCkgb3Zlcm5pZ2h0IGJlZm9yZSB0aGUgdGVzdCBhbmQgPGI-aGF2ZSB5b3VyIGJsb29kIGRyYXduIHRvIG1lYXN1cmUgeW91ciBmYXN0aW5nIGJsb29kIHN1Z2FyIGxldmVsPC9iPi4gVGhlbiB5b3UmIzM5O2xsIGRyaW5rIHRoZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CjhodHRwczovL3d3dy5jZGMuZ292L2RpYWJldGVzL2RpYWJldGVzLXRlc3RpbmcvaW5kZXguaHRtbBIEGgIIABqvBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIkECAAQABgAIAAqCgoDaG93FSKwaT8qCQoCaXMVAAAAACooCgR0eXBlFZZIUkAaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFSI4NUAaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOg_EQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBUAAAAAGghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyOGh0dHBzOi8vd3d3LmNkYy5nb3YvZGlhYmV0ZXMvZGlhYmV0ZXMtdGVzdGluZy9pbmRleC5odG1sOh08Yj5EaWFiZXRlczwvYj4gVGVzdGluZyAtIENEQ0KiAVlvdSYjMzk7bGwgZmFzdCAobm90IGVhdCkgb3Zlcm5pZ2h0IGJlZm9yZSB0aGUgdGVzdCBhbmQgPGI-aGF2ZSB5b3VyIGJsb29kIGRyYXduIHRvIG1lYXN1cmUgeW91ciBmYXN0aW5nIGJsb29kIHN1Z2FyIGxldmVsPC9iPi4gVGhlbiB5b3UmIzM5O2xsIGRyaW5rIHRoZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "read_more_link": "https://www.cdc.gov/diabetes/diabetes-testing/index.html#:~:text=You'll%20fast%20(not%20eat)%20overnight,your%20blood%20sugar%20level%20checked."
+    },
+    {
+      "position": 6,
+      "title": "Type 2 Diabetes: What It Is, Causes, Symptoms & Treatment",
+      "link": "https://my.clevelandclinic.org/health/diseases/21501-type-2-diabetes",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://my.clevelandclinic.org/health/diseases/21501-type-2-diabetes&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECCoQAQ&usg=AOvVaw3qKokqtf6afoc6wBVmrFcN",
+      "displayed_link": "https://my.clevelandclinic.org \u203a health \u203a diseases \u203a 215...",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png",
+      "date": "Nov 25, 2025",
+      "snippet": "Blood tests can diagnose T2D , and others lower it. Fasting plasma glucose test: You typically get this test in the morning after an eight-hour ...",
+      "snippet_highlighted_words": [
+        "Blood tests can diagnose T2D"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Blood tests can diagnose T2D , and others lower it. Fasting plasma glucose test: You typically get this test in the morning after an eight-hour ...",
+          "source_info_link": "https://my.clevelandclinic.org/health/diseases/21501-type-2-diabetes",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEX___9HcEz_______________8JhEEGeb8AfTEAcbzB1uvD2smkx8NTlctUnW_nYckkAAAABnRSTlP_AOoNmTnE_icJAAAAnUlEQVQoka2T2RLDIAhFL2qsW_L_n1tc0qAZbWba8yJ4HkAGQaSNwg1lNBFou5vKRtAzB1YGCL6xA_sZB7Diev7V8CFcMVBamUk8k7VQLT9Kn64ukx-lfMN_ZHl4J-tAKoGRsssjI6XMD8dImfPjjK21vRQXP0o5vlHa3ISLsRx2lOWC5Sf-KtVcqrxgyTWONpBMygu2XM3lUq--wxuJ4QrRHTCrwAAAAABJRU5ErkJggg.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CkRodHRwczovL215LmNsZXZlbGFuZGNsaW5pYy5vcmcvaGVhbHRoL2Rpc2Vhc2VzLzIxNTAxLXR5cGUtMi1kaWFiZXRlcxIEGgIIABrfBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkECAAQABgAIAAqCgoDaG93FRI4pz8qCQoCaXMVAAAAACooCgR0eXBlFW5c00AaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFTA100AaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOAzZQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBW9jNU-GghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyRGh0dHBzOi8vbXkuY2xldmVsYW5kY2xpbmljLm9yZy9oZWFsdGgvZGlzZWFzZXMvMjE1MDEtdHlwZS0yLWRpYWJldGVzOkQ8Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-OiBXaGF0IEl0IElzLCBDYXVzZXMsIFN5bXB0b21zICZhbXA7IFRyZWF0bWVudEKfATxiPkJsb29kIHRlc3RzIGNhbiBkaWFnbm9zZSBUMkQ8L2I-ICwgYW5kIG90aGVycyBsb3dlciBpdC4gRmFzdGluZyBwbGFzbWEgZ2x1Y29zZSB0ZXN0OiBZb3UgdHlwaWNhbGx5IGdldCB0aGlzIHRlc3QgaW4gdGhlIG1vcm5pbmcgYWZ0ZXIgYW4gZWlnaHQtaG91ciZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CkRodHRwczovL215LmNsZXZlbGFuZGNsaW5pYy5vcmcvaGVhbHRoL2Rpc2Vhc2VzLzIxNTAxLXR5cGUtMi1kaWFiZXRlcxIEGgIIABrfBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkECAAQABgAIAAqCgoDaG93FRI4pz8qCQoCaXMVAAAAACooCgR0eXBlFW5c00AaBXR5cGVzGgV0eXBlMhoNdHlwZTJkaWFiZXRlcyoyCgEyFTA100AaAmlpGgN0d28aBXR5cGUyGg10eXBlMmRpYWJldGVzGgkyZGlhYmV0ZXMqOAoIZGlhYmV0ZXMVOAzZQBoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzGg1pdjtwO2RpYWJldGVzKk4KCWRpYWdub3NlZBW9jNU-GghkaWFnbm9zZRoKZGlhZ25vc2luZxoJZGlhZ25vc2lzGgt1bmRpYWdub3NlZBoOaXY7cDtkaWFnbm9zZWQyRGh0dHBzOi8vbXkuY2xldmVsYW5kY2xpbmljLm9yZy9oZWFsdGgvZGlzZWFzZXMvMjE1MDEtdHlwZS0yLWRpYWJldGVzOkQ8Yj5UeXBlIDIgRGlhYmV0ZXM8L2I-OiBXaGF0IEl0IElzLCBDYXVzZXMsIFN5bXB0b21zICZhbXA7IFRyZWF0bWVudEKfATxiPkJsb29kIHRlc3RzIGNhbiBkaWFnbm9zZSBUMkQ8L2I-ICwgYW5kIG90aGVycyBsb3dlciBpdC4gRmFzdGluZyBwbGFzbWEgZ2x1Y29zZSB0ZXN0OiBZb3UgdHlwaWNhbGx5IGdldCB0aGlzIHRlc3QgaW4gdGhlIG1vcm5pbmcgYWZ0ZXIgYW4gZWlnaHQtaG91ciZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "Cleveland Clinic"
+    },
+    {
+      "position": 7,
+      "title": "Diagnosis of Type 2 Diabetes",
+      "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE",
+      "displayed_link": "193.6K+ views",
+      "date": "12 years ago",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIs2_tAvPJakYgrVly4_VlGrPYlxtZET6NYJ71jUAJ0ThviAh7psfuSg&s",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+      "snippet": "Diabetes is diagnosed through laboratory blood tests: the fasting blood glucose test, hemoglobin A1c test, and the oral glucose tolerance test.",
+      "duration": "4:31",
+      "key_moments": [
+        {
+          "time": "01:05",
+          "title": "Oral Glucose Tolerance Test",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=65"
+        },
+        {
+          "time": "01:43",
+          "title": "Complications of Diabetes",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=103"
+        },
+        {
+          "time": "02:17",
+          "title": "Diabetic Kidney Disease",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=137"
+        },
+        {
+          "time": "03:05",
+          "title": "Monitoring diabetes",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=185"
+        },
+        {
+          "time": "03:19",
+          "title": "Monitoring of Type 2 Diabetes",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=199"
+        },
+        {
+          "time": "04:01",
+          "title": "Summary",
+          "link": "https://www.youtube.com/watch?v=pAb0Odjj5xE&t=241"
+        }
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "Diabetes is diagnosed through laboratory blood tests: the fasting blood glucose test, hemoglobin A1c test, and the oral glucose tolerance test.",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+        }
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBBYjBPZGpqNXhFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PXBBYjBPZGpqNXhFEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+      "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQYKo5-QXFrUZnzsyA4zPhB0rSgSS63XB_4nw",
+      "source": "YouTube \u00b7 Animated Diabetes Patient"
+    },
+    {
+      "position": 8,
+      "title": "Diabetes Tests & Diagnosis - NIDDK",
+      "link": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECC8QAQ&usg=AOvVaw08N-iBXme-qlnIxWdxYozN",
+      "displayed_link": "https://www.niddk.nih.gov \u203a ... \u203a Diabetes Overview",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____x8vJfYGVUVVpHSU7w7vKIpGZgiR7T28nFxcZZWl9kZWlhYmaMjJD3-fVfixlljSlcXWHh4uKpu5RljyVdXmJaW193eHuTlJaoqaq6u7xsbXDV1da9y62ZsH-am51ukjvm6uLKy8tQUVbK1MBxcnV8nFXV3c2foKGBgoWIiouys7R1l0fJyczD0LVdihGPqHBl5IXXAAABMUlEQVR4AbXQBWKEMBRF0UfSkfCDa2Tcffa_upJC3e3iHDT4rzzGn3fT6w-GHQqfnieDMIrvMaEX8TTLM9yjz4hYIX1K3E4pK8S5d__YtC6Y0iYthWIssKVvR_m4xZKAwhfWgKc6YRNwSZhGs3tM54sOF4sanHy9zPv3uELVIppCTsSxjjYdGuXpOxREW3CSuzCOw_s7Fx7ax_rFpEHeG-cj3COrWhQJa-5kk1k0vf-VCVER7GnCdpWkVSA5-vnyfhCYGzRJzK2IWHLY5Ov3hk_iGG1anC-K5_HT-XJFlzi8CNkIX0lXmGtoDVFtKw9qP9kBO9jKoTBz26CA0EhrKOuu3dtde6ddze8RO4epQm32HaZcdDjfOlQCe08dHAqLuhGBuan2wKGqJkDtYdXDP3UL6wMf5DNYHcoAAAAASUVORK5CYII.png",
+      "snippet": "What tests are used to diagnose diabetes? \u00b7 Fasting plasma glucose test \u00b7 A1C test \u00b7 Random plasma glucose test \u00b7 Glucose challenge test \u00b7 Oral glucose tolerance ...",
+      "snippet_highlighted_words": [
+        "Fasting plasma glucose test"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "What tests are used to diagnose diabetes? \u00b7 Fasting plasma glucose test \u00b7 A1C test \u00b7 Random plasma glucose test \u00b7 Glucose challenge test \u00b7 Oral glucose tolerance ...",
+          "source_info_link": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____x8vJfYGVUVVpHSU7w7vKIpGZgiR7T28nFxcZZWl9kZWlhYmaMjJD3-fVfixlljSlcXWHh4uKpu5RljyVdXmJaW193eHuTlJaoqaq6u7xsbXDV1da9y62ZsH-am51ukjvm6uLKy8tQUVbK1MBxcnV8nFXV3c2foKGBgoWIiouys7R1l0fJyczD0LVdihGPqHBl5IXXAAABMUlEQVR4AbXQBWKEMBRF0UfSkfCDa2Tcffa_upJC3e3iHDT4rzzGn3fT6w-GHQqfnieDMIrvMaEX8TTLM9yjz4hYIX1K3E4pK8S5d__YtC6Y0iYthWIssKVvR_m4xZKAwhfWgKc6YRNwSZhGs3tM54sOF4sanHy9zPv3uELVIppCTsSxjjYdGuXpOxREW3CSuzCOw_s7Fx7ax_rFpEHeG-cj3COrWhQJa-5kk1k0vf-VCVER7GnCdpWkVSA5-vnyfhCYGzRJzK2IWHLY5Ov3hk_iGG1anC-K5_HT-XJFlzi8CNkIX0lXmGtoDVFtKw9qP9kBO9jKoTBz26CA0EhrKOuu3dtde6ddze8RO4epQm32HaZcdDjfOlQCe08dHAqLuhGBuan2wKGqJkDtYdXDP3UL6wMf5DNYHcoAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ck5odHRwczovL3d3dy5uaWRkay5uaWguZ292L2hlYWx0aC1pbmZvcm1hdGlvbi9kaWFiZXRlcy9vdmVydmlldy90ZXN0cy1kaWFnbm9zaXMSBBoCCAAajgUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDoBAgAEAAYACAAKgoKA2hvdxXmxAs_KgkKAmlzFQAAAAAqKAoEdHlwZRVjdHpAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhXXS2BAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFfHL90AaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVa0lFPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMk5odHRwczovL3d3dy5uaWRkay5uaWguZ292L2hlYWx0aC1pbmZvcm1hdGlvbi9kaWFiZXRlcy9vdmVydmlldy90ZXN0cy1kaWFnbm9zaXM6NDxiPkRpYWJldGVzPC9iPiBUZXN0cyAmYW1wOyA8Yj5EaWFnbm9zaXM8L2I-IC0gTklEREtC1AFXaGF0IHRlc3RzIGFyZSB1c2VkIHRvIGRpYWdub3NlIGRpYWJldGVzPyAmbWlkZG90OyA8Yj5GYXN0aW5nIHBsYXNtYSBnbHVjb3NlIHRlc3Q8L2I-ICZtaWRkb3Q7IEExQyB0ZXN0ICZtaWRkb3Q7IFJhbmRvbSBwbGFzbWEgZ2x1Y29zZSB0ZXN0ICZtaWRkb3Q7IEdsdWNvc2UgY2hhbGxlbmdlIHRlc3QgJm1pZGRvdDsgT3JhbCBnbHVjb3NlIHRvbGVyYW5jZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ck5odHRwczovL3d3dy5uaWRkay5uaWguZ292L2hlYWx0aC1pbmZvcm1hdGlvbi9kaWFiZXRlcy9vdmVydmlldy90ZXN0cy1kaWFnbm9zaXMSBBoCCAAajgUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDoBAgAEAAYACAAKgoKA2hvdxXmxAs_KgkKAmlzFQAAAAAqKAoEdHlwZRVjdHpAGgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhXXS2BAGgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFfHL90AaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQVa0lFPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMk5odHRwczovL3d3dy5uaWRkay5uaWguZ292L2hlYWx0aC1pbmZvcm1hdGlvbi9kaWFiZXRlcy9vdmVydmlldy90ZXN0cy1kaWFnbm9zaXM6NDxiPkRpYWJldGVzPC9iPiBUZXN0cyAmYW1wOyA8Yj5EaWFnbm9zaXM8L2I-IC0gTklEREtC1AFXaGF0IHRlc3RzIGFyZSB1c2VkIHRvIGRpYWdub3NlIGRpYWJldGVzPyAmbWlkZG90OyA8Yj5GYXN0aW5nIHBsYXNtYSBnbHVjb3NlIHRlc3Q8L2I-ICZtaWRkb3Q7IEExQyB0ZXN0ICZtaWRkb3Q7IFJhbmRvbSBwbGFzbWEgZ2x1Y29zZSB0ZXN0ICZtaWRkb3Q7IEdsdWNvc2UgY2hhbGxlbmdlIHRlc3QgJm1pZGRvdDsgT3JhbCBnbHVjb3NlIHRvbGVyYW5jZSZuYnNwOy4uLkoCaXMiAhABSABYAGgA",
+      "source": "National Institutes of Health (NIH) | (.gov)",
+      "read_more_link": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis#:~:text=What%20tests%20are%20used%20to,diagnose%20diabetes%3F&text=Fasting%20plasma%20glucose%20test&text=A1C%20test&text=Random%20plasma%20glucose%20test&text=Glucose%20challenge%20test&text=Oral%20glucose%20tolerance%20test"
+    },
+    {
+      "position": 9,
+      "title": "Criteria for Diagnosing Diabetes",
+      "link": "https://www.cigna.com/knowledge-center/hw/criteria-for-diagnosing-diabetes-tj4293",
+      "redirect_link": "https://www.google.com/url?opi=89978449&q=https://www.cigna.com/knowledge-center/hw/criteria-for-diagnosing-diabetes-tj4293&sa=U&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQFnoECCsQAQ&usg=AOvVaw00K6feYBVlP8w4WLqqGrDB",
+      "displayed_link": "https://www.cigna.com \u203a ... \u203a Wellness Library",
+      "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAYAAABqBU3hAAABcElEQVR4Ab3WA2wgQQCF4T07ONsXnG3bti84-2KdbasxG9YNaiusbdvu9K-3U2N2ky9O3tux1tmvn99x2SCMwhTMwBzMw2KswibswTFcxn08wQ-YwhkhXQ2egiN4Awv4IgSRiEECUpCBHOSjGGWohJDkdSa4L5bjE0JQBtFLfDsKn4p3SIZQ4G974dvhA6FIKS61Ft4X55EEoVAc5snhfXAemRCKmWOwXGAbEiEUq8RNNAufAh8IA8Rgtr5AP7xFFYQBvqCf_u8XIwnCAIlYrP_7vngHYYAqPEdf_eKbggAIA3hgIprt_ZMoMmjhbUCLk-8bhGJR2A-ttQJOive7PdbI4foCEYqCA_AIY-RwuUBqL67wFFjjGqZAq9fugyMdohuKkQA3_MYVzMeQTgXrCsR0YjizEARbfMMt7MAcjIAm68pbz1MeSiTDHu9wFsswHoOgAd0PlQuYQCAb1riOeRjaq2HtFLgOJxzEcDlI9VcNdF53-TgDExIAAAAASUVORK5CYII.png",
+      "snippet": "You have symptoms of diabetes and a blood sugar level equal to or greater than 200 mg/dL. \u00b7 Your fasting blood sugar level is equal to or greater than 126 mg/dL.",
+      "snippet_highlighted_words": [
+        "You have symptoms of diabetes and a blood sugar level equal to or greater than 200 mg/dL"
+      ],
+      "about_this_result": {
+        "source": {
+          "description": "You have symptoms of diabetes and a blood sugar level equal to or greater than 200 mg/dL. \u00b7 Your fasting blood sugar level is equal to or greater than 126 mg/dL.",
+          "source_info_link": "https://www.cigna.com/knowledge-center/hw/criteria-for-diagnosing-diabetes-tj4293",
+          "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAXCAYAAABqBU3hAAABcElEQVR4Ab3WA2wgQQCF4T07ONsXnG3bti84-2KdbasxG9YNaiusbdvu9K-3U2N2ky9O3tux1tmvn99x2SCMwhTMwBzMw2KswibswTFcxn08wQ-YwhkhXQ2egiN4Awv4IgSRiEECUpCBHOSjGGWohJDkdSa4L5bjE0JQBtFLfDsKn4p3SIZQ4G974dvhA6FIKS61Ft4X55EEoVAc5snhfXAemRCKmWOwXGAbEiEUq8RNNAufAh8IA8Rgtr5AP7xFFYQBvqCf_u8XIwnCAIlYrP_7vngHYYAqPEdf_eKbggAIA3hgIprt_ZMoMmjhbUCLk-8bhGJR2A-ttQJOive7PdbI4foCEYqCA_AIY-RwuUBqL67wFFjjGqZAq9fugyMdohuKkQA3_MYVzMeQTgXrCsR0YjizEARbfMMt7MAcjIAm68pbz1MeSiTDHu9wFsswHoOgAd0PlQuYQCAb1riOeRjaq2HtFLgOJxzEcDlI9VcNdF53-TgDExIAAAAASUVORK5CYII.png"
+        },
+        "languages": [
+          "en"
+        ],
+        "regions": [
+          "US"
+        ]
+      },
+      "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=ClFodHRwczovL3d3dy5jaWduYS5jb20va25vd2xlZGdlLWNlbnRlci9ody9jcml0ZXJpYS1mb3ItZGlhZ25vc2luZy1kaWFiZXRlcy10ajQyOTMSBBoCCAAa5wQSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkDBBAgAEAAYACAAKgoKA2hvdxVHnns_KgkKAmlzFQAAAAAqKAoEdHlwZRVf2OM_GgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhWIvaU_GgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFVzguEAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQV5hGHPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMlFodHRwczovL3d3dy5jaWduYS5jb20va25vd2xlZGdlLWNlbnRlci9ody9jcml0ZXJpYS1mb3ItZGlhZ25vc2luZy1kaWFiZXRlcy10ajQyOTM6L0NyaXRlcmlhIGZvciA8Yj5EaWFnbm9zaW5nIERpYWJldGVzPC9iPiAtIENpZ25hQq8BPGI-WW91IGhhdmUgc3ltcHRvbXMgb2YgZGlhYmV0ZXMgYW5kIGEgYmxvb2Qgc3VnYXIgbGV2ZWwgZXF1YWwgdG8gb3IgZ3JlYXRlciB0aGFuIDIwMCBtZy9kTDwvYj4uICZtaWRkb3Q7IFlvdXIgZmFzdGluZyBibG9vZCBzdWdhciBsZXZlbCBpcyBlcXVhbCB0byBvciBncmVhdGVyIHRoYW4gMTI2IG1nL2RMLkoCaXMiAhABSABYAGgA",
+      "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=ClFodHRwczovL3d3dy5jaWduYS5jb20va25vd2xlZGdlLWNlbnRlci9ody9jcml0ZXJpYS1mb3ItZGlhZ25vc2luZy1kaWFiZXRlcy10ajQyOTMSBBoCCAAa5wQSAggAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkDBBAgAEAAYACAAKgoKA2hvdxVHnns_KgkKAmlzFQAAAAAqKAoEdHlwZRVf2OM_GgV0eXBlcxoFdHlwZTIaDXR5cGUyZGlhYmV0ZXMqMgoBMhWIvaU_GgJpaRoDdHdvGgV0eXBlMhoNdHlwZTJkaWFiZXRlcxoJMmRpYWJldGVzKjgKCGRpYWJldGVzFVzguEAaDXR5cGUyZGlhYmV0ZXMaCTJkaWFiZXRlcxoNaXY7cDtkaWFiZXRlcypOCglkaWFnbm9zZWQV5hGHPxoIZGlhZ25vc2UaCmRpYWdub3NpbmcaCWRpYWdub3NpcxoLdW5kaWFnbm9zZWQaDml2O3A7ZGlhZ25vc2VkMlFodHRwczovL3d3dy5jaWduYS5jb20va25vd2xlZGdlLWNlbnRlci9ody9jcml0ZXJpYS1mb3ItZGlhZ25vc2luZy1kaWFiZXRlcy10ajQyOTM6L0NyaXRlcmlhIGZvciA8Yj5EaWFnbm9zaW5nIERpYWJldGVzPC9iPiAtIENpZ25hQq8BPGI-WW91IGhhdmUgc3ltcHRvbXMgb2YgZGlhYmV0ZXMgYW5kIGEgYmxvb2Qgc3VnYXIgbGV2ZWwgZXF1YWwgdG8gb3IgZ3JlYXRlciB0aGFuIDIwMCBtZy9kTDwvYj4uICZtaWRkb3Q7IFlvdXIgZmFzdGluZyBibG9vZCBzdWdhciBsZXZlbCBpcyBlcXVhbCB0byBvciBncmVhdGVyIHRoYW4gMTI2IG1nL2RMLkoCaXMiAhABSABYAGgA",
+      "source": "Cigna",
+      "read_more_link": "https://www.cigna.com/knowledge-center/hw/criteria-for-diagnosing-diabetes-tj4293#:~:text=You%20have%20symptoms%20of%20diabetes,or%20greater%20than%20200%20mg%2FdL.&text=Your%20fasting%20blood%20sugar%20level,or%20greater%20than%20126%20mg%2FdL."
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "How is type 2 diabetes treated",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=How+is+type+2+diabetes+treated&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhREAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=How+is+type+2+diabetes+treated"
+    },
+    {
+      "block_position": 1,
+      "query": "Just diagnosed with type 2 diabetes what can I eat",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=Just+diagnosed+with+type+2+diabetes+what+can+I+eat&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhVEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Just+diagnosed+with+type+2+diabetes+what+can+I+eat"
+    },
+    {
+      "block_position": 1,
+      "query": "Type 2 diabetes is it dangerous",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=Type+2+diabetes+is+it+dangerous&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhUEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Type+2+diabetes+is+it+dangerous"
+    },
+    {
+      "block_position": 1,
+      "query": "Type 2 diabetes diagnosis criteria",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=Type+2+diabetes+diagnosis+criteria&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhTEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Type+2+diabetes+diagnosis+criteria"
+    },
+    {
+      "block_position": 1,
+      "query": "How to diagnose type 1 diabetes vs type 2",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=How+to+diagnose+type+1+diabetes+vs+type+2&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhSEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=How+to+diagnose+type+1+diabetes+vs+type+2"
+    },
+    {
+      "block_position": 1,
+      "query": "Newly diagnosed type 2 diabetes guidelines",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=Newly+diagnosed+type+2+diabetes+guidelines&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhOEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=Newly+diagnosed+type+2+diabetes+guidelines"
+    },
+    {
+      "block_position": 1,
+      "query": "What level of blood sugar is dangerous for type 2 diabetes",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=What+level+of+blood+sugar+is+dangerous+for+type+2+diabetes&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhPEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=What+level+of+blood+sugar+is+dangerous+for+type+2+diabetes"
+    },
+    {
+      "block_position": 1,
+      "query": "4 Top tests for diabetes",
+      "link": "https://www.google.com/search?sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&q=4+Top+tests+for+diabetes&sa=X&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ1QJ6BAhQEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=4+Top+tests+for+diabetes"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=how+is+type+2+diabetes+diagnosed&sca_esv=e81d6517f99d42ba&gl=us&hl=en&sxsrf=AKL5yDiihraBMl6ICanZVXlqyVOn9bRr2g:1797058283958&ei=6-4ca-eROtnY5NoP24a2gAQ&start=10&sa=N&sstk=AYl2yk_sPYCTmS2DoVeG6mCHPB8Hd0_yH1JK_tGIntzE8crgHFibRZa-erk6IDDf6Qb_adCK4PzDxGD12WcxtJR5rabcp2Edjjrciw&ved=2ahUKEwins5_lo82YAxVZLFkFHVuDDUAQ8NMDegQIQxAN"
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=how+is+type+2+diabetes+diagnosed&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=Austin%2C+Texas%2C+United+States&q=how+is+type+2+diabetes+diagnosed&start=10"
+  }
+}
