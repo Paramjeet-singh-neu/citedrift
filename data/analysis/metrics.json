@@ -1,104 +1,104 @@
 {
-  "n_manifest_rows": 1248,
+  "n_manifest_rows": 1260,
   "n_citations": 6967,
   "n_answers": 789,
   "aio_presence": {
     "by_query": {
       "t2d_symptoms": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 68,
-        "runs_failed_fetch": 36,
+        "runs_failed_fetch": 37,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6538461538461539,
-        "n": 104
+        "presence_rate": 0.6476190476190476,
+        "n": 105
       },
       "t2d_diagnosis": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 68,
-        "runs_failed_fetch": 36,
+        "runs_failed_fetch": 37,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6538461538461539,
-        "n": 104
+        "presence_rate": 0.6476190476190476,
+        "n": 105
       },
       "t2d_treatment": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 68,
-        "runs_failed_fetch": 36,
+        "runs_failed_fetch": 37,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6538461538461539,
-        "n": 104
+        "presence_rate": 0.6476190476190476,
+        "n": 105
       },
       "t2d_branded": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 66,
-        "runs_failed_fetch": 38,
+        "runs_failed_fetch": 39,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6346153846153846,
-        "n": 104
+        "presence_rate": 0.6285714285714286,
+        "n": 105
       },
       "t2d_hcp": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 66,
-        "runs_failed_fetch": 37,
+        "runs_failed_fetch": 38,
         "runs_genuine_absence": 1,
-        "presence_rate": 0.6346153846153846,
-        "n": 104
+        "presence_rate": 0.6285714285714286,
+        "n": 105
       },
       "htn_symptoms": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 66,
-        "runs_failed_fetch": 38,
+        "runs_failed_fetch": 39,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6346153846153846,
-        "n": 104
+        "presence_rate": 0.6285714285714286,
+        "n": 105
       },
       "htn_diagnosis": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 65,
-        "runs_failed_fetch": 39,
+        "runs_failed_fetch": 40,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.625,
-        "n": 104
+        "presence_rate": 0.6190476190476191,
+        "n": 105
       },
       "htn_treatment": {
-        "runs_attempted": 104,
+        "runs_attempted": 105,
         "runs_with_complete_aio": 65,
-        "runs_failed_fetch": 38,
-        "runs_genuine_absence": 1,
-        "presence_rate": 0.625,
-        "n": 104
-      },
-      "htn_branded": {
-        "runs_attempted": 104,
-        "runs_with_complete_aio": 66,
-        "runs_failed_fetch": 38,
-        "runs_genuine_absence": 0,
-        "presence_rate": 0.6346153846153846,
-        "n": 104
-      },
-      "htn_hcp": {
-        "runs_attempted": 104,
-        "runs_with_complete_aio": 64,
         "runs_failed_fetch": 39,
         "runs_genuine_absence": 1,
-        "presence_rate": 0.6153846153846154,
-        "n": 104
+        "presence_rate": 0.6190476190476191,
+        "n": 105
       },
-      "pah_symptoms": {
-        "runs_attempted": 104,
-        "runs_with_complete_aio": 63,
-        "runs_failed_fetch": 40,
-        "runs_genuine_absence": 1,
-        "presence_rate": 0.6057692307692307,
-        "n": 104
+      "htn_branded": {
+        "runs_attempted": 105,
+        "runs_with_complete_aio": 66,
+        "runs_failed_fetch": 39,
+        "runs_genuine_absence": 0,
+        "presence_rate": 0.6285714285714286,
+        "n": 105
       },
-      "pah_branded": {
-        "runs_attempted": 104,
+      "htn_hcp": {
+        "runs_attempted": 105,
         "runs_with_complete_aio": 64,
         "runs_failed_fetch": 40,
+        "runs_genuine_absence": 1,
+        "presence_rate": 0.6095238095238096,
+        "n": 105
+      },
+      "pah_symptoms": {
+        "runs_attempted": 105,
+        "runs_with_complete_aio": 63,
+        "runs_failed_fetch": 41,
+        "runs_genuine_absence": 1,
+        "presence_rate": 0.6,
+        "n": 105
+      },
+      "pah_branded": {
+        "runs_attempted": 105,
+        "runs_with_complete_aio": 64,
+        "runs_failed_fetch": 41,
         "runs_genuine_absence": 0,
-        "presence_rate": 0.6153846153846154,
-        "n": 104
+        "presence_rate": 0.6095238095238096,
+        "n": 105
       }
     },
     "n_queries": 12
@@ -108,74 +108,74 @@
       "t2d_symptoms": {
         "inline": 65,
         "expanded": 3,
-        "none": 36,
-        "n": 104
+        "none": 37,
+        "n": 105
       },
       "t2d_diagnosis": {
         "inline": 61,
         "expanded": 7,
-        "none": 36,
-        "n": 104
+        "none": 37,
+        "n": 105
       },
       "t2d_treatment": {
         "inline": 64,
         "expanded": 4,
-        "none": 36,
-        "n": 104
+        "none": 37,
+        "n": 105
       },
       "t2d_branded": {
         "inline": 65,
         "expanded": 3,
-        "none": 36,
-        "n": 104
+        "none": 37,
+        "n": 105
       },
       "t2d_hcp": {
         "inline": 0,
         "expanded": 66,
-        "none": 38,
-        "n": 104
+        "none": 39,
+        "n": 105
       },
       "htn_symptoms": {
         "inline": 61,
         "expanded": 5,
-        "none": 38,
-        "n": 104
+        "none": 39,
+        "n": 105
       },
       "htn_diagnosis": {
         "inline": 64,
         "expanded": 1,
-        "none": 39,
-        "n": 104
+        "none": 40,
+        "n": 105
       },
       "htn_treatment": {
         "inline": 62,
         "expanded": 3,
-        "none": 39,
-        "n": 104
+        "none": 40,
+        "n": 105
       },
       "htn_branded": {
         "inline": 56,
         "expanded": 10,
-        "none": 38,
-        "n": 104
+        "none": 39,
+        "n": 105
       },
       "htn_hcp": {
         "inline": 0,
         "expanded": 64,
-        "none": 40,
-        "n": 104
+        "none": 41,
+        "n": 105
       },
       "pah_symptoms": {
         "inline": 60,
         "expanded": 3,
-        "none": 41,
-        "n": 104
+        "none": 42,
+        "n": 105
       },
       "pah_branded": {
         "inline": 61,
         "expanded": 3,
-        "none": 40,
-        "n": 104
+        "none": 41,
+        "n": 105
       }
     },
     "by_audience": {
