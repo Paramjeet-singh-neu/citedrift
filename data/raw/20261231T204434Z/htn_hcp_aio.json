@@ -1,0 +1,389 @@
+{
+  "search_metadata": {
+    "id": "6b36bec4be4c9a08a75cfe76",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/W2sdj8riMVhTrPQL5aO4QAgDxxg-wXZX9llsDegqa3c/6b36bec4be4c9a08a75cfe76.json",
+    "markdown_endpoint": "https://serpapi.com/searches/W2sdj8riMVhTrPQL5aO4QAgDxxg-wXZX9llsDegqa3c/6b36bec4be4c9a08a75cfe76.md",
+    "created_at": "2026-12-31 20:44:52 UTC",
+    "processed_at": "2026-12-31 20:44:52 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=en&source=chrome.ob&sourceid=chrome&gl=us&yv=3&cs=0&ei=w742a_f0HYzFruEPl9mygAo&async=_fmt:madl,_id:B2Jtyd,_mado:ed&q=ACE+inhibitor+vs+ARB+first+line+hypertension&mlro=0a7XPPjpevulenc8UagBsvi9Ib_LDcz_ZOGcc2r6jH5VfCFRCsmsYTP78RNj5-7ycbIYBHM5aIRLwtwY43W9WilVfuuv-d0SvE-noKjUQZlrEmhv3ljqKSTlU9T9llbHxNyp8OlsFu7A-4Iag6tCnWqEVacpit7DtAhgssYql_Ge0Ss&mlros=KsCvJi-3vSk&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=242d33073e0848b3&mgtyp=41&snr=1&category=search-101&ved=0ahUKEwi34snCwf6YAxWMoisGHZesDKAQ54gQ&vet=10ahUKEwi34snCwf6YAxWMoisGHZesDKAQ54gQ..i",
+    "raw_html_file": "https://serpapi.com/searches/W2sdj8riMVhTrPQL5aO4QAgDxxg-wXZX9llsDegqa3c/6b36bec4be4c9a08a75cfe76.html",
+    "total_time_taken": 3.17
+  },
+  "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "6CGqlXicjZFBbuIwFIalOYw3FAgkEECyRk6ghUJbAqVMqpEix3EcUycG20maLnuWWc0hZjP7OcCcZqKqB5jF0y99-vXer_-9_xC8ePn75XtmzFnP-v26rntMSiZoj8i8j3VTkH4qhVYk-5oJSAugZakIhSRTMqc9GX8CnnwiwAQsNWgqaAOioQUoh7XrDHGUWsvw7VqVi62Y5g1DEnzsh1Gam1mOE3EV8WTmDW9Nk1xFLZAzmoALRP6iw4uMx9xI1al0B-28TsqVNp02Pu1kzZkqQwvNZQFyoSS0sPttuz2daVUKWpDJATNPV3y6iqPNnLxFzw83hAzV-LQcPaX-9c7XuQ4ft-5kd38add2GxKvQW96N8Gq3qU0dOvZxeuTiKS3LqptY-2rRLeT6dAiehVrkWWWL02W9fxSH6eNUiHj5et-cJw9CX5cu6jorzMbGL46XxRMmZ27cuUEZ0zq8iOiGWnv9EVrDtfarW961q_0LyBWBPkIOQ_cBOiKEkVejW-ahNfJ2l1Y3yEOx9FCwDFEwZ-1IFCCgCY6oruDQGSa2bbk2tSbOJLZBzkxzhs4A6ELBASDYUCZVAzXF7W-7A2sAKpq0zWWH9aLmtqMLv07HIXo93kmub5bPVM_XKBg5LGidBg7-y9rr8Z9E0fZaEmHz52X86_c_TlnaGQ"
+  },
+  "ai_overview": {
+    "text_blocks": [
+      {
+        "type": "paragraph",
+        "snippet": "Both ACE inhibitors (ending in -pril, like lisinopril) and ARBs (ending in -sartan, like losartan) are equally recommended first-line treatments for hypertension, with [Highlight start] ARBs generally holding the edge on tolerability and ACE inhibitors carrying slightly deeper historical trial data in certain populations [Highlight end] .",
+        "reference_indexes": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Side-by-Side Comparison"
+      },
+      {
+        "type": "table",
+        "table": [
+          [
+            "Feature",
+            "ACE Inhibitors (-pril)",
+            "ARBs (-sartan)"
+          ],
+          [
+            "How they work",
+            "Block conversion of angiotensin I to angiotensin II (also affect bradykinin breakdown)",
+            "Block angiotensin II directly at its receptors"
+          ],
+          [
+            "BP & heart protection",
+            "Comparable blood pressure lowering; strong legacy outcome data",
+            "Comparable blood pressure lowering; large real-world cohorts (such as the LEGEND-HTN study) show similar major cardiovascular event rates"
+          ],
+          [
+            "Kidney protection",
+            "Yes (reduces albuminuria/protein and slows CKD progression)",
+            "Yes (similar kidney-protective benefits)"
+          ],
+          [
+            "Dry cough",
+            "More common (often cited around ~10% in NKF summaries, up to 20% in some overviews; ~32% higher relative risk vs. ARBs in LEGEND-HTN)",
+            "Much lower risk (often cited around ~3%)"
+          ],
+          [
+            "Angioedema",
+            "Higher risk (about 3.3\u00d7 higher in LEGEND-HTN; higher rates reported in African Americans)",
+            "Lower risk (though still requires caution if prior ACE-inhibitor angioedema occurred)"
+          ],
+          [
+            "Shared monitoring",
+            "Low BP/dizziness, elevated potassium (hyperkalemia), initial eGFR dip/kidney checks",
+            "Same\u2014check BP, potassium, and kidney function"
+          ]
+        ],
+        "detailed": [
+          [
+            {
+              "snippet": "Feature"
+            },
+            {
+              "snippet": "ACE Inhibitors (-pril)"
+            },
+            {
+              "snippet": "ARBs (-sartan)"
+            }
+          ],
+          [
+            {
+              "snippet": "How they work"
+            },
+            {
+              "snippet": "Block conversion of angiotensin I to angiotensin II (also affect bradykinin breakdown)"
+            },
+            {
+              "snippet": "Block angiotensin II directly at its receptors"
+            }
+          ],
+          [
+            {
+              "snippet": "BP & heart protection"
+            },
+            {
+              "snippet": "Comparable blood pressure lowering; strong legacy outcome data"
+            },
+            {
+              "snippet": "Comparable blood pressure lowering; large real-world cohorts (such as the LEGEND-HTN study) show similar major cardiovascular event rates"
+            }
+          ],
+          [
+            {
+              "snippet": "Kidney protection"
+            },
+            {
+              "snippet": "Yes (reduces albuminuria/protein and slows CKD progression)"
+            },
+            {
+              "snippet": "Yes (similar kidney-protective benefits)"
+            }
+          ],
+          [
+            {
+              "snippet": "Dry cough"
+            },
+            {
+              "snippet": "More common (often cited around ~10% in NKF summaries, up to 20% in some overviews; ~32% higher relative risk vs. ARBs in LEGEND-HTN)"
+            },
+            {
+              "snippet": "Much lower risk (often cited around ~3%)"
+            }
+          ],
+          [
+            {
+              "snippet": "Angioedema"
+            },
+            {
+              "snippet": "Higher risk (about 3.3\u00d7 higher in LEGEND-HTN; higher rates reported in African Americans)"
+            },
+            {
+              "snippet": "Lower risk (though still requires caution if prior ACE-inhibitor angioedema occurred)"
+            }
+          ],
+          [
+            {
+              "snippet": "Shared monitoring"
+            },
+            {
+              "snippet": "Low BP/dizziness, elevated potassium (hyperkalemia), initial eGFR dip/kidney checks"
+            },
+            {
+              "snippet": "Same\u2014check BP, potassium, and kidney function"
+            }
+          ]
+        ],
+        "formatted": [
+          {
+            "feature": "How they work",
+            "ace_inhibitors_pril": "Block conversion of angiotensin I to angiotensin II (also affect bradykinin breakdown)",
+            "ar_bs_sartan": "Block angiotensin II directly at its receptors"
+          },
+          {
+            "feature": "BP & heart protection",
+            "ace_inhibitors_pril": "Comparable blood pressure lowering; strong legacy outcome data",
+            "ar_bs_sartan": "Comparable blood pressure lowering; large real-world cohorts (such as the LEGEND-HTN study) show similar major cardiovascular event rates"
+          },
+          {
+            "feature": "Kidney protection",
+            "ace_inhibitors_pril": "Yes (reduces albuminuria/protein and slows CKD progression)",
+            "ar_bs_sartan": "Yes (similar kidney-protective benefits)"
+          },
+          {
+            "feature": "Dry cough",
+            "ace_inhibitors_pril": "More common (often cited around ~10% in NKF summaries, up to 20% in some overviews; ~32% higher relative risk vs. ARBs in LEGEND-HTN)",
+            "ar_bs_sartan": "Much lower risk (often cited around ~3%)"
+          },
+          {
+            "feature": "Angioedema",
+            "ace_inhibitors_pril": "Higher risk (about 3.3\u00d7 higher in LEGEND-HTN; higher rates reported in African Americans)",
+            "ar_bs_sartan": "Lower risk (though still requires caution if prior ACE-inhibitor angioedema occurred)"
+          },
+          {
+            "feature": "Shared monitoring",
+            "ace_inhibitors_pril": "Low BP/dizziness, elevated potassium (hyperkalemia), initial eGFR dip/kidney checks",
+            "ar_bs_sartan": "Same\u2014check BP, potassium, and kidney function"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "When Clinicians Often Lean One Way"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Leaning toward an ARB first: Fewer people stop them due to cough or angioedema, making adherence easier in real-world practice. Losartan also has a uricosuric effect that can help lower uric acid/gout risk compared with other options in these classes.",
+            "reference_indexes": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "snippet": "Leaning toward an ACE inhibitor first: Long-standing familiarity, widespread generic availability, and extensive historical trial evidence (for example, post-MI and heart failure settings).",
+            "reference_indexes": [
+              0,
+              3,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "snippet": "Key Safety Rules"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Don't combine them: Taking an ACE inhibitor and an ARB together\u2014or pairing either with a direct renin inhibitor\u2014raises the risk of kidney injury, low blood pressure, and high potassium without extra benefit.",
+            "reference_indexes": [
+              2,
+              4,
+              8,
+              9
+            ]
+          },
+          {
+            "snippet": "Pregnancy: Both classes are contraindicated in pregnancy due to fetal toxicity.",
+            "reference_indexes": [
+              8,
+              10
+            ]
+          },
+          {
+            "snippet": "Lab follow-up & interactions: Expect baseline and follow-up checks for kidney function (eGFR) and potassium; watch interactions with NSAIDs, potassium supplements/salt substitutes, and lithium.",
+            "reference_indexes": [
+              2,
+              4,
+              8,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "For deeper reading, see the AHA Hypertension study on first-line ACE inhibitors vs. ARBs, Cleveland Clinic's practical ACE/ARB recommendations, and the National Kidney Foundation's ACE & ARB overview.",
+        "snippet_links": [
+          {
+            "text": "AHA Hypertension study on first-line ACE inhibitors vs. ARBs",
+            "link": "https://www.ahajournals.org/doi/10.1161/HYPERTENSIONAHA.120.16667"
+          },
+          {
+            "text": "Cleveland Clinic's practical ACE/ARB recommendations",
+            "link": "https://consultqd.clevelandclinic.org/ace-inhibitor-and-arb-therapy-practical-recommendations"
+          },
+          {
+            "text": "National Kidney Foundation's ACE & ARB overview",
+            "link": "https://www.kidney.org/kidney-topics/ace-inhibitors-and-arbs"
+          }
+        ],
+        "reference_indexes": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "type": "paragraph",
+        "snippet": "If you're comparing these for a specific person, sharing any of the following can help me narrow down what matters most to discuss with a prescriber:"
+      },
+      {
+        "type": "list",
+        "list": [
+          {
+            "snippet": "Coexisting conditions (diabetes, chronic kidney disease, heart failure, gout)"
+          },
+          {
+            "snippet": "Prior medication reactions (especially cough or swelling)"
+          },
+          {
+            "snippet": "Cost or insurance constraints (generic coverage)"
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "index": 0,
+        "title": "Comparative First-Line Effectiveness and Safety of ACE ...",
+        "link": "https://www.ahajournals.org/doi/10.1161/HYPERTENSIONAHA.120.16667",
+        "snippet": "## Abstract We found no statistically significant difference in the primary outcomes of acute myocardial infarction (hazard ratio, 1.11 for ACE versus ARB [95% CI",
+        "source": "American Heart Association Journals",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.ahajournals.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBeKRTL0-0sPnULCLDly0Q57WyxLcVGYRTlFjKkbaDG_--8EklHVBmbty2ftuDboaoehLXCi_rnMUyPjNWnnyhTHmXIwFBPr-jui7pg68"
+      },
+      {
+        "index": 1,
+        "title": "Angiotensin converting enzyme (ACE) inhibitors versus ... - PMC",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486121/",
+        "snippet": "Angiotensin converting enzyme inhibitors (ACE inhibitors) and angiotensin receptor blockers (ARBs) are widely prescribed for primary hypertension (systolic blood p...",
+        "source": "PMC Home (.gov)",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://pmc.ncbi.nlm.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6GDNDo4ytOUit4OksjHVSGTiuhwfw-joNUK99M3pJDN16dETTmdUeXTO5NLTdUBWqbsEcMJXajFa62l_YCONLr9RAiofmFW9qRzKaGBY"
+      },
+      {
+        "index": 2,
+        "title": "ACE & ARBs - Uses, types, effectiveness, side effects | National Kidney Foundation",
+        "link": "https://www.kidney.org/kidney-topics/ace-inhibitors-and-arbs",
+        "snippet": "###### -sartan People should not mix medicines from these classes. In other words, use an ACE inhibitor OR an ARB, not both together. ACE inhibitors have generic n...",
+        "source": "National Kidney Foundation",
+        "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.kidney.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9yJA0eA0ehm3uFd2CkOdneNN_KdnTlLRUoslHhAybY8hRwhJj4iIYHU4sLlgG4OJEtht16sR76zLz5Qm9OL2NJpELFFipoSt5wAf2PDA"
+      },
+      {
+        "index": 3,
+        "title": "ACE Inhibitors vs ARBs: Which Is Better",
+        "link": "https://www.youtube.com/watch?v=tto-zNH75JE",
+        "snippet": "ACE Inhibitors vs ARBs: Which Is Better | PHARMACOLOGY Explained welcome to pharmarmacology insights where we break down complex pharmarmacology into simple easy t...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAABF0lEQVR4Ad2QIazDIBRFL957UbOkGjdTgZuaqaycrEDVp6qyDkXSYBDPklThMNOo-cx-L_jkr6KkzffZCcHcA1wevhXtiNwExnAOX5t7K55nAmN5MYhIMlxQ5IUAL6BxBtu2OIMOZ9lf3JIE5jsg5UHI-d2NGKbaAL1ecSghVEDG0K2mgXuNkjqk5CRQRWs1ByYnyo_-pBSdhtZu6-epeISn9M53pFbRBZlPofKGlwrrMwbq5dDcBtmvqhC4Uy68U5pX7z2Rz1x3wqeOim8D1Buf6fzLPnfWjEYbZVSvtR0fxkyL3HcwD03aqsXMVs2LmrM68cMsu6Zrr6MQQ98hc8ir-CIbhzUsoynDTWeiakTV1TXnDb6MX4PTfrKiCLxGAAAAAElFTkSuQmCC.png",
+        "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0lmnp-L_J7360gaEcT8MwbXnoUN8rlko5zvsASw4PjMZJt2oN95OEQ17p4_cTJMSS_D3ePJDrGNMCuMhTOneGylwTTGML8h2Hv52zdI0"
+      },
+      {
+        "index": 4,
+        "title": "ACE Inhibitor and ARB Therapy: Practical Recommendations",
+        "link": "https://consultqd.clevelandclinic.org/ace-inhibitor-and-arb-therapy-practical-recommendations",
+        "snippet": "I avoid combining direct renin inhibitors with ACE inhibitors or ARBs, since this combination has been contraindicated by the US Food and Drug Administration due t...",
+        "source": "Cleveland Clinic",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://consultqd.clevelandclinic.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOPhsoG4gFYIDA0s8gXsjcU6Rltlh8o1t5BFFhgKAf6ITMcanDyYK4f367zSBaQdxwRH58tJeZ0iZegtcwD9TstF34JIwUl3XzBQ7rCpo"
+      },
+      {
+        "index": 5,
+        "title": "Choose ARBs Over ACE Inhibitors for First-line Hypertension Treatment, Large New Analysis Suggests | Cardiology | JAMA | JAMA Network",
+        "link": "https://jamanetwork.com/journals/jama/fullarticle/2784663",
+        "snippet": "LEGEND-HTN Study: Almost 3 million first-line hypertension patients (1996\u20132018; ~2.3 million ACE inhibitors, ~674,000 ARBs; 8 databases in Germany, South Korea, US...",
+        "source": "JAMA",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://jamanetwork.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      },
+      {
+        "index": 6,
+        "title": "A Comparative Study of the Safety and Efficacy Between Angiotensin-Converting Enzyme Inhibitors and Angiotensin Receptor Blockers on the Management of Hypertension: A Systematic Review - PMC",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10944326/",
+        "snippet": "ACEIs vs ARBs (hypertension): PRISMA systematic review (2003\u20132023, PubMed/MEDLINE/ScienceDirect, AMSTAR medium/high quality); 10 articles, 1,621,445 patients. Bloo...",
+        "source": "PMC Home (.gov)",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://pmc.ncbi.nlm.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7vei2HwVk8RabuON6gp4uLpNJrl-SGIgZ-n2aGLBs1Zshq1oLzX4gKzO7EsXlzJCcCQqeQPrsGOMpiZL-iPrevV6Bu-5prdO_2Dt_8G4"
+      },
+      {
+        "index": 7,
+        "title": "ACE inhibitor and ARB therapy: Practical recommendations | Cleveland Clinic Journal of Medicine",
+        "link": "https://www.ccjm.org/content/86/9/608",
+        "snippet": "ACE inhibitors and ARBs: Used for HFrEF, hypertension, chronic kidney disease, coronary artery disease with left ventricular dysfunction; ARBs show similar efficac...",
+        "source": "Cleveland Clinic Journal of Medicine",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.ccjm.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWtmMVoQyD5nivJhQIojiEPhLz_exjSliKcW2f_x-GdJyu4hWVfBeqExM2mc4K1zxuY9xZnLBNsI8HVAqjY_lpWsIMIWvFbPIj2izo1lI"
+      },
+      {
+        "index": 8,
+        "title": "ACE Inhibitors vs. ARBs: Similarities, Differences, Interactions & More - GoodRx",
+        "link": "https://www.goodrx.com/conditions/hypertension/ace-inhibitors-vs-arbs-whats-the-difference",
+        "snippet": "ACE inhibitors and ARBs: First-choice hypertension medications targeting the angiotensin pathway equally effectively, mostly available as lower-cost generics. Mech...",
+        "source": "GoodRx",
+        "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.goodrx.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnNCY6fv8rbO3XFTT4ynFJuTu3wv8_U92Q3z_I5nXdPLAAMDIdbrDyK7Ci5ZFAeYWhQctUcjgKIXzpijBUcApLbiDtbn9z2D8mF-dfnIk"
+      },
+      {
+        "index": 9,
+        "title": "ACE inhibitors and ARBs: One or the other\u2014not both\u2014for high-risk patients",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3183919/",
+        "snippet": "Avoid prescribing an angiotensin-converting enzyme (ACE) inhibitor and an angiotensin receptor blocker (ARB) for patients at high risk of vascular events or renal ...",
+        "source": "PMC Home (.gov)",
+        "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://pmc.ncbi.nlm.nih.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCQ8IpY_zTAtpcbtFAkjQcnPCQp3thTKt4_N2GY0zrtJRSf0Arj90IRBoovhjADmFURjxOipjgB7PgeW_UdIbHhHW4Np9as89snaJQhmY"
+      },
+      {
+        "index": 10,
+        "title": "ACE Inhibitors vs ARBs Made Simple: MOA, Side Effects, ...",
+        "link": "https://www.youtube.com/watch?t=13&v=VtjIUnpKUI0&vl=en",
+        "snippet": "ACE Inhibitors vs ARBs Made Simple: MOA, Side Effects, NCLEX Tips members be sure to grab your cardio pharmacology guides for a visual representation. that really ...",
+        "source": "YouTube",
+        "source_icon": "https://serpapi.com/searches/6b36bec4be4c9a08a75cfe76/images/Z2SUIQn1UjT996R1S2cRP7c8NF7JbPxbqFZSMjFtzhQqEiOhZnAFES0j31BBgO0a.jpg",
+        "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTDLVGiEO6ZSJaRCkWCLhCD-5bRFlvgd2kyQkwaQ08UiCspxTVUi_nApM5Hxl9_cP8sijbG8017w7qNBnnbl23pob82NRK-lpbsDwrSuI"
+      }
+    ]
+  }
+}
